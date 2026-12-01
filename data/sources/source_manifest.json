@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-11-21",
+  "policy": "A scheme remains needs_review until every decisive eligibility rule is verified against an official source at page, section, or quoted-text level.",
+  "sources": [
+    {
+      "id": "jan-soochna",
+      "url": "https://jansoochna.rajasthan.gov.in/",
+      "authority": "Government of Rajasthan",
+      "use": "Rajasthan citizen information and scheme discovery",
+      "status": "needs_page_level_review"
+    },
+    {
+      "id": "raj-kisan",
+      "url": "https://rajkisan.rajasthan.gov.in/",
+      "authority": "Government of Rajasthan",
+      "use": "Agriculture scheme discovery and applications",
+      "status": "needs_page_level_review"
+    },
+    {
+      "id": "ssp",
+      "url": "https://ssp.rajasthan.gov.in/",
+      "authority": "Government of Rajasthan",
+      "use": "Social security program discovery",
+      "status": "needs_page_level_review"
+    },
+    {
+      "id": "maa-portal",
+      "url": "https://chiranjeevi.rajasthan.gov.in/",
+      "authority": "Government of Rajasthan",
+      "use": "State health coverage program",
+      "status": "needs_page_level_review"
+    },
+    {
+      "id": "nhm",
+      "url": "https://nhm.gov.in/",
+      "authority": "Government of India",
+      "use": "National health program documentation",
+      "status": "needs_rajasthan_implementation_review"
+    },
+    {
+      "id": "pm-kusum",
+      "url": "https://pmkusum.mnre.gov.in/",
+      "authority": "Government of India",
+      "use": "National solar agriculture program",
+      "status": "needs_rajasthan_implementation_review"
+    },
+    {
+      "id": "pmuy-current",
+      "url": "https://pmuy.gov.in/",
+      "authority": "Ministry of Petroleum and Natural Gas, Government of India",
+      "use": "PMUY eligibility, documents, benefits, and application",
+      "status": "verified"
+    },
+    {
+      "id": "pmsby-current",
+      "url": "https://financialservices.gov.in/pmsby",
+      "authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "use": "PMSBY eligibility, premium, cover, and enrollment",
+      "status": "verified"
+    },
+    {
+      "id": "pmjjby-current",
+      "url": "https://financialservices.gov.in/pmjjby",
+      "authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "use": "PMJJBY eligibility, premium, cover, and enrollment",
+      "status": "verified"
+    },
+    {
+      "id": "pmsvanidhi-faq-2026",
+      "url": "https://www.mohua.gov.in/static/uploads/2026/07/12faf90fb59f6a4252ee02dd5f600bb9.pdf",
+      "authority": "Ministry of Housing and Urban Affairs, Government of India",
+      "use": "Current PM SVANidhi eligibility, loan tranches, documents, benefits, and duration",
+      "status": "verified"
+    },
+    {
+      "id": "rajkisan-farm-pond",
+      "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/farmpound.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Farm Pond Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-pipeline",
+      "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/pipeline.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Irrigation Pipeline Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-fencing",
+      "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/fieldfencing.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Agricultural Fencing Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-diggi",
+      "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/digi.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Diggi Water Storage Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-drip",
+      "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/dripirrigation.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Drip and Sprinkler Irrigation Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-sprinkler",
+      "url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/sprinklerandraingun.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Drip and Sprinkler Irrigation Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-machinery",
+      "url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for Agricultural Machinery Assistance",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    },
+    {
+      "id": "rajkisan-kusum-b",
+      "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/solarpumpset.html",
+      "authority": "Department of Agriculture, Government of Rajasthan",
+      "use": "Current eligibility, benefit, documents and application rules for PM-KUSUM Solar Pump Support in Rajasthan",
+      "status": "verified",
+      "refresh": "Recheck each financial year because the page states validity for the current financial year."
+    }
+  ]
+}

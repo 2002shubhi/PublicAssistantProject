@@ -1,0 +1,2596 @@
+[
+  {
+    "id": "maa-health-insurance",
+    "version": "2026-11-14-review1",
+    "status": "needs_review",
+    "name": {
+      "en": "Mukhyamantri Ayushman Arogya Yojana",
+      "hi": "मुख्यमंत्री आयुष्मान आरोग्य योजना"
+    },
+    "summary": {
+      "en": "Rajasthan health coverage program; current beneficiary categories and contribution rules require verification from the responsible portal.",
+      "hi": "राजस्थान स्वास्थ्य कवरेज कार्यक्रम; वर्तमान पात्रता श्रेणियों का आधिकारिक सत्यापन आवश्यक है।"
+    },
+    "category": "health",
+    "department": "Government of Rajasthan health authorities",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "Cashless treatment coverage subject to current program rules",
+        "hi": "वर्तमान नियमों के अनुसार कैशलेस उपचार कवरेज"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Confirm on the official portal",
+        "hi": "आधिकारिक पोर्टल पर पुष्टि करें"
+      }
+    ],
+    "application_url": "https://chiranjeevi.rajasthan.gov.in/",
+    "required_profile_fields": [
+      "resident_state"
+    ],
+    "unresolved_conditions": [
+      {
+        "en": "Current beneficiary categories, contribution requirements, and package rules must be verified.",
+        "hi": "वर्तमान लाभार्थी श्रेणियों और नियमों का सत्यापन आवश्यक है।"
+      }
+    ],
+    "eligibility": {
+      "field": "resident_state",
+      "operator": "eq",
+      "value": "Rajasthan",
+      "source_ids": [
+        "maa-portal"
+      ],
+      "description": {
+        "en": "Resident of Rajasthan",
+        "hi": "राजस्थान निवासी"
+      }
+    },
+    "sources": [
+      {
+        "source_id": "maa-portal",
+        "title": "Mukhyamantri Ayushman Arogya Yojana portal",
+        "url": "https://chiranjeevi.rajasthan.gov.in/",
+        "authority": "Government of Rajasthan",
+        "retrieved_at": "2026-11-14",
+        "evidence": "Official program portal identified; eligibility details await manual verification.",
+        "verification_status": "needs_review"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित विभाग करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "janani-shishu-suraksha",
+    "version": "2026-11-14-review1",
+    "status": "needs_review",
+    "name": {
+      "en": "Janani Shishu Suraksha Karyakram",
+      "hi": "जननी शिशु सुरक्षा कार्यक्रम"
+    },
+    "summary": {
+      "en": "Maternal and newborn support through public health facilities; current Rajasthan implementation details require verification.",
+      "hi": "सरकारी स्वास्थ्य संस्थानों में मातृ एवं नवजात सहायता।"
+    },
+    "category": "health",
+    "department": "National Health Mission / Rajasthan health authorities",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "Maternal and newborn services described by the program",
+        "hi": "कार्यक्रम के अंतर्गत मातृ एवं नवजात सेवाएं"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Facility-specific requirements must be confirmed",
+        "hi": "संस्थान की आवश्यकताओं की पुष्टि करें"
+      }
+    ],
+    "application_url": "https://nhm.gov.in/",
+    "required_profile_fields": [
+      "resident_state",
+      "is_pregnant"
+    ],
+    "unresolved_conditions": [
+      {
+        "en": "Implementation, covered services, and beneficiary conditions require official Rajasthan verification.",
+        "hi": "राजस्थान में लागू सेवाओं और शर्तों का सत्यापन आवश्यक है।"
+      }
+    ],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "nhm"
+          ],
+          "description": {
+            "en": "Resident of Rajasthan",
+            "hi": "राजस्थान निवासी"
+          }
+        },
+        {
+          "field": "is_pregnant",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "nhm"
+          ],
+          "description": {
+            "en": "Pregnant beneficiary",
+            "hi": "गर्भवती लाभार्थी"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "nhm",
+        "title": "National Health Mission",
+        "url": "https://nhm.gov.in/",
+        "authority": "Government of India",
+        "retrieved_at": "2026-11-14",
+        "evidence": "Official national program source; Rajasthan-specific implementation details await review.",
+        "verification_status": "needs_review"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. Confirm services with the public health facility.",
+      "hi": "यह केवल प्रारंभिक जांच है। स्वास्थ्य संस्थान से पुष्टि करें।"
+    },
+    "relevance": {
+      "field": "is_pregnant",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [],
+      "description": {
+        "en": "Pregnancy makes this program relevant to the profile",
+        "hi": "गर्भावस्था इस कार्यक्रम को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "mukhyamantri-rajshri",
+    "version": "2026-11-14-review1",
+    "status": "needs_review",
+    "name": {
+      "en": "Mukhyamantri Rajshri Yojana",
+      "hi": "मुख्यमंत्री राजश्री योजना"
+    },
+    "summary": {
+      "en": "Support associated with eligible girl children in Rajasthan; birth-date, institution, and staged-benefit rules require verification.",
+      "hi": "राजस्थान में पात्र बालिकाओं से संबंधित सहायता योजना।"
+    },
+    "category": "health",
+    "department": "Government of Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "Staged support subject to official conditions",
+        "hi": "आधिकारिक शर्तों के अनुसार चरणबद्ध सहायता"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Birth and family records as specified officially",
+        "hi": "आधिकारिक रूप से निर्दिष्ट जन्म और परिवार रिकॉर्ड"
+      }
+    ],
+    "application_url": "https://jansoochna.rajasthan.gov.in/",
+    "required_profile_fields": [
+      "resident_state",
+      "gender"
+    ],
+    "unresolved_conditions": [
+      {
+        "en": "Current birth-date cutoff, institution requirements, family limits, and benefit stages require verification.",
+        "hi": "वर्तमान पात्रता और लाभ चरणों का सत्यापन आवश्यक है।"
+      }
+    ],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "jan-soochna"
+          ],
+          "description": {
+            "en": "Resident of Rajasthan",
+            "hi": "राजस्थान निवासी"
+          }
+        },
+        {
+          "field": "gender",
+          "operator": "eq",
+          "value": "female",
+          "source_ids": [
+            "jan-soochna"
+          ],
+          "description": {
+            "en": "Female beneficiary",
+            "hi": "महिला लाभार्थी"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "jan-soochna",
+        "title": "Rajasthan Jan Soochna Portal",
+        "url": "https://jansoochna.rajasthan.gov.in/",
+        "authority": "Government of Rajasthan",
+        "retrieved_at": "2026-11-14",
+        "evidence": "Official citizen-information portal identified; scheme rules await page-level verification.",
+        "verification_status": "needs_review"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित विभाग करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "rajasthan-disability-support",
+    "version": "2026-11-14-review1",
+    "status": "needs_review",
+    "name": {
+      "en": "Rajasthan Disability Social Security Support",
+      "hi": "राजस्थान दिव्यांग सामाजिक सुरक्षा सहायता"
+    },
+    "summary": {
+      "en": "Social-security support for eligible persons with disabilities; current disability, age, income, and pension rules require verification.",
+      "hi": "पात्र दिव्यांग व्यक्तियों के लिए सामाजिक सुरक्षा सहायता।"
+    },
+    "category": "health",
+    "department": "Social Justice and Empowerment Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "Pension or support subject to current rules",
+        "hi": "वर्तमान नियमों के अनुसार पेंशन या सहायता"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Disability and residency evidence specified by the department",
+        "hi": "विभाग द्वारा निर्दिष्ट दिव्यांगता और निवास प्रमाण"
+      }
+    ],
+    "application_url": "https://ssp.rajasthan.gov.in/",
+    "required_profile_fields": [
+      "resident_state",
+      "has_disability"
+    ],
+    "unresolved_conditions": [
+      {
+        "en": "Current disability percentage, income, age, and exclusion criteria require verification.",
+        "hi": "दिव्यांगता प्रतिशत, आयु और आय संबंधी शर्तों का सत्यापन आवश्यक है।"
+      }
+    ],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "ssp"
+          ],
+          "description": {
+            "en": "Resident of Rajasthan",
+            "hi": "राजस्थान निवासी"
+          }
+        },
+        {
+          "field": "has_disability",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "ssp"
+          ],
+          "description": {
+            "en": "Person reports a disability",
+            "hi": "दिव्यांगता की जानकारी"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "ssp",
+        "title": "Rajasthan Social Security Pension portal",
+        "url": "https://ssp.rajasthan.gov.in/",
+        "authority": "Government of Rajasthan",
+        "retrieved_at": "2026-11-14",
+        "evidence": "Official portal identified; detailed current criteria await verification.",
+        "verification_status": "needs_review"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित विभाग करता है।"
+    },
+    "relevance": {
+      "field": "has_disability",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [],
+      "description": {
+        "en": "Disability support is relevant to the reported profile",
+        "hi": "दिव्यांग सहायता दी गई प्रोफ़ाइल के लिए प्रासंगिक है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "rajasthan-widow-support",
+    "version": "2026-11-14-review1",
+    "status": "needs_review",
+    "name": {
+      "en": "Rajasthan Widow Social Security Support",
+      "hi": "राजस्थान विधवा सामाजिक सुरक्षा सहायता"
+    },
+    "summary": {
+      "en": "Social-security support for eligible widowed residents; current age, income, and exclusion criteria require verification.",
+      "hi": "पात्र विधवा निवासियों के लिए सामाजिक सुरक्षा सहायता।"
+    },
+    "category": "health",
+    "department": "Social Justice and Empowerment Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "Pension or support subject to current rules",
+        "hi": "वर्तमान नियमों के अनुसार पेंशन या सहायता"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Documents specified by the department",
+        "hi": "विभाग द्वारा निर्दिष्ट दस्तावेज"
+      }
+    ],
+    "application_url": "https://ssp.rajasthan.gov.in/",
+    "required_profile_fields": [
+      "resident_state",
+      "is_widowed"
+    ],
+    "unresolved_conditions": [
+      {
+        "en": "Current age, income, remarriage, and exclusion conditions require verification.",
+        "hi": "आयु, आय और अन्य शर्तों का सत्यापन आवश्यक है।"
+      }
+    ],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "ssp"
+          ],
+          "description": {
+            "en": "Resident of Rajasthan",
+            "hi": "राजस्थान निवासी"
+          }
+        },
+        {
+          "field": "is_widowed",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "ssp"
+          ],
+          "description": {
+            "en": "Widowed applicant",
+            "hi": "विधवा आवेदक"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "ssp",
+        "title": "Rajasthan Social Security Pension portal",
+        "url": "https://ssp.rajasthan.gov.in/",
+        "authority": "Government of Rajasthan",
+        "retrieved_at": "2026-11-14",
+        "evidence": "Official portal identified; detailed current criteria await verification.",
+        "verification_status": "needs_review"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_widowed",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [],
+      "description": {
+        "en": "Widow support is relevant to the reported profile",
+        "hi": "विधवा सहायता दी गई प्रोफ़ाइल के लिए प्रासंगिक है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "farm-pond-subsidy",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Farm Pond Assistance",
+      "hi": "खेत तलाई सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year assistance for Rajasthan farmers constructing a qualifying farm pond for rainwater storage.",
+      "hi": "राजस्थान के किसानों के लिए वर्षाजल संग्रह हेतु पात्र खेत तलाई निर्माण पर चालू वित्तीय वर्ष की सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Agriculture Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "60% of cost, capped at ₹63,000 for an unlined pond or ₹90,000 with plastic lining",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 60% of cost, capped at ₹63,000 for an unlined pond or ₹90,000 with plastic lining"
+      },
+      {
+        "en": "Assistance applies to a farm pond with at least 400 m³ capacity",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Assistance applies to a farm pond with at least 400 m³ capacity"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      }
+    ],
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/farmpound.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "owns_or_leases_agricultural_land",
+      "agricultural_land_hectares",
+      "farm_pond_capacity_m3"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-farm-pond"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-farm-pond"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "field": "owns_or_leases_agricultural_land",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-farm-pond"
+          ],
+          "description": {
+            "en": "Applicant owns qualifying agricultural land",
+            "hi": "आवेदक owns qualifying agricultural land"
+          }
+        },
+        {
+          "field": "agricultural_land_hectares",
+          "operator": "gte",
+          "value": 0.3,
+          "source_ids": [
+            "rajkisan-farm-pond"
+          ],
+          "description": {
+            "en": "At least 0.3 hectares of cultivable land is held at one place",
+            "hi": "कम से कम 0.3 hectares of cultivable land is held at one place"
+          }
+        },
+        {
+          "field": "farm_pond_capacity_m3",
+          "operator": "gte",
+          "value": 400,
+          "source_ids": [
+            "rajkisan-farm-pond"
+          ],
+          "description": {
+            "en": "Proposed farm pond capacity is at least 400 cubic metres",
+            "hi": "प्रस्तावित farm pond capacity is at least 400 cubic metres"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-farm-pond",
+        "title": "Raj Kisan: Farm Pond (Khet Talai)",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/farmpound.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: payable assistance, eligibility, application process, important points, validity",
+        "evidence": "States 60% assistance caps, 400 m³ minimum capacity, 0.3 ha minimum land, application documents, pre/post verification, and validity for the current financial year.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The Agriculture Department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय कृषि विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-farm-pond"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "irrigation-pipeline-subsidy",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Irrigation Pipeline Assistance",
+      "hi": "सिंचाई पाइपलाइन सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year assistance for eligible irrigation pipelines carrying water from a well or tube well to agricultural land.",
+      "hi": "कुएँ या ट्यूबवेल से कृषि भूमि तक पानी पहुँचाने वाली पात्र सिंचाई पाइपलाइन के लिए चालू वित्तीय वर्ष की सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Agriculture Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "50% of unit cost subject to published per-metre rates and a maximum ₹15,000",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 50% of unit cost subject to published per-metre rates and a maximum ₹15,000"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      },
+      {
+        "en": "Evidence of the eligible well/pump irrigation source",
+        "hi": "प्रमाण of the eligible well/pump irrigation source"
+      },
+      {
+        "en": "Purchase record from a registered manufacturer or authorized seller after approval",
+        "hi": "खरीद record from a registered manufacturer or authorized seller after approval"
+      }
+    ],
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/pipeline.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "owns_or_leases_agricultural_land",
+      "has_irrigation_source"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-pipeline"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-pipeline"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "field": "owns_or_leases_agricultural_land",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-pipeline"
+          ],
+          "description": {
+            "en": "Applicant owns agricultural land",
+            "hi": "आवेदक के पास कृषि भूमि का स्वामित्व है"
+          }
+        },
+        {
+          "field": "has_irrigation_source",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-pipeline"
+          ],
+          "description": {
+            "en": "Applicant has an eligible well with electric, diesel, or tractor-operated pump source",
+            "hi": "आवेदक has an eligible well with electric, diesel, or tractor-operated pump source"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-pipeline",
+        "title": "Raj Kisan: Irrigation Pipeline",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/pipeline.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: assistance, eligibility, application, important points, validity",
+        "evidence": "Defines pipe diameter/rate caps and ₹15,000 maximum, agricultural-land and pump-source eligibility, registered-seller purchase after approval, and current-financial-year validity.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The Agriculture Department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय कृषि विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-pipeline"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "agricultural-fencing-subsidy",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Agricultural Fencing Assistance",
+      "hi": "कृषि तारबंदी सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year community fencing assistance for farmer groups protecting crops from wild and stray animals.",
+      "hi": "फसलों को जंगली और आवारा पशुओं से बचाने के लिए किसान समूहों को चालू वित्तीय वर्ष की सामुदायिक तारबंदी सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Agriculture Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "50% of cost up to ₹40,000 per farmer for up to 400 running metres",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 50% of cost up to ₹40,000 per farmer for up to 400 running metres"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      },
+      {
+        "en": "Bank details required by the official application process",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Bank details required by the official application process"
+      },
+      {
+        "en": "Group land records supporting the participating farmers",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Group land records supporting the participating farmers"
+      }
+    ],
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/fieldfencing.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "owns_or_leases_agricultural_land",
+      "fencing_group_farmers",
+      "fencing_group_land_hectares"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-fencing"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-fencing"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "field": "owns_or_leases_agricultural_land",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-fencing"
+          ],
+          "description": {
+            "en": "Applicant has agricultural land rights",
+            "hi": "आवेदक has agricultural land rights"
+          }
+        },
+        {
+          "field": "fencing_group_farmers",
+          "operator": "gte",
+          "value": 3,
+          "source_ids": [
+            "rajkisan-fencing"
+          ],
+          "description": {
+            "en": "The community application includes at least three farmers",
+            "hi": "यह community application includes at least three farmers"
+          }
+        },
+        {
+          "field": "fencing_group_land_hectares",
+          "operator": "gte",
+          "value": 5,
+          "source_ids": [
+            "rajkisan-fencing"
+          ],
+          "description": {
+            "en": "The farmer group covers at least five hectares",
+            "hi": "यह farmer group covers at least five hectares"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-fencing",
+        "title": "Raj Kisan: Agricultural Fencing",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/fieldfencing.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: assistance, eligibility, application, important points, validity",
+        "evidence": "Defines a minimum three-farmer/five-hectare group, 50% assistance up to ₹40,000 and 400 running metres per farmer, geotagging/priority, and current-financial-year validity.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The Agriculture Department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय कृषि विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-fencing"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "diggi-water-storage-subsidy",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Diggi Water Storage Assistance",
+      "hi": "डिग्गी जल भंडारण सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year assistance for qualifying diggi water storage in canal areas.",
+      "hi": "नहरी क्षेत्रों में पात्र डिग्गी जल भंडारण के लिए चालू वित्तीय वर्ष की सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Agriculture Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "75% of unit cost up to ₹3 lakh for a permanent or plastic-lined diggi of at least 400,000 litres",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 75% of unit cost up to ₹3 lakh for a permanent or plastic-lined diggi of at least 400,000 litres"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      },
+      {
+        "en": "Evidence of irrigated agricultural land",
+        "hi": "प्रमाण of irrigated agricultural land"
+      },
+      {
+        "en": "Post-approval construction and departmental verification records",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Post-approval construction and departmental verification records"
+      }
+    ],
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/digi.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "irrigated_land_hectares",
+      "diggi_capacity_litres",
+      "is_in_canal_command_area",
+      "uses_required_micro_irrigation"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-diggi"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-diggi"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "field": "is_in_canal_command_area",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-diggi"
+          ],
+          "description": {
+            "en": "Proposed diggi is in an eligible canal area",
+            "hi": "प्रस्तावित diggi is in an eligible canal area"
+          }
+        },
+        {
+          "field": "irrigated_land_hectares",
+          "operator": "gte",
+          "value": 0.5,
+          "source_ids": [
+            "rajkisan-diggi"
+          ],
+          "description": {
+            "en": "Applicant has at least 0.5 hectares of irrigated agricultural land",
+            "hi": "आवेदक has at least 0.5 hectares of irrigated agricultural land"
+          }
+        },
+        {
+          "field": "diggi_capacity_litres",
+          "operator": "gte",
+          "value": 400000,
+          "source_ids": [
+            "rajkisan-diggi"
+          ],
+          "description": {
+            "en": "Proposed diggi capacity is at least 400,000 litres",
+            "hi": "प्रस्तावित diggi capacity is at least 400,000 litres"
+          }
+        },
+        {
+          "field": "uses_required_micro_irrigation",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-diggi"
+          ],
+          "description": {
+            "en": "Drip or sprinkler equipment will be installed as required",
+            "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Drip or sprinkler equipment will be installed as required"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-diggi",
+        "title": "Raj Kisan: Diggi Water Storage",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/digi.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: purpose, assistance, eligibility, application, important points, validity",
+        "evidence": "Defines canal-area purpose, 0.5 ha irrigated-land minimum, 400,000-litre capacity, mandatory drip/sprinkler installation, 75%/₹3 lakh cap, and current-financial-year validity.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The Agriculture Department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय कृषि विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-diggi"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "micro-irrigation-assistance",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Drip and Sprinkler Irrigation Assistance",
+      "hi": "ड्रिप एवं स्प्रिंकलर सिंचाई सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year drip or sprinkler assistance for eligible Rajasthan farmers, with component-specific rules.",
+      "hi": "राजस्थान के पात्र किसानों के लिए घटक-विशिष्ट नियमों सहित चालू वित्तीय वर्ष की ड्रिप या स्प्रिंकलर सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Horticulture / Agriculture authorities, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "Drip: 50% for general farmers and 70% for small/marginal farmers, up to five hectares",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Drip: 50% for general farmers and 70% for small/marginal farmers, up to five hectares"
+      },
+      {
+        "en": "Sprinkler: 60% for small/marginal farmers and 50% for other farmers under the stated program rate",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Sprinkler: 60% for small/marginal farmers and 50% for other farmers under the stated program rate"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      },
+      {
+        "en": "Irrigation-source evidence",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Irrigation-source evidence"
+      },
+      {
+        "en": "Supplier quotation and soil/water test where required for drip",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Supplier quotation and soil/water test where required for drip"
+      },
+      {
+        "en": "Purchase from a department-registered supplier after approval",
+        "hi": "खरीद from a department-registered supplier after approval"
+      }
+    ],
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/dripirrigation.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "owns_or_leases_agricultural_land",
+      "micro_irrigation_component",
+      "irrigated_land_hectares",
+      "received_sprinkler_subsidy_within_7_years"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-drip"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-drip"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "micro_irrigation_component",
+                  "operator": "eq",
+                  "value": "drip",
+                  "source_ids": [
+                    "rajkisan-drip"
+                  ],
+                  "description": {
+                    "en": "Applicant is seeking drip irrigation assistance",
+                    "hi": "आवेदक is seeking drip irrigation assistance"
+                  }
+                },
+                {
+                  "field": "irrigated_land_hectares",
+                  "operator": "gte",
+                  "value": 0.2,
+                  "source_ids": [
+                    "rajkisan-drip"
+                  ],
+                  "description": {
+                    "en": "At least 0.2 hectares of irrigated cultivable land",
+                    "hi": "कम से कम 0.2 hectares of irrigated cultivable land"
+                  }
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "micro_irrigation_component",
+                  "operator": "eq",
+                  "value": "sprinkler",
+                  "source_ids": [
+                    "rajkisan-sprinkler"
+                  ],
+                  "description": {
+                    "en": "Applicant is seeking sprinkler assistance",
+                    "hi": "आवेदक is seeking sprinkler assistance"
+                  }
+                },
+                {
+                  "field": "owns_or_leases_agricultural_land",
+                  "operator": "eq",
+                  "value": true,
+                  "source_ids": [
+                    "rajkisan-sprinkler"
+                  ],
+                  "description": {
+                    "en": "Applicant owns agricultural land",
+                    "hi": "आवेदक के पास कृषि भूमि का स्वामित्व है"
+                  }
+                },
+                {
+                  "field": "received_sprinkler_subsidy_within_7_years",
+                  "operator": "eq",
+                  "value": false,
+                  "source_ids": [
+                    "rajkisan-sprinkler"
+                  ],
+                  "description": {
+                    "en": "No sprinkler benefit was received in the previous seven years",
+                    "hi": "कोई sprinkler benefit was received in the previous seven years"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-drip",
+        "title": "Raj Kisan: Drip Irrigation",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/dripirrigation.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: assistance, eligibility, application, important points, validity",
+        "evidence": "Defines 0.2 ha irrigated-land minimum, 50%/70% rates, five-hectare cap, documents, approval/verification, and current-financial-year validity.",
+        "verification_status": "verified"
+      },
+      {
+        "source_id": "rajkisan-sprinkler",
+        "title": "Raj Kisan: Sprinkler and Rain Gun",
+        "url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/sprinklerandraingun.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: assistance, eligibility, application, important points, validity",
+        "evidence": "Defines ownership, 50%/60% rates, seven-year repeat-benefit rule, registered supplier and verification requirements, and current-financial-year validity.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-drip"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "agricultural-machinery-assistance",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Agricultural Machinery Assistance",
+      "hi": "कृषि यंत्र सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year assistance for eligible farmers purchasing approved agricultural machinery.",
+      "hi": "अनुमोदित कृषि यंत्र खरीदने वाले पात्र किसानों के लिए चालू वित्तीय वर्ष की सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Agriculture Department, Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "40%–50% of cost subject to farmer category, approved machinery type, horsepower, and item-specific caps",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 40%–50% of cost subject to farmer category, approved machinery type, horsepower, and item-specific caps"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      },
+      {
+        "en": "Tractor registration or required affidavit for tractor-driven machinery",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Tractor registration or required affidavit for tractor-driven machinery"
+      },
+      {
+        "en": "Small/marginal farmer certificate where applicable",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Small/marginal farmer certificate where applicable"
+      },
+      {
+        "en": "Purchase bill from an approved source after administrative approval",
+        "hi": "खरीद bill from an approved source after administrative approval"
+      }
+    ],
+    "application_url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "owns_or_leases_agricultural_land",
+      "machinery_is_tractor_driven",
+      "tractor_registered_to_applicant",
+      "received_same_machinery_subsidy_within_3_years"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-machinery"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-machinery"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "field": "owns_or_leases_agricultural_land",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-machinery"
+          ],
+          "description": {
+            "en": "Applicant owns agricultural land or is named in the undivided-family revenue record",
+            "hi": "आवेदक owns agricultural land or is named in the undivided-family revenue record"
+          }
+        },
+        {
+          "field": "received_same_machinery_subsidy_within_3_years",
+          "operator": "eq",
+          "value": false,
+          "source_ids": [
+            "rajkisan-machinery"
+          ],
+          "description": {
+            "en": "Applicant has not received subsidy for the same machinery type in the previous three years",
+            "hi": "आवेदक has not received subsidy for the same machinery type in the previous three years"
+          }
+        },
+        {
+          "any": [
+            {
+              "field": "machinery_is_tractor_driven",
+              "operator": "eq",
+              "value": false,
+              "source_ids": [
+                "rajkisan-machinery"
+              ],
+              "description": {
+                "en": "Requested machinery is not tractor-driven",
+                "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Requested machinery is not tractor-driven"
+              }
+            },
+            {
+              "all": [
+                {
+                  "field": "machinery_is_tractor_driven",
+                  "operator": "eq",
+                  "value": true,
+                  "source_ids": [
+                    "rajkisan-machinery"
+                  ],
+                  "description": {
+                    "en": "Requested machinery is tractor-driven",
+                    "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Requested machinery is tractor-driven"
+                  }
+                },
+                {
+                  "field": "tractor_registered_to_applicant",
+                  "operator": "eq",
+                  "value": true,
+                  "source_ids": [
+                    "rajkisan-machinery"
+                  ],
+                  "description": {
+                    "en": "The tractor is registered to the applicant",
+                    "hi": "यह tractor is registered to the applicant"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-machinery",
+        "title": "Raj Kisan: Agricultural Machinery",
+        "url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: assistance, eligibility, detailed rate table, supply source, purchase, application, payment, validity",
+        "evidence": "Defines ownership and tractor-registration rules, three-year same-item limit, maximum three different items in one financial year, 40–50% category rates and item caps, approved suppliers, documents, and current-financial-year validity.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The Agriculture Department makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय कृषि विभाग करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-machinery"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pm-kusum-rajasthan",
+    "version": "2026-11-current-fy-audit1",
+    "status": "verified",
+    "name": {
+      "en": "PM-KUSUM Solar Pump Support in Rajasthan",
+      "hi": "राजस्थान में पीएम-कुसुम सौर पंप सहायता"
+    },
+    "summary": {
+      "en": "Current-financial-year PM-KUSUM Component B solar-pump support for eligible Rajasthan farmers without an agricultural electricity connection.",
+      "hi": "कृषि विद्युत कनेक्शन के बिना पात्र राजस्थान किसानों के लिए पीएम-कुसुम घटक-बी सौर पंप सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Renewable energy / agriculture authorities",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      {
+        "en": "30% central plus 30% state assistance; farmer bears 40% and may finance up to 30%",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 30% central plus 30% state assistance; farmer bears 40% and may finance up to 30%"
+      },
+      {
+        "en": "Pump options from 3 HP to 10 HP; subsidy is payable only up to 7.5 HP capacity",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Pump options from 3 HP to 10 HP; subsidy is payable only up to 7.5 HP capacity"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Current land record/copy of jamabandi as specified by Raj Kisan",
+        "hi": "राज किसान के अनुसार वर्तमान भूमि रिकॉर्ड/जमाबंदी की प्रति"
+      },
+      {
+        "en": "Farmer identity/family record required by the official application process",
+        "hi": "आधिकारिक आवेदन प्रक्रिया के अनुसार किसान पहचान/परिवार रिकॉर्ड"
+      },
+      {
+        "en": "Water-source/storage-structure evidence",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Water-source/storage-structure evidence"
+      },
+      {
+        "en": "Required self-declarations and implementing-firm technical survey/agreement",
+        "hi": "आवश्यक self-declarations and implementing-firm technical survey/agreement"
+      }
+    ],
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/solarpumpset.html",
+    "required_profile_fields": [
+      "resident_state",
+      "is_farmer",
+      "has_agricultural_electricity_connection",
+      "uses_required_micro_irrigation",
+      "solar_pump_requested_hp",
+      "agricultural_land_hectares"
+    ],
+    "unresolved_conditions": [],
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "rajkisan-kusum-b"
+          ],
+          "description": {
+            "en": "Applicant is a Rajasthan resident",
+            "hi": "आवेदक राजस्थान का निवासी है"
+          }
+        },
+        {
+          "field": "is_farmer",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-kusum-b"
+          ],
+          "description": {
+            "en": "Applicant is a farmer",
+            "hi": "आवेदक किसान है"
+          }
+        },
+        {
+          "field": "has_agricultural_electricity_connection",
+          "operator": "eq",
+          "value": false,
+          "source_ids": [
+            "rajkisan-kusum-b"
+          ],
+          "description": {
+            "en": "Applicant does not have an agricultural electricity connection",
+            "hi": "आवेदक does not have an agricultural electricity connection"
+          }
+        },
+        {
+          "field": "uses_required_micro_irrigation",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "rajkisan-kusum-b"
+          ],
+          "description": {
+            "en": "Required drip, mini-sprinkler, sprinkler, or other stated water-saving use will be used",
+            "hi": "आवश्यक drip, mini-sprinkler, sprinkler, or other stated water-saving use will be used"
+          }
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "solar_pump_requested_hp",
+                  "operator": "eq",
+                  "value": 3,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant requests a 3 HP solar pump",
+                    "hi": "आवेदक requests a 3 HP solar pump"
+                  }
+                },
+                {
+                  "field": "agricultural_land_hectares",
+                  "operator": "gte",
+                  "value": 0.4,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant owns at least 0.4 hectares required for 3 HP",
+                    "hi": "आवेदक owns at least 0.4 hectares required for 3 HP"
+                  }
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "solar_pump_requested_hp",
+                  "operator": "eq",
+                  "value": 5,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant requests a 5 HP solar pump",
+                    "hi": "आवेदक requests a 5 HP solar pump"
+                  }
+                },
+                {
+                  "field": "agricultural_land_hectares",
+                  "operator": "gte",
+                  "value": 0.75,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant owns at least 0.75 hectares required for 5 HP",
+                    "hi": "आवेदक owns at least 0.75 hectares required for 5 HP"
+                  }
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "solar_pump_requested_hp",
+                  "operator": "eq",
+                  "value": 7.5,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant requests a 7.5 HP solar pump",
+                    "hi": "आवेदक requests a 7.5 HP solar pump"
+                  }
+                },
+                {
+                  "field": "agricultural_land_hectares",
+                  "operator": "gte",
+                  "value": 1.0,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant owns at least 1 hectares required for 7.5 HP",
+                    "hi": "आवेदक owns at least 1 hectares required for 7.5 HP"
+                  }
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "solar_pump_requested_hp",
+                  "operator": "eq",
+                  "value": 10,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant requests a 10 HP solar pump",
+                    "hi": "आवेदक requests a 10 HP solar pump"
+                  }
+                },
+                {
+                  "field": "agricultural_land_hectares",
+                  "operator": "gte",
+                  "value": 1.5,
+                  "source_ids": [
+                    "rajkisan-kusum-b"
+                  ],
+                  "description": {
+                    "en": "Applicant owns at least 1.5 hectares required for 10 HP",
+                    "hi": "आवेदक owns at least 1.5 hectares required for 10 HP"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "rajkisan-kusum-b",
+        "title": "Raj Kisan: PM-KUSUM Component B Solar Pump",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/solarpumpset.html",
+        "authority": "Department of Agriculture, Government of Rajasthan",
+        "retrieved_at": "2026-11-21",
+        "locator": "Sections: purpose, assistance, eligibility, application, other conditions, validity",
+        "evidence": "Defines Component B, 30% central + 30% state support, 3/5/7.5/10 HP land thresholds, no-electricity-connection and water-saving-use conditions, documents/agreements, and current-financial-year validity.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The implementing authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय कार्यान्वयन प्राधिकरण करता है।"
+    },
+    "relevance": {
+      "field": "is_farmer",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "rajkisan-kusum-b"
+      ],
+      "description": {
+        "en": "Farmer status makes this agriculture scheme relevant to the profile",
+        "hi": "किसान स्थिति इस कृषि योजना को प्रोफ़ाइल के लिए प्रासंगिक बनाती है"
+      }
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pm-kisan",
+    "version": "2026-03-current-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "hi": "प्रधानमंत्री किसान सम्मान निधि (पीएम-किसान)"
+    },
+    "summary": {
+      "en": "Nationwide income support for eligible cultivable landholding farmer families, subject to specified higher-economic-status exclusions.",
+      "hi": "निर्धारित अपवर्जनों के अधीन पात्र कृषि भूमि धारक किसान परिवारों के लिए आय सहायता।"
+    },
+    "category": "agriculture",
+    "department": "Ministry of Agriculture and Farmers Welfare, Government of India",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2019-02-01",
+    "valid_to": null,
+    "benefits": [
+      {
+        "en": "₹6,000 per year in three equal installments through DBT to an Aadhaar-seeded bank account",
+        "hi": "आधार से जुड़े बैंक खाते में डीबीटी द्वारा तीन समान किस्तों में ₹6,000 प्रति वर्ष"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Land-record details showing cultivable landholding",
+        "hi": "कृषि भूमि स्वामित्व दर्शाने वाले भूमि रिकॉर्ड"
+      },
+      {
+        "en": "Aadhaar and Aadhaar-seeded bank-account details",
+        "hi": "आधार और आधार से जुड़े बैंक खाते का विवरण"
+      },
+      {
+        "en": "Self-declaration regarding exclusion categories",
+        "hi": "अपवर्जन श्रेणियों के संबंध में स्व-घोषणा"
+      }
+    ],
+    "application_url": "https://pmkisan.gov.in/",
+    "required_profile_fields": [
+      "resident_state",
+      "owns_cultivable_land",
+      "has_pmkisan_exclusion"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "owns_cultivable_land",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "pmkisan-guidelines"
+      ],
+      "description": {
+        "en": "Cultivable landholding makes PM-KISAN relevant to the profile",
+        "hi": "कृषि भूमि स्वामित्व पीएम-किसान को प्रोफ़ाइल के लिए प्रासंगिक बनाता है"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "owns_cultivable_land",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmkisan-guidelines",
+            "pmkisan-current"
+          ],
+          "description": {
+            "en": "Farmer family owns cultivable land",
+            "hi": "किसान परिवार के पास कृषि योग्य भूमि है"
+          }
+        },
+        {
+          "field": "has_pmkisan_exclusion",
+          "operator": "eq",
+          "value": false,
+          "source_ids": [
+            "pmkisan-guidelines"
+          ],
+          "description": {
+            "en": "No listed higher-economic-status exclusion applies",
+            "hi": "सूचीबद्ध उच्च आर्थिक स्थिति का कोई अपवर्जन लागू नहीं है"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "pmkisan-guidelines",
+        "title": "PM-KISAN Operational Guidelines revised 29 March 2020",
+        "url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+        "authority": "Ministry of Agriculture and Farmers Welfare, Government of India",
+        "retrieved_at": "2026-11-14",
+        "locator": "Sections 2–6, 9–11",
+        "evidence": "Defines landholding farmer family, ₹6,000 annual DBT benefit, exclusion categories, beneficiary data and implementation process.",
+        "verification_status": "verified"
+      },
+      {
+        "source_id": "pmkisan-current",
+        "title": "PIB: PM-KISAN implementation through 21 installments",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237740&lang=1&reg=3",
+        "authority": "Press Information Bureau, Government of India",
+        "retrieved_at": "2026-11-14",
+        "locator": "10 March 2026 press release",
+        "evidence": "Confirms in March 2026 that cultivable landholding remains primary eligibility, ₹6,000 is paid in three installments, Aadhaar-seeded accounts are used, and self/mobile/web/CSC registration modes exist.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pmfby-rajasthan-2026",
+    "version": "kharif-2026-rabi-2026-27-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Pradhan Mantri Fasal Bima Yojana — Rajasthan 2026–27",
+      "hi": "प्रधानमंत्री फसल बीमा योजना — राजस्थान 2026–27"
+    },
+    "summary": {
+      "en": "Voluntary crop insurance for eligible loanee, non-loanee and sharecropper farmers growing notified crops in notified Rajasthan areas for Kharif 2026 and Rabi 2026–27.",
+      "hi": "खरीफ 2026 और रबी 2026–27 में अधिसूचित क्षेत्र व फसल के पात्र ऋणी, गैर-ऋणी और बंटाईदार किसानों के लिए स्वैच्छिक फसल बीमा।"
+    },
+    "category": "agriculture",
+    "department": "Agriculture Department, Government of Rajasthan",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2026-07-27",
+    "valid_to": "2026-12-31",
+    "benefits": [
+      {
+        "en": "Insurance protection for notified crops against specified natural and weather risks, including eligible post-harvest losses",
+        "hi": "अधिसूचित फसलों के लिए निर्दिष्ट प्राकृतिक और मौसम जोखिमों सहित पात्र कटाई-पश्चात नुकसान का बीमा संरक्षण"
+      },
+      {
+        "en": "Farmer premium capped at 2% for Kharif, 1.5% for Rabi, and 5% for annual commercial/horticultural crops",
+        "hi": "किसान प्रीमियम खरीफ में अधिकतम 2%, रबी में 1.5% और वार्षिक वाणिज्यिक/बागवानी फसलों में 5%"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Correct land, crop, bank-account, Aadhaar and AgriStack ID information",
+        "hi": "सही भूमि, फसल, बैंक खाता, आधार और एग्रीस्टैक आईडी जानकारी"
+      },
+      {
+        "en": "Applicable declaration for loanee farmers who choose to opt out",
+        "hi": "योजना से बाहर रहने वाले ऋणी किसानों के लिए लागू घोषणा-पत्र"
+      }
+    ],
+    "application_url": "https://pmfby.gov.in/",
+    "required_profile_fields": [
+      "resident_state",
+      "pmfby_farmer_type",
+      "crop_is_notified",
+      "area_is_notified",
+      "applying_before_deadline"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "pmfby_farmer_type",
+      "operator": "in",
+      "value": [
+        "loanee",
+        "non_loanee",
+        "eligible_sharecropper"
+      ],
+      "source_ids": [
+        "pmfby-rj-2026"
+      ],
+      "description": {
+        "en": "Applicant reports an eligible PMFBY farmer type",
+        "hi": "आवेदक पात्र पीएमएफबीवाई किसान प्रकार बताता है"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "resident_state",
+          "operator": "eq",
+          "value": "Rajasthan",
+          "source_ids": [
+            "pmfby-rj-2026"
+          ],
+          "description": {
+            "en": "Applicant is in Rajasthan",
+            "hi": "आवेदक राजस्थान में है"
+          }
+        },
+        {
+          "field": "pmfby_farmer_type",
+          "operator": "in",
+          "value": [
+            "loanee",
+            "non_loanee",
+            "eligible_sharecropper"
+          ],
+          "source_ids": [
+            "pmfby-rj-2026"
+          ],
+          "description": {
+            "en": "Applicant is a loanee, non-loanee, or eligible sharecropper farmer",
+            "hi": "आवेदक ऋणी, गैर-ऋणी या पात्र बंटाईदार किसान है"
+          }
+        },
+        {
+          "field": "crop_is_notified",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmfby-rj-2026"
+          ],
+          "description": {
+            "en": "Crop is notified for the current season",
+            "hi": "फसल वर्तमान मौसम के लिए अधिसूचित है"
+          }
+        },
+        {
+          "field": "area_is_notified",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmfby-rj-2026"
+          ],
+          "description": {
+            "en": "Farm is in a notified insurance unit",
+            "hi": "खेत अधिसूचित बीमा इकाई में है"
+          }
+        },
+        {
+          "field": "applying_before_deadline",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmfby-rj-2026"
+          ],
+          "description": {
+            "en": "Application is before the applicable seasonal deadline",
+            "hi": "आवेदन लागू मौसमी अंतिम तिथि से पहले है"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "pmfby-rj-2026",
+        "title": "Rajasthan PMFBY implementation for Kharif 2026 and Rabi 2026–27",
+        "url": "https://industries.rajasthan.gov.in/press-release/945/5/247799",
+        "authority": "Government of Rajasthan",
+        "retrieved_at": "2026-11-14",
+        "locator": "Press release dated 27 July 2026",
+        "evidence": "Confirms 41-district implementation, notified crops, eligible farmer types, voluntary participation, deadlines, enrollment channels, premium caps, covered risks and required information.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "nikshay-poshan",
+    "version": "2024-11-current-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Ni-kshay Poshan Yojana",
+      "hi": "नि-क्षय पोषण योजना"
+    },
+    "summary": {
+      "en": "Nationwide monthly nutritional support for notified TB patients during anti-TB treatment.",
+      "hi": "उपचार अवधि के दौरान अधिसूचित टीबी रोगियों के लिए राष्ट्रव्यापी मासिक पोषण सहायता।"
+    },
+    "category": "health",
+    "department": "Ministry of Health and Family Welfare, Government of India",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2024-11-01",
+    "valid_to": null,
+    "benefits": [
+      {
+        "en": "₹1,000 per month for the entire duration of anti-TB treatment from 1 November 2024",
+        "hi": "1 नवंबर 2024 से टीबी उपचार की पूरी अवधि के लिए ₹1,000 प्रति माह"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "TB notification/registration in the Nikshay portal",
+        "hi": "निक्षय पोर्टल में टीबी अधिसूचना/पंजीकरण"
+      },
+      {
+        "en": "Beneficiary bank-account details for DBT as captured by the program",
+        "hi": "कार्यक्रम द्वारा दर्ज डीबीटी हेतु लाभार्थी बैंक खाता विवरण"
+      }
+    ],
+    "application_url": "https://tbcindia.mohfw.gov.in/",
+    "required_profile_fields": [
+      "is_notified_tb_patient",
+      "is_on_tb_treatment"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "is_notified_tb_patient",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "nikshay-original",
+        "nikshay-current"
+      ],
+      "description": {
+        "en": "Notified TB-patient status makes nutritional support relevant",
+        "hi": "अधिसूचित टीबी रोगी स्थिति पोषण सहायता को प्रासंगिक बनाती है"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "is_notified_tb_patient",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "nikshay-original",
+            "nikshay-current"
+          ],
+          "description": {
+            "en": "Patient is notified and registered in Nikshay",
+            "hi": "रोगी अधिसूचित है और निक्षय में पंजीकृत है"
+          }
+        },
+        {
+          "field": "is_on_tb_treatment",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "nikshay-original",
+            "nikshay-current"
+          ],
+          "description": {
+            "en": "Patient is on anti-TB treatment",
+            "hi": "रोगी टीबी उपचार पर है"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "nikshay-original",
+        "title": "Nutritional Support to TB Patients — Scheme Details",
+        "url": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf",
+        "authority": "Central TB Division, Ministry of Health and Family Welfare",
+        "retrieved_at": "2026-11-14",
+        "locator": "Scheme details, sections 2–4",
+        "evidence": "Defines beneficiaries as all notified TB patients, requires Nikshay notification/registration, and describes DBT/in-kind administration for treatment duration.",
+        "verification_status": "verified"
+      },
+      {
+        "source_id": "nikshay-current",
+        "title": "PIB: Ni-kshay Poshan support doubled",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200795&lang=1&reg=3",
+        "authority": "Press Information Bureau, Government of India",
+        "retrieved_at": "2026-11-14",
+        "locator": "9 December 2025 press release",
+        "evidence": "Confirms ₹1,000 per month from 1 November 2024 for the entire duration of treatment and nationwide Nikshay use.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pmuy",
+    "version": "2026-11-current-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+      "hi": "प्रधानमंत्री उज्ज्वला योजना (पीएमयूवाई)"
+    },
+    "summary": {
+      "en": "Deposit-free LPG connections and initial cooking-gas support for adult women from poor households without an existing household OMC LPG connection.",
+      "hi": "गरीब परिवारों की वयस्क महिलाओं को, जिनके परिवार में पहले से तेल विपणन कंपनी का एलपीजी कनेक्शन नहीं है, जमा-रहित एलपीजी कनेक्शन और प्रारंभिक सहायता।"
+    },
+    "category": "social",
+    "department": "Ministry of Petroleum and Natural Gas, Government of India",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2016-05-01",
+    "valid_to": null,
+    "benefits": [
+      {
+        "en": "Government cash assistance of ₹2,050 for a 14.2 kg cylinder connection or ₹1,300 for a 5 kg cylinder connection",
+        "hi": "सरकारी cash assistance of ₹2,050 for a 14.2 kg cylinder connection or ₹1,300 for a 5 kg cylinder connection"
+      },
+      {
+        "en": "Deposit-free LPG connection with the first refill and stove provided free by Oil Marketing Companies",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Deposit-free LPG connection with the first refill and stove provided free by Oil Marketing Companies"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "KYC application form and applicant Aadhaar",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): KYC application form and applicant Aadhaar"
+      },
+      {
+        "en": "Address proof when the current address differs from Aadhaar",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Address proof when the current address differs from Aadhaar"
+      },
+      {
+        "en": "Ration card or other state document certifying family composition",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Ration card or other state document certifying family composition"
+      },
+      {
+        "en": "Aadhaar copies of adult family members, bank-account details, and deprivation declaration",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Aadhaar copies of adult family members, bank-account details, and deprivation declaration"
+      }
+    ],
+    "application_url": "https://pmuy.gov.in/",
+    "required_profile_fields": [
+      "age",
+      "gender",
+      "household_has_lpg_connection",
+      "is_poor_household"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "gender",
+      "operator": "eq",
+      "value": "female",
+      "source_ids": [
+        "pmuy-current"
+      ],
+      "description": {
+        "en": "PMUY accepts applications from adult women",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): PMUY accepts applications from adult women"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "gender",
+          "operator": "eq",
+          "value": "female",
+          "source_ids": [
+            "pmuy-current"
+          ],
+          "description": {
+            "en": "Applicant is a woman",
+            "hi": "आवेदक महिला है"
+          }
+        },
+        {
+          "field": "age",
+          "operator": "gte",
+          "value": 18,
+          "source_ids": [
+            "pmuy-current"
+          ],
+          "description": {
+            "en": "Applicant is at least 18 years old",
+            "hi": "आवेदक की आयु कम से कम 18 वर्ष है"
+          }
+        },
+        {
+          "field": "household_has_lpg_connection",
+          "operator": "eq",
+          "value": false,
+          "source_ids": [
+            "pmuy-current"
+          ],
+          "description": {
+            "en": "No OMC LPG connection exists in the household",
+            "hi": "कोई OMC LPG connection exists in the household"
+          }
+        },
+        {
+          "field": "is_poor_household",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmuy-current"
+          ],
+          "description": {
+            "en": "Applicant belongs to a poor household and can submit the prescribed deprivation declaration",
+            "hi": "आवेदक belongs to a poor household and can submit the prescribed deprivation declaration"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "pmuy-current",
+        "title": "Pradhan Mantri Ujjwala Yojana — eligibility, documents and benefits",
+        "url": "https://pmuy.gov.in/",
+        "authority": "Ministry of Petroleum and Natural Gas, Government of India",
+        "retrieved_at": "2026-11-21",
+        "locator": "General Information: Eligibility Criteria, Documents Required, and PMUY Benefits",
+        "evidence": "Lists woman aged 18 or older, no OMC LPG connection in the household, and poor-household deprivation declaration as criteria; lists KYC/family/bank documents and current connection assistance, free first refill, and stove.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जाँच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pmsby",
+    "version": "2025-12-current-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "hi": "प्रधानमंत्री सुरक्षा बीमा योजना (पीएमएसबीवाई)"
+    },
+    "summary": {
+      "en": "Renewable one-year personal accident insurance for eligible participating bank or post-office account holders aged 18 to 70.",
+      "hi": "18 से 70 वर्ष के पात्र बैंक या डाकघर खाताधारकों के लिए नवीकरणीय एक-वर्षीय व्यक्तिगत दुर्घटना बीमा।"
+    },
+    "category": "social",
+    "department": "Department of Financial Services, Ministry of Finance, Government of India",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2015-06-01",
+    "valid_to": null,
+    "benefits": [
+      {
+        "en": "₹2 lakh for accidental death or specified total disability and ₹1 lakh for specified partial disability",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): ₹2 lakh for accidental death or specified total disability and ₹1 lakh for specified partial disability"
+      },
+      {
+        "en": "Renewable annual cover for a premium of ₹20 per member, paid by auto-debit",
+        "hi": "नवीकरणीय annual cover for a premium of ₹20 per member, paid by auto-debit"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Prescribed enrollment and auto-debit consent/declaration through a participating bank or post office",
+        "hi": "निर्धारित enrollment and auto-debit consent/declaration through a participating bank or post office"
+      }
+    ],
+    "application_url": "https://financialservices.gov.in/pmsby",
+    "required_profile_fields": [
+      "age",
+      "has_participating_bank_account"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "has_participating_bank_account",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "pmsby-current"
+      ],
+      "description": {
+        "en": "A participating bank or post-office account makes PMSBY relevant",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): A participating bank or post-office account makes PMSBY relevant"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "age",
+          "operator": "gte",
+          "value": 18,
+          "source_ids": [
+            "pmsby-current"
+          ],
+          "description": {
+            "en": "Applicant is at least 18 years old",
+            "hi": "आवेदक की आयु कम से कम 18 वर्ष है"
+          }
+        },
+        {
+          "field": "age",
+          "operator": "lte",
+          "value": 70,
+          "source_ids": [
+            "pmsby-current"
+          ],
+          "description": {
+            "en": "Applicant is no more than 70 years old",
+            "hi": "आवेदक is no more than 70 years old"
+          }
+        },
+        {
+          "field": "has_participating_bank_account",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmsby-current"
+          ],
+          "description": {
+            "en": "Applicant has an individual account at a participating bank or post office",
+            "hi": "आवेदक has an individual account at a participating bank or post office"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "pmsby-current",
+        "title": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+        "url": "https://financialservices.gov.in/pmsby",
+        "authority": "Department of Financial Services, Ministry of Finance, Government of India",
+        "retrieved_at": "2026-11-21",
+        "locator": "Page updated 24 December 2025; benefits, eligibility, premium, and enrollment FAQ sections",
+        "evidence": "Defines participating bank/post-office individual account holders aged 18–70, ₹20 annual auto-debit premium, and ₹1–2 lakh accidental death/disability benefits.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जाँच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pmjjby",
+    "version": "2025-12-current-audit1",
+    "status": "verified",
+    "name": {
+      "en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+      "hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (पीएमजेजेबीवाई)"
+    },
+    "summary": {
+      "en": "Renewable one-year life insurance for eligible participating bank or post-office account holders aged 18 to 50.",
+      "hi": "18 से 50 वर्ष के पात्र बैंक या डाकघर खाताधारकों के लिए नवीकरणीय एक-वर्षीय जीवन बीमा।"
+    },
+    "category": "social",
+    "department": "Department of Financial Services, Ministry of Finance, Government of India",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2015-06-01",
+    "valid_to": null,
+    "benefits": [
+      {
+        "en": "₹2 lakh payable to the nominee on the subscriber’s death due to any cause",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): ₹2 lakh payable to the nominee on the subscriber’s death due to any cause"
+      },
+      {
+        "en": "Renewable annual cover for ₹436, with official pro-rata premiums for first-time mid-year enrollment",
+        "hi": "नवीकरणीय annual cover for ₹436, with official pro-rata premiums for first-time mid-year enrollment"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Prescribed enrollment and auto-debit consent/declaration through a participating bank or post office",
+        "hi": "निर्धारित enrollment and auto-debit consent/declaration through a participating bank or post office"
+      }
+    ],
+    "application_url": "https://financialservices.gov.in/pmjjby",
+    "required_profile_fields": [
+      "age",
+      "has_participating_bank_account"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "has_participating_bank_account",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "pmjjby-current"
+      ],
+      "description": {
+        "en": "A participating bank or post-office account makes PMJJBY relevant",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): A participating bank or post-office account makes PMJJBY relevant"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "age",
+          "operator": "gte",
+          "value": 18,
+          "source_ids": [
+            "pmjjby-current"
+          ],
+          "description": {
+            "en": "Applicant is at least 18 years old",
+            "hi": "आवेदक की आयु कम से कम 18 वर्ष है"
+          }
+        },
+        {
+          "field": "age",
+          "operator": "lte",
+          "value": 50,
+          "source_ids": [
+            "pmjjby-current"
+          ],
+          "description": {
+            "en": "Applicant is no more than 50 years old at entry",
+            "hi": "आवेदक is no more than 50 years old at entry"
+          }
+        },
+        {
+          "field": "has_participating_bank_account",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmjjby-current"
+          ],
+          "description": {
+            "en": "Applicant has an individual account at a participating bank or post office",
+            "hi": "आवेदक has an individual account at a participating bank or post office"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "pmjjby-current",
+        "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+        "url": "https://financialservices.gov.in/pmjjby",
+        "authority": "Department of Financial Services, Ministry of Finance, Government of India",
+        "retrieved_at": "2026-11-21",
+        "locator": "Page updated 24 December 2025; benefits, eligibility, premium, lien, and enrollment FAQ sections",
+        "evidence": "Defines participating bank/post-office individual account holders aged 18–50, ₹436 annual premium with pro-rata first enrollment, 30-day non-accidental-death lien for new entrants, and ₹2 lakh death cover.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जाँच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  },
+  {
+    "id": "pm-svanidhi",
+    "version": "2026-07-current-audit1",
+    "status": "verified",
+    "name": {
+      "en": "PM Street Vendor’s AtmaNirbhar Nidhi (PM SVANidhi)",
+      "hi": "पीएम स्ट्रीट वेंडर्स आत्मनिर्भर निधि (पीएम स्वनिधि)"
+    },
+    "summary": {
+      "en": "Collateral-free progressive working-capital support and digital-payment incentives for recognized adult street vendors.",
+      "hi": "मान्यता प्राप्त वयस्क पथ विक्रेताओं के लिए बिना जमानत क्रमिक कार्यशील पूंजी सहायता और डिजिटल भुगतान प्रोत्साहन।"
+    },
+    "category": "social",
+    "department": "Ministry of Housing and Urban Affairs and Department of Financial Services, Government of India",
+    "geography": {
+      "country": "India",
+      "state": "Rajasthan"
+    },
+    "valid_from": "2020-06-01",
+    "valid_to": "2030-03-31",
+    "benefits": [
+      {
+        "en": "Collateral-free working-capital loans up to ₹15,000, ₹25,000, and ₹50,000 in progressive tranches",
+        "hi": "बिना जमानत working-capital loans up to ₹15,000, ₹25,000, and ₹50,000 in progressive tranches"
+      },
+      {
+        "en": "7% annual interest subsidy for standard loan accounts and digital-transaction cashback incentives",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 7% annual interest subsidy for standard loan accounts and digital-transaction cashback incentives"
+      },
+      {
+        "en": "UPI-linked RuPay credit card eligibility after successful repayment of the second tranche",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): UPI-linked RuPay credit card eligibility after successful repayment of the second tranche"
+      }
+    ],
+    "required_documents": [
+      {
+        "en": "Certificate of Vending, vendor ID card, or approved Letter of Recommendation",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Certificate of Vending, vendor ID card, or approved Letter of Recommendation"
+      },
+      {
+        "en": "Aadhaar, savings bank account details, and a valid unique UPI ID linked to the account",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Aadhaar, savings bank account details, and a valid unique UPI ID linked to the account"
+      }
+    ],
+    "application_url": "https://pmsvanidhi.mohua.gov.in/",
+    "required_profile_fields": [
+      "age",
+      "is_street_vendor",
+      "has_vendor_certificate_or_lor"
+    ],
+    "unresolved_conditions": [],
+    "relevance": {
+      "field": "is_street_vendor",
+      "operator": "eq",
+      "value": true,
+      "source_ids": [
+        "pmsvanidhi-faq-2026"
+      ],
+      "description": {
+        "en": "PM SVANidhi is intended for street vendors and hawkers",
+        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): PM SVANidhi is intended for street vendors and hawkers"
+      }
+    },
+    "eligibility": {
+      "all": [
+        {
+          "field": "age",
+          "operator": "gte",
+          "value": 18,
+          "source_ids": [
+            "pmsvanidhi-faq-2026"
+          ],
+          "description": {
+            "en": "Applicant is at least 18 years old",
+            "hi": "आवेदक की आयु कम से कम 18 वर्ष है"
+          }
+        },
+        {
+          "field": "is_street_vendor",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmsvanidhi-faq-2026"
+          ],
+          "description": {
+            "en": "Applicant is a street vendor or hawker",
+            "hi": "आवेदक is a street vendor or hawker"
+          }
+        },
+        {
+          "field": "has_vendor_certificate_or_lor",
+          "operator": "eq",
+          "value": true,
+          "source_ids": [
+            "pmsvanidhi-faq-2026"
+          ],
+          "description": {
+            "en": "Applicant has a CoV, vendor ID, or approved Letter of Recommendation",
+            "hi": "आवेदक has a CoV, vendor ID, or approved Letter of Recommendation"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "pmsvanidhi-faq-2026",
+        "title": "FAQs on PM SVANidhi Scheme",
+        "url": "https://www.mohua.gov.in/static/uploads/2026/07/12faf90fb59f6a4252ee02dd5f600bb9.pdf",
+        "authority": "Ministry of Housing and Urban Affairs, Government of India",
+        "retrieved_at": "2026-11-21",
+        "locator": "General; Coverage & Eligibility; Implementation & Support; Working Capital Term Loan",
+        "evidence": "Confirms lending through 31 March 2030, age 18+, street-vendor identification, CoV/ID/LoR documentation, ₹15,000/₹25,000/₹50,000 tranches, 7% interest subsidy, digital incentives, and portal/mobile application.",
+        "verification_status": "verified"
+      }
+    ],
+    "disclaimer": {
+      "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+      "hi": "यह केवल प्रारंभिक जाँच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+    },
+    "translation": {
+      "source_language": "en",
+      "hindi_status": "machine_draft",
+      "updated_at": "2026-11-28"
+    }
+  }
+]

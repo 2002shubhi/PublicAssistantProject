@@ -1,0 +1,139 @@
+{
+  "audited_at": "2026-11-21",
+  "method": "Exa search/fetch restricted to authoritative government domains; decisive rules encoded only where current official text and source locators were available.",
+  "verified": [
+    {
+      "scheme_id": "pm-kisan",
+      "status": "verified",
+      "basis": [
+        "PM-KISAN Operational Guidelines revised 29 March 2020",
+        "PIB current implementation confirmation dated 10 March 2026"
+      ],
+      "notes": "The 2026 source confirms current benefit, landholding criterion, Aadhaar-seeded DBT and registration modes; exclusions are encoded from the official operational guidelines."
+    },
+    {
+      "scheme_id": "pmfby-rajasthan-2026",
+      "status": "verified",
+      "basis": [
+        "Government of Rajasthan press release dated 27 July 2026 for Kharif 2026 and Rabi 2026-27"
+      ],
+      "notes": "Screening requires the user to confirm that their crop and area are notified and that they are within the current deadline; the app does not infer these from location/crop lists."
+    },
+    {
+      "scheme_id": "nikshay-poshan",
+      "status": "verified",
+      "basis": [
+        "Central TB Division scheme details defining notified TB-patient eligibility",
+        "PIB confirmation dated 9 December 2025 of Rs 1,000/month effective 1 November 2024"
+      ],
+      "notes": "Eligibility is limited to notified Nikshay-registered TB patients on treatment; final payment depends on program verification and beneficiary details."
+    },
+    {
+      "scheme_id": "pmuy",
+      "status": "verified",
+      "basis": [
+        "Pradhan Mantri Ujjwala Yojana — eligibility, documents and benefits"
+      ],
+      "notes": "Lists woman aged 18 or older, no OMC LPG connection in the household, and poor-household deprivation declaration as criteria; lists KYC/family/bank documents and current connection assistance, free first refill, and stove."
+    },
+    {
+      "scheme_id": "pmsby",
+      "status": "verified",
+      "basis": [
+        "Pradhan Mantri Suraksha Bima Yojana (PMSBY)"
+      ],
+      "notes": "Defines participating bank/post-office individual account holders aged 18–70, ₹20 annual auto-debit premium, and ₹1–2 lakh accidental death/disability benefits."
+    },
+    {
+      "scheme_id": "pmjjby",
+      "status": "verified",
+      "basis": [
+        "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)"
+      ],
+      "notes": "Defines participating bank/post-office individual account holders aged 18–50, ₹436 annual premium with pro-rata first enrollment, 30-day non-accidental-death lien for new entrants, and ₹2 lakh death cover."
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "status": "verified",
+      "basis": [
+        "FAQs on PM SVANidhi Scheme"
+      ],
+      "notes": "Confirms lending through 31 March 2030, age 18+, street-vendor identification, CoV/ID/LoR documentation, ₹15,000/₹25,000/₹50,000 tranches, 7% interest subsidy, digital incentives, and portal/mobile application."
+    },
+    {
+      "scheme_id": "farm-pond-subsidy",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: Farm Pond (Khet Talai)"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    },
+    {
+      "scheme_id": "irrigation-pipeline-subsidy",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: Irrigation Pipeline"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    },
+    {
+      "scheme_id": "agricultural-fencing-subsidy",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: Agricultural Fencing"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    },
+    {
+      "scheme_id": "diggi-water-storage-subsidy",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: Diggi Water Storage"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    },
+    {
+      "scheme_id": "micro-irrigation-assistance",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: Drip Irrigation",
+        "Raj Kisan: Sprinkler and Rain Gun"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    },
+    {
+      "scheme_id": "agricultural-machinery-assistance",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: Agricultural Machinery"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    },
+    {
+      "scheme_id": "pm-kusum-rajasthan",
+      "status": "verified",
+      "basis": [
+        "Raj Kisan: PM-KUSUM Component B Solar Pump"
+      ],
+      "notes": "Direct first-party Raj Kisan page provides current-financial-year eligibility, benefits, documents and process. Encoded screening covers user-answerable decisive rules; administrative approval, supplier, document and physical verification remain with the department."
+    }
+  ],
+  "audited_but_not_verified": [
+    {
+      "scheme_id": "maa-health-insurance",
+      "reason": "Current official press releases confirm program activity and expansion, but a consolidated current beneficiary-category, contribution, document and application rule source was not found."
+    },
+    {
+      "scheme_id": "rajasthan-disability-support",
+      "reason": "The official pension page links base rules and multiple amendments; a consolidated current rule set could not be established safely from the available crawl."
+    },
+    {
+      "scheme_id": "janani-shishu-suraksha",
+      "reason": "An official Rajasthan page provides statewide purpose and benefits, but no current revision/effective version or complete document/access rules were found."
+    },
+    {
+      "scheme_id": "pmmvy-2",
+      "reason": "The 2022 Gazette and Mission Shakti guidelines provide detailed rules, but the located Mission Shakti document states a 2021-22 to 2025-26 implementation period; continuation/current amendments must be confirmed before encoding as current."
+    }
+  ]
+}
