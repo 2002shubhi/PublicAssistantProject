@@ -113,6 +113,8 @@ def get_speech_adapter() -> SpeechAdapter:
 
 
 def transcribe_audio(audio: bytes, content_type: str, language: Language, adapter: SpeechAdapter | None = None) -> str:
+    # Browsers label recordings like "audio/webm;codecs=opus"; only the base type matters.
+    content_type = content_type.split(";")[0].strip().lower()
     if content_type not in SUPPORTED_AUDIO_TYPES:
         raise UnsupportedAudioError(content_type)
     if len(audio) > MAX_AUDIO_BYTES:

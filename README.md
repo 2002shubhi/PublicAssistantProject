@@ -31,6 +31,31 @@ potential match | likely not a match | insufficient information
 
 The future RAG layer may explain official text, retrieve application guidance, or ask questions. It should not independently make the eligibility decision.
 
+## Run on Windows (PowerShell)
+
+```powershell
+cd PublicAssistantProject
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+Open `http://localhost:8501`. Tests: `$env:PYTHONPATH="backend"; .\.venv\Scripts\python.exe -m pytest -q backend/tests`.
+
+## Keys and settings (optional)
+
+The app works **without any key**: the Guided screening is fully local, and the chat answers straight from the reviewed catalog (English and Hindi). Add a key only if you want the AI chat that understands free-form sentences and extracts your profile from them.
+
+1. Copy `backend/.env.example` to a file named `.env` in the project root (it is ignored by git).
+2. Open `.env` in a text editor and fill in `GEMINI_API_KEY=` (the default provider), or set `LLM_PROVIDER=anthropic` and fill `ANTHROPIC_API_KEY=`.
+3. Restart the app. Never paste keys into chat or commit `.env`.
+
+## Voice
+
+- **Speak a question / hear an answer (no key needed):** the Voice panel under the chat uses the browser's own speech features. Use **Chrome or Edge** on `http://localhost` or an `https://` address, allow the microphone when asked, speak, check the text that appears in the chat box, then press Enter. Speech recognition in Chrome/Edge uses the browser vendor's online service, so it needs internet.
+- **Hindi:** recognition works in Chrome/Edge (language `hi-IN`). Reading answers aloud needs a Hindi voice on the device: on Windows go to *Settings > Time & language > Speech > Add voices* and add Hindi, or use Edge, which offers online Hindi voices.
+- **Optional server speech (needs `GEMINI_API_KEY`):** when a Gemini key is set, the Voice panel also shows a recorder and a "Listen with Gemini voice" button that work in any browser, including Firefox.
+
 ## Run the Streamlit app
 
 ```bash

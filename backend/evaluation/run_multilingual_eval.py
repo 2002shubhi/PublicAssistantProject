@@ -18,7 +18,7 @@ from evaluation.metrics import precision_recall_f1, retrieval_metrics
 
 
 def load_cases(path: Path) -> list[dict]:
-    cases = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    cases = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
     ids = [case["id"] for case in cases]
     if len(ids) != len(set(ids)):
         raise ValueError("Duplicate case IDs")
@@ -101,15 +101,15 @@ def summarize(rows: list[dict], live: bool, requests: int) -> dict:
 
 def write_report(output: Path, rows: list[dict], metrics: dict, dataset: Path):
     output.mkdir(parents=True, exist_ok=True)
-    (output/"results.jsonl").write_text("".join(json.dumps(row, ensure_ascii=False)+"\n" for row in rows))
+    (output/"results.jsonl").write_text("".join(json.dumps(row, ensure_ascii=False)+"\n" for row in rows), encoding="utf-8")
     metadata={"dataset_sha256": hashlib.sha256(dataset.read_bytes()).hexdigest(), "model": os.getenv("GEMINI_MODEL") if metrics["mode"]=="live-gemini" else None}
     payload={"metadata":metadata, **metrics}
-    (output/"metrics.json").write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n")
+    (output/"metrics.json").write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n", encoding="utf-8")
     language_rows="".join(f"<tr><td>{lang}</td><td>{v['cases']}</td><td>{v['profile_exact_accuracy']:.3f}</td><td>{v['decision_accuracy']:.3f}</td><td>{v['retrieval_recall_at_4']:.3f}</td><td>{v['retrieval_mrr']:.3f}</td></tr>" for lang,v in metrics["by_language"].items())
     failures=[row for row in rows if not row["profile_exact"] or row["decision_correct"]<row["decision_total"]]
     failure_html="".join(f"<li><strong>{html.escape(row['id'])}</strong>: profile_exact={row['profile_exact']}, decisions={row['decision_correct']}/{row['decision_total']}</li>" for row in failures[:20]) or "<li>None</li>"
     report=f'''<!doctype html><meta charset="utf-8"><title>Multilingual Evaluation</title><style>body{{font:16px system-ui;max-width:1000px;margin:40px auto;padding:0 20px;color:#183229}}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid #ccc;padding:9px;text-align:left}}.note{{background:#fff3cd;padding:14px;border-radius:8px}}</style><h1>Multilingual Evaluation Benchmark</h1><p class="note">Mode: <b>{metrics['mode']}</b>. Hindi/Hinglish wording is provisional until bilingual human review. Offline deterministic scores are not model-performance claims.</p><h2>Overall</h2><pre>{html.escape(json.dumps(metrics['overall'],indent=2))}</pre><h2>By language</h2><table><tr><th>Language</th><th>Cases</th><th>Profile exact</th><th>Decision accuracy</th><th>Recall@4</th><th>MRR</th></tr>{language_rows}</table><p>Cross-language decision consistency: {metrics['cross_language_decision_consistency']:.3f}</p><h2>Failures</h2><ul>{failure_html}</ul><h2>Reproducibility</h2><pre>{html.escape(json.dumps(metadata,indent=2))}</pre>'''
-    (output/"report.html").write_text(report)
+    (output/"report.html").write_text(report, encoding="utf-8")
 
 
 def main():

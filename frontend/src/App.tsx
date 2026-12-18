@@ -118,16 +118,21 @@ export default function App() {
   async function screen(event: FormEvent) {
     event.preventDefault()
     setError('')
-    const response = await fetch(`${API}/api/screen`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ profile, categories: category === 'all' ? null : [category], language }),
-    })
-    if (!response.ok) {
-      setError('Screening request failed')
-      return
+    try {
+      const response = await fetch(`${API}/api/screen`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ profile, categories: category === 'all' ? null : [category], language }),
+      })
+      if (!response.ok) {
+        setError('Screening request failed. Please check your answers and try again.')
+        return
+      }
+      setResults(await response.json())
+    } catch {
+      // network error: the API server is probably not running
+      setError('Could not reach the server. Please make sure the API is running and try again.')
     }
-    setResults(await response.json())
   }
 
   async function askChat(event: FormEvent) {
@@ -170,9 +175,11 @@ export default function App() {
         stream.getTracks().forEach((track) => track.stop())
         const blob = new Blob(chunks, { type: next.mimeType || 'audio/webm' })
         const form = new FormData(); form.append('audio', blob, 'question.webm'); form.append('language', language)
-        const response = await fetch(`${API}/api/speech/transcribe`, { method: 'POST', body: form })
-        if (!response.ok) { setChatError(t.unavailable); return }
-        setChatQuestion((await response.json()).transcript)
+        try {
+          const response = await fetch(`${API}/api/speech/transcribe`, { method: 'POST', body: form })
+          if (!response.ok) { setChatError(t.unavailable); return }
+          setChatQuestion((await response.json()).transcript)
+        } catch { setChatError(t.unavailable) }
       }
       next.start(); setRecorder(next); setRecording(true)
     } catch { setChatError(t.unavailable) }
@@ -180,9 +187,11 @@ export default function App() {
 
   async function speak(text: string) {
     const form = new FormData(); form.append('text', text); form.append('language', language)
-    const response = await fetch(`${API}/api/speech/synthesize`, { method: 'POST', body: form })
-    if (!response.ok) { setChatError(t.unavailable); return }
-    const url = URL.createObjectURL(await response.blob()); const audio = new Audio(url); audio.onended = () => URL.revokeObjectURL(url); audio.play()
+    try {
+      const response = await fetch(`${API}/api/speech/synthesize`, { method: 'POST', body: form })
+      if (!response.ok) { setChatError(t.unavailable); return }
+      const url = URL.createObjectURL(await response.blob()); const audio = new Audio(url); audio.onended = () => URL.revokeObjectURL(url); await audio.play()
+    } catch { setChatError(t.unavailable) }
   }
 
   return (
