@@ -56,6 +56,19 @@ The app works **without any key**: the Guided screening is fully local, and the 
 - **Hindi:** recognition works in Chrome/Edge (language `hi-IN`). Reading answers aloud needs a Hindi voice on the device: on Windows go to *Settings > Time & language > Speech > Add voices* and add Hindi, or use Edge, which offers online Hindi voices.
 - **Optional server speech (needs `GEMINI_API_KEY`):** when a Gemini key is set, the Voice panel also shows a recorder and a "Listen with Gemini voice" button that work in any browser, including Firefox.
 
+## Crawler: draft new schemes from official pages
+
+`backend/crawler/` reads official web pages and writes **draft** scheme records for a person to review. It never edits the live catalog by itself.
+
+```powershell
+$env:PYTHONPATH="backend"
+.\.venv\Scripts\python.exe -X utf8 -m crawler.cli draft --url https://pmuy.gov.in/    # one or more official pages
+.\.venv\Scripts\python.exe -X utf8 -m crawler.cli list                                # see drafts in data/candidates/
+.\.venv\Scripts\python.exe -X utf8 -m crawler.cli promote <id> --reviewed-by "Your Name"
+```
+
+Safeguards: only `gov.in` and `nic.in` sites (change with `CRAWL_ALLOWED_DOMAINS`), `robots.txt` is obeyed, at most one request every 2 seconds per site, results are cached for 24 hours in `.crawl_cache/`, and a fact is kept only if the AI's quoted evidence appears word for word on the page. Drafts are always `needs_review`, carry no eligibility rules, and are marked as a possible duplicate when a similar scheme already exists. Pages that need JavaScript, and PDFs, are skipped with a message (PDF reading is not built yet).
+
 ## Run the Streamlit app
 
 ```bash
