@@ -149,7 +149,10 @@ def _messages(question: str, history: list[ChatMessage], evidence: str) -> list[
 
 
 def _citations(answer: str, schemes: list[Scheme]) -> list[ChatCitation]:
-    source_ids = set(re.findall(r"\[source:([A-Za-z0-9._-]+)\]", answer))
+    # models sometimes write "[source: id]" or "[source:id1, id2]"; accept those too
+    source_ids: set[str] = set()
+    for group in re.findall(r"\[source:\s*([^\]]+)\]", answer):
+        source_ids.update(re.findall(r"[A-Za-z0-9._-]+", group))
     available = {source.source_id: source for scheme in schemes for source in scheme.sources}
     return [
         ChatCitation(
@@ -215,13 +218,40 @@ def _extract_anthropic(question: str, client: Any | None) -> ProfileExtraction:
         raise ChatUnavailableError("Anthropic profile extraction failed") from exc
 
 
+def _gemini_client() -> Any:
+    timeout_ms = int(float(os.getenv("GEMINI_TIMEOUT_SECONDS", "15")) * 1000)
+    return genai.Client(api_key=os.getenv("GEMINI_API_KEY"), http_options=genai_types.HttpOptions(timeout=timeout_ms))
+
+
+def _gemini_models() -> list[str]:
+    """Primary model first, then backups used when the primary is overloaded."""
+    primary = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    backups = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "gemini-3.1-flash-lite,gemini-3.6-flash").split(",") if m.strip()]
+    return list(dict.fromkeys([primary, *backups]))
+
+
+def _gemini_generate(api_client: Any, **kwargs: Any) -> Any:
+    """generate_content with automatic fallback to backup models on temporary errors (429/5xx)."""
+    last_error: Exception | None = None
+    for model in _gemini_models():
+        try:
+            return api_client.models.generate_content(model=model, **kwargs)
+        except genai_errors.APIError as exc:
+            last_error = exc
+            # temporary overload (429/5xx) or a model this key cannot use (404): try the next model
+            if getattr(exc, "code", None) not in (404, 429, 500, 502, 503, 504):
+                raise
+    assert last_error is not None
+    raise last_error
+
+
 def _extract_gemini(question: str, client: Any | None) -> ProfileExtraction:
     if client is None and not os.getenv("GEMINI_API_KEY"):
         raise ChatUnavailableError("Gemini is not configured")
-    api_client = client or genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+    api_client = client or _gemini_client()
     try:
-        response = api_client.models.generate_content(
-            model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
+        response = _gemini_generate(
+            api_client,
             contents=question,
             config=genai_types.GenerateContentConfig(
                 system_instruction=EXTRACTION_PROMPT,
@@ -287,7 +317,7 @@ def _anthropic_answer(messages: list[dict[str, str]], client: Any | None, langua
 
 
 def _gemini_answer(messages: list[dict[str, str]], client: Any | None, language: Language) -> str:
-    api_client = client or genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+    api_client = client or _gemini_client()
     contents = [
         genai_types.Content(
             role="model" if message["role"] == "assistant" else "user",
@@ -296,8 +326,8 @@ def _gemini_answer(messages: list[dict[str, str]], client: Any | None, language:
         for message in messages
     ]
     try:
-        response = api_client.models.generate_content(
-            model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
+        response = _gemini_generate(
+            api_client,
             contents=contents,
             config=genai_types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPTS[language],

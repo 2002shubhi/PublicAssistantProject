@@ -3,7 +3,7 @@ from __future__ import annotations
 from enum import Enum
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 
 class Language(str, Enum):
@@ -143,6 +143,12 @@ class ApplicantProfile(BaseModel):
     solar_pump_requested_hp: float | None = Field(default=None, ge=0)
 
     model_config = {"extra": "forbid"}
+
+    @field_validator("resident_state", mode="before")
+    @classmethod
+    def _canonical_state(cls, value):
+        # Rules compare the state exactly ("Rajasthan"); an AI may return "rajasthan" or " RAJASTHAN ".
+        return value.strip().title() if isinstance(value, str) and value.strip() else value
 
 
 class ConditionResult(BaseModel):
