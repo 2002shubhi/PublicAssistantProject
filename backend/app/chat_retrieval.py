@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import re
 from dataclasses import dataclass
 
@@ -24,6 +25,8 @@ ALIASES = {
     "जीवन ज्योति": "pmjjby",
     "स्वनिधि": "pm-svanidhi",
     "किसान सम्मान": "pm-kisan",
+    "पीएम किसान": "pm-kisan",
+    "प्रधानमंत्री किसान": "pm-kisan",
     "फसल बीमा": "pmfby-rajasthan-2026",
     "निक्षय": "nikshay-poshan",
     "कुसुम": "pm-kusum-rajasthan",
@@ -74,32 +77,50 @@ def searchable_text(scheme: Scheme) -> str:
 
 def retrieve_schemes(question: str, schemes: list[Scheme] | None = None, top_k: int = 4) -> list[RetrievedScheme]:
     catalog = schemes if schemes is not None else load_schemes()
+    gate_on = os.getenv("RETRIEVAL_REQUIRE_DISTINCTIVE", "1") != "0"
     query = normalize(question)
     query_tokens = {token for token in query.split() if token not in STOP_WORDS and len(token) > 1}
     alias_ids = {scheme_id for alias, scheme_id in ALIASES.items() if alias in query}
     broad = "compare" in query_tokens or (query_tokens and query_tokens <= BROAD_TERMS)
 
+    texts = {scheme.id: searchable_text(scheme) for scheme in catalog}
+    word_sets = {scheme_id: set(text.split()) for scheme_id, text in texts.items()}
+
+    def is_distinctive(token: str) -> bool:
+        """A word found in at most two schemes ("tb", "solar", "disability") points at a specific scheme; "documents" or "subsidy" do not."""
+        return sum(1 for words in word_sets.values() if token in words) <= 2
+
     ranked: list[RetrievedScheme] = []
     for scheme in catalog:
-        text = searchable_text(scheme)
+        text = texts[scheme.id]
         name = normalize(scheme.name.en)
         score = 0.0
+        named = False  # the question names this scheme (alias, full name, or id): always a strong match
         if scheme.id in alias_ids:
             score += 20
+            named = True
         hindi_name = normalize(scheme.name.hi or "")
         if query and (query in name or name in query):
             score += 16
+            named = True
         elif query and hindi_name and (query in hindi_name or hindi_name in query):
             score += 16
+            named = True
         if normalize(scheme.id) in query:
             score += 14
-        overlap = query_tokens & set(text.split())
+            named = True
+        overlap = query_tokens & word_sets[scheme.id]
         score += len(overlap) * 1.5
         if scheme.category in query_tokens:
             score += 3
         if broad:
             score = max(score, 1)
-        if score >= 3 or broad:
+        # Minimum-match gate: a scheme the question does not name must share at least one distinctive word with it (as well as
+        # the usual two-word overlap). Questions made only of generic words, such as "land loan subsidy", now count as
+        # "not covered" instead of pulling in loosely related schemes, so the app can say so or offer the live official-site search.
+        # Tune with RETRIEVAL_REQUIRE_DISTINCTIVE=0 to switch the gate off.
+        distinctive = any(is_distinctive(token) for token in overlap)
+        if named or broad or (score >= 3 and (distinctive or not gate_on)):
             ranked.append(RetrievedScheme(scheme=scheme, score=score))
 
     ranked.sort(key=lambda item: (-item.score, item.scheme.name.en))

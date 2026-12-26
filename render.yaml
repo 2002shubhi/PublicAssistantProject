@@ -10,3 +10,23 @@ services:
         value: 3.11.9
       - key: CORS_ORIGINS
         sync: false
+  # The public pilot site (Streamlit). Set PUBLIC_URL to its own address so shared scheme links are complete,
+  # REPORT_EMAIL for the "report a problem" button, and GEMINI_API_KEY only if you want the AI chat on.
+  - type: web
+    name: rajasthan-assistant-nerd
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run streamlit_app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: PUBLIC_URL
+        sync: false
+      - key: REPORT_EMAIL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: AI_CHAT_LIMIT_PER_SESSION
+        value: "25"
+      - key: AI_CHAT_LIMIT_PER_DAY
+        value: "500"

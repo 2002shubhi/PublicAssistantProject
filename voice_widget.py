@@ -20,15 +20,15 @@ _TEMPLATE = r"""
 <style>
   body { margin:0; font-family: "Source Sans", system-ui, sans-serif; color:#18221c; }
   .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-  button { font:inherit; min-height:44px; padding:8px 14px; border-radius:8px; border:1px solid #1f6a4e;
+  button { font:inherit; font-weight:600; min-height:46px; padding:8px 18px; border-radius:999px; border:1.5px solid #0e6b5c;
            background:#fff; color:#18221c; cursor:pointer; }
-  button.primary { background:#1f6a4e; color:#fff; }
+  button.primary { background:#0e6b5c; color:#fff; }
   button[aria-pressed="true"] { background:#b3261e; border-color:#b3261e; color:#fff; }
   button:disabled { opacity:.5; cursor:not-allowed; }
   button:focus-visible { outline:3px solid #0b3d91; outline-offset:2px; }
   #status { margin-top:8px; min-height:1.4em; font-size:.95rem; }
-  #status.err { color:#9c1c14; } #status.ok { color:#1f6a4e; }
-  #heard { margin-top:6px; font-size:.95rem; background:#fff; border:1px dashed #1f6a4e; padding:6px 10px;
+  #status.err { color:#9c1c14; } #status.ok { color:#0e6b5c; }
+  #heard { margin-top:6px; font-size:.95rem; background:#fff; border:1px dashed #0e6b5c; padding:6px 10px;
            border-radius:8px; display:none; }
   @media (prefers-reduced-motion: no-preference) { button { transition: background .15s; } }
 </style>
@@ -208,4 +208,4 @@ def render_voice_bar(language: str, last_answer: str = "") -> None:
         .replace("__MESSAGES__", json.dumps(messages, ensure_ascii=False).replace("</", "<\\/"))
         .replace("__ANSWER__", json.dumps(_plain(last_answer)).replace("</", "<\\/"))  # user text last
     )
-    components.html(html, height=135)
+    components.html(html, height=108)

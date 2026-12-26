@@ -44,11 +44,26 @@ Open `http://localhost:8501`. Tests: `$env:PYTHONPATH="backend"; .\.venv\Scripts
 
 ## Keys and settings (optional)
 
-The app works **without any key**: the Guided screening is fully local, and the chat answers straight from the reviewed catalog (English and Hindi). Add a key only if you want the AI chat that understands free-form sentences and extracts your profile from them.
+The app works **without any key**: the "Check for me" tab is fully local, and the chat answers straight from the reviewed catalog (English and Hindi). Add a key only if you want the AI chat that understands free-form sentences and extracts your profile from them.
 
 1. Copy `backend/.env.example` to a file named `.env` in the project root (it is ignored by git).
 2. Open `.env` in a text editor and fill in `GEMINI_API_KEY=` (the default provider), or set `LLM_PROVIDER=anthropic` and fill `ANTHROPIC_API_KEY=`.
 3. Restart the app. Never paste keys into chat or commit `.env`.
+
+### Settings for a public site
+
+| Variable | What it does | Default |
+|---|---|---|
+| `PUBLIC_URL` | Your site's address, so "Share this scheme" shows a full link | empty (relative link) |
+| `REPORT_EMAIL` | Address behind the "Report wrong or outdated information" button | button hidden |
+| `AI_CHAT_LIMIT_PER_SESSION` | AI answers one visitor can use before falling back to the catalog | 25 |
+| `AI_CHAT_LIMIT_PER_DAY` | AI answers across all visitors per UTC day (resets on restart) | 500 |
+| `WEB_SEARCH_LIMIT_PER_SESSION` | Live official-website searches (tier 2) per visitor | 5 |
+| `WEB_SEARCH_LIMIT_PER_DAY` | Live searches across all visitors per UTC day | 100 |
+
+**Tier 2 (live official-website search).** When the reviewed catalog has no answer and `GEMINI_API_KEY` is set, a button offers a search limited to `.gov.in` and `.nic.in` pages. Answers are always labelled unreviewed, never say whether you qualify, show how many statements an official page backs, and are withheld entirely if no official page backs them. The code is in `backend/app/web_tier.py`.
+
+The site opens in Hindi. `?lang=en` opens English, and `?scheme=<id>&lang=hi` opens one scheme by itself, which is what the share link uses. Also set a spending cap on the Gemini key in Google's console, since the limits above reset when the app restarts.
 
 ## Voice
 

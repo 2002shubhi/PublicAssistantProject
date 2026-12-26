@@ -483,11 +483,11 @@
     "benefits": [
       {
         "en": "60% of cost, capped at ₹63,000 for an unlined pond or ₹90,000 with plastic lining",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 60% of cost, capped at ₹63,000 for an unlined pond or ₹90,000 with plastic lining"
+        "hi": "लागत का 60%, बिना अस्तर वाले तालाब के लिए अधिकतम ₹63,000 और प्लास्टिक अस्तर वाले तालाब के लिए ₹90,000"
       },
       {
         "en": "Assistance applies to a farm pond with at least 400 m³ capacity",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Assistance applies to a farm pond with at least 400 m³ capacity"
+        "hi": "सहायता कम से कम 400 घन मीटर क्षमता वाली खेत तलाई पर लागू होती है"
       }
     ],
     "required_documents": [
@@ -544,7 +544,7 @@
           ],
           "description": {
             "en": "Applicant owns qualifying agricultural land",
-            "hi": "आवेदक owns qualifying agricultural land"
+            "hi": "आवेदक के पास पात्र कृषि भूमि है"
           }
         },
         {
@@ -556,7 +556,7 @@
           ],
           "description": {
             "en": "At least 0.3 hectares of cultivable land is held at one place",
-            "hi": "कम से कम 0.3 hectares of cultivable land is held at one place"
+            "hi": "एक ही स्थान पर कम से कम 0.3 हेक्टेयर कृषि योग्य भूमि है"
           }
         },
         {
@@ -568,7 +568,7 @@
           ],
           "description": {
             "en": "Proposed farm pond capacity is at least 400 cubic metres",
-            "hi": "प्रस्तावित farm pond capacity is at least 400 cubic metres"
+            "hi": "प्रस्तावित खेत तलाई की क्षमता कम से कम 400 घन मीटर है"
           }
         }
       ]
@@ -628,7 +628,7 @@
     "benefits": [
       {
         "en": "50% of unit cost subject to published per-metre rates and a maximum ₹15,000",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 50% of unit cost subject to published per-metre rates and a maximum ₹15,000"
+        "hi": "प्रकाशित प्रति मीटर दरों के अधीन इकाई लागत का 50% और अधिकतम ₹15,000"
       }
     ],
     "required_documents": [
@@ -642,11 +642,11 @@
       },
       {
         "en": "Evidence of the eligible well/pump irrigation source",
-        "hi": "प्रमाण of the eligible well/pump irrigation source"
+        "hi": "पात्र कुएं/पंप सिंचाई स्रोत का प्रमाण"
       },
       {
         "en": "Purchase record from a registered manufacturer or authorized seller after approval",
-        "hi": "खरीद record from a registered manufacturer or authorized seller after approval"
+        "hi": "स्वीकृति के बाद पंजीकृत निर्माता या अधिकृत विक्रेता से खरीद का रिकॉर्ड"
       }
     ],
     "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/pipeline.html",
@@ -704,7 +704,7 @@
           ],
           "description": {
             "en": "Applicant has an eligible well with electric, diesel, or tractor-operated pump source",
-            "hi": "आवेदक has an eligible well with electric, diesel, or tractor-operated pump source"
+            "hi": "आवेदक के पास बिजली, डीजल या ट्रैक्टर चालित पंप स्रोत वाला पात्र कुआं है"
           }
         }
       ]
@@ -764,7 +764,7 @@
     "benefits": [
       {
         "en": "50% of cost up to ₹40,000 per farmer for up to 400 running metres",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 50% of cost up to ₹40,000 per farmer for up to 400 running metres"
+        "hi": "लागत का 50%, प्रति किसान अधिकतम ₹40,000, अधिकतम 400 चालू मीटर तक"
       }
     ],
     "required_documents": [
@@ -778,11 +778,11 @@
       },
       {
         "en": "Bank details required by the official application process",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Bank details required by the official application process"
+        "hi": "आधिकारिक आवेदन प्रक्रिया के लिए आवश्यक बैंक विवरण"
       },
       {
         "en": "Group land records supporting the participating farmers",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Group land records supporting the participating farmers"
+        "hi": "भाग लेने वाले किसानों की सहायक सामूहिक भूमि के रिकॉर्ड"
       }
     ],
     "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/fieldfencing.html",
@@ -829,7 +829,7 @@
           ],
           "description": {
             "en": "Applicant has agricultural land rights",
-            "hi": "आवेदक has agricultural land rights"
+            "hi": "आवेदक के पास कृषि भूमि के अधिकार हैं"
           }
         },
         {
@@ -841,7 +841,7 @@
           ],
           "description": {
             "en": "The community application includes at least three farmers",
-            "hi": "यह community application includes at least three farmers"
+            "hi": "सामुदायिक आवेदन में कम से कम तीन किसान शामिल हैं"
           }
         },
         {
@@ -853,7 +853,7 @@
           ],
           "description": {
             "en": "The farmer group covers at least five hectares",
-            "hi": "यह farmer group covers at least five hectares"
+            "hi": "किसान समूह की कुल भूमि कम से कम पाँच हेक्टेयर है"
           }
         }
       ]
@@ -913,7 +913,7 @@
     "benefits": [
       {
         "en": "75% of unit cost up to ₹3 lakh for a permanent or plastic-lined diggi of at least 400,000 litres",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 75% of unit cost up to ₹3 lakh for a permanent or plastic-lined diggi of at least 400,000 litres"
+        "hi": "कम से कम 4,00,000 लीटर की स्थायी या प्लास्टिक अस्तर वाली डिग्गी के लिए इकाई लागत का 75%, अधिकतम ₹3 लाख"
       }
     ],
     "required_documents": [
@@ -927,11 +927,11 @@
       },
       {
         "en": "Evidence of irrigated agricultural land",
-        "hi": "प्रमाण of irrigated agricultural land"
+        "hi": "सिंचित कृषि भूमि का प्रमाण"
       },
       {
         "en": "Post-approval construction and departmental verification records",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Post-approval construction and departmental verification records"
+        "hi": "स्वीकृति के बाद निर्माण और विभागीय सत्यापन के रिकॉर्ड"
       }
     ],
     "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/digi.html",
@@ -979,7 +979,7 @@
           ],
           "description": {
             "en": "Proposed diggi is in an eligible canal area",
-            "hi": "प्रस्तावित diggi is in an eligible canal area"
+            "hi": "प्रस्तावित डिग्गी पात्र नहर क्षेत्र में है"
           }
         },
         {
@@ -991,7 +991,7 @@
           ],
           "description": {
             "en": "Applicant has at least 0.5 hectares of irrigated agricultural land",
-            "hi": "आवेदक has at least 0.5 hectares of irrigated agricultural land"
+            "hi": "आवेदक के पास कम से कम 0.5 हेक्टेयर सिंचित कृषि भूमि है"
           }
         },
         {
@@ -1003,7 +1003,7 @@
           ],
           "description": {
             "en": "Proposed diggi capacity is at least 400,000 litres",
-            "hi": "प्रस्तावित diggi capacity is at least 400,000 litres"
+            "hi": "प्रस्तावित डिग्गी की क्षमता कम से कम 4,00,000 लीटर है"
           }
         },
         {
@@ -1015,7 +1015,7 @@
           ],
           "description": {
             "en": "Drip or sprinkler equipment will be installed as required",
-            "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Drip or sprinkler equipment will be installed as required"
+            "hi": "आवश्यकता अनुसार ड्रिप या स्प्रिंकलर उपकरण लगाए जाएंगे"
           }
         }
       ]
@@ -1075,11 +1075,11 @@
     "benefits": [
       {
         "en": "Drip: 50% for general farmers and 70% for small/marginal farmers, up to five hectares",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Drip: 50% for general farmers and 70% for small/marginal farmers, up to five hectares"
+        "hi": "ड्रिप: सामान्य किसानों के लिए 50% और लघु/सीमांत किसानों के लिए 70%, अधिकतम पाँच हेक्टेयर तक"
       },
       {
         "en": "Sprinkler: 60% for small/marginal farmers and 50% for other farmers under the stated program rate",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Sprinkler: 60% for small/marginal farmers and 50% for other farmers under the stated program rate"
+        "hi": "स्प्रिंकलर: घोषित कार्यक्रम दर के अनुसार लघु/सीमांत किसानों के लिए 60% और अन्य किसानों के लिए 50%"
       }
     ],
     "required_documents": [
@@ -1093,15 +1093,15 @@
       },
       {
         "en": "Irrigation-source evidence",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Irrigation-source evidence"
+        "hi": "सिंचाई स्रोत का प्रमाण"
       },
       {
         "en": "Supplier quotation and soil/water test where required for drip",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Supplier quotation and soil/water test where required for drip"
+        "hi": "आपूर्तिकर्ता का कोटेशन, और ड्रिप के लिए जहाँ आवश्यक हो वहाँ मिट्टी/पानी की जाँच"
       },
       {
         "en": "Purchase from a department-registered supplier after approval",
-        "hi": "खरीद from a department-registered supplier after approval"
+        "hi": "स्वीकृति के बाद विभाग में पंजीकृत आपूर्तिकर्ता से खरीद"
       }
     ],
     "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/dripirrigation.html",
@@ -1153,7 +1153,7 @@
                   ],
                   "description": {
                     "en": "Applicant is seeking drip irrigation assistance",
-                    "hi": "आवेदक is seeking drip irrigation assistance"
+                    "hi": "आवेदक ड्रिप सिंचाई सहायता चाहता है"
                   }
                 },
                 {
@@ -1165,7 +1165,7 @@
                   ],
                   "description": {
                     "en": "At least 0.2 hectares of irrigated cultivable land",
-                    "hi": "कम से कम 0.2 hectares of irrigated cultivable land"
+                    "hi": "कम से कम 0.2 हेक्टेयर सिंचित कृषि योग्य भूमि"
                   }
                 }
               ]
@@ -1181,7 +1181,7 @@
                   ],
                   "description": {
                     "en": "Applicant is seeking sprinkler assistance",
-                    "hi": "आवेदक is seeking sprinkler assistance"
+                    "hi": "आवेदक स्प्रिंकलर सहायता चाहता है"
                   }
                 },
                 {
@@ -1205,7 +1205,7 @@
                   ],
                   "description": {
                     "en": "No sprinkler benefit was received in the previous seven years",
-                    "hi": "कोई sprinkler benefit was received in the previous seven years"
+                    "hi": "पिछले सात वर्षों में स्प्रिंकलर का कोई लाभ नहीं मिला है"
                   }
                 }
               ]
@@ -1228,7 +1228,7 @@
       {
         "source_id": "rajkisan-sprinkler",
         "title": "Raj Kisan: Sprinkler and Rain Gun",
-        "url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/sprinklerandraingun.html",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/sprinklerandraingun.html",
         "authority": "Department of Agriculture, Government of Rajasthan",
         "retrieved_at": "2026-11-21",
         "locator": "Sections: assistance, eligibility, application, important points, validity",
@@ -1279,7 +1279,7 @@
     "benefits": [
       {
         "en": "40%–50% of cost subject to farmer category, approved machinery type, horsepower, and item-specific caps",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 40%–50% of cost subject to farmer category, approved machinery type, horsepower, and item-specific caps"
+        "hi": "किसान श्रेणी, स्वीकृत यंत्र प्रकार, हॉर्सपावर और मद-विशेष सीमाओं के अनुसार लागत का 40%–50%"
       }
     ],
     "required_documents": [
@@ -1293,18 +1293,18 @@
       },
       {
         "en": "Tractor registration or required affidavit for tractor-driven machinery",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Tractor registration or required affidavit for tractor-driven machinery"
+        "hi": "ट्रैक्टर चालित यंत्र के लिए ट्रैक्टर पंजीकरण या आवश्यक शपथ पत्र"
       },
       {
         "en": "Small/marginal farmer certificate where applicable",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Small/marginal farmer certificate where applicable"
+        "hi": "जहाँ लागू हो, लघु/सीमांत किसान प्रमाण पत्र"
       },
       {
         "en": "Purchase bill from an approved source after administrative approval",
-        "hi": "खरीद bill from an approved source after administrative approval"
+        "hi": "प्रशासनिक स्वीकृति के बाद अनुमोदित स्रोत से खरीद का बिल"
       }
     ],
-    "application_url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
+    "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
     "required_profile_fields": [
       "resident_state",
       "is_farmer",
@@ -1349,7 +1349,7 @@
           ],
           "description": {
             "en": "Applicant owns agricultural land or is named in the undivided-family revenue record",
-            "hi": "आवेदक owns agricultural land or is named in the undivided-family revenue record"
+            "hi": "आवेदक के पास कृषि भूमि है या वह अविभाजित परिवार के राजस्व रिकॉर्ड में नामित है"
           }
         },
         {
@@ -1361,7 +1361,7 @@
           ],
           "description": {
             "en": "Applicant has not received subsidy for the same machinery type in the previous three years",
-            "hi": "आवेदक has not received subsidy for the same machinery type in the previous three years"
+            "hi": "आवेदक को पिछले तीन वर्षों में उसी प्रकार के यंत्र पर अनुदान नहीं मिला है"
           }
         },
         {
@@ -1375,7 +1375,7 @@
               ],
               "description": {
                 "en": "Requested machinery is not tractor-driven",
-                "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Requested machinery is not tractor-driven"
+                "hi": "मांगा गया यंत्र ट्रैक्टर चालित नहीं है"
               }
             },
             {
@@ -1389,7 +1389,7 @@
                   ],
                   "description": {
                     "en": "Requested machinery is tractor-driven",
-                    "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Requested machinery is tractor-driven"
+                    "hi": "मांगा गया यंत्र ट्रैक्टर चालित है"
                   }
                 },
                 {
@@ -1401,7 +1401,7 @@
                   ],
                   "description": {
                     "en": "The tractor is registered to the applicant",
-                    "hi": "यह tractor is registered to the applicant"
+                    "hi": "ट्रैक्टर आवेदक के नाम पर पंजीकृत है"
                   }
                 }
               ]
@@ -1414,7 +1414,7 @@
       {
         "source_id": "rajkisan-machinery",
         "title": "Raj Kisan: Agricultural Machinery",
-        "url": "http://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
+        "url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html",
         "authority": "Department of Agriculture, Government of Rajasthan",
         "retrieved_at": "2026-11-21",
         "locator": "Sections: assistance, eligibility, detailed rate table, supply source, purchase, application, payment, validity",
@@ -1465,11 +1465,11 @@
     "benefits": [
       {
         "en": "30% central plus 30% state assistance; farmer bears 40% and may finance up to 30%",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 30% central plus 30% state assistance; farmer bears 40% and may finance up to 30%"
+        "hi": "30% केंद्रीय और 30% राज्य सहायता; किसान 40% वहन करता है और इसमें से 30% तक वित्तपोषित करा सकता है"
       },
       {
         "en": "Pump options from 3 HP to 10 HP; subsidy is payable only up to 7.5 HP capacity",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Pump options from 3 HP to 10 HP; subsidy is payable only up to 7.5 HP capacity"
+        "hi": "पंप विकल्प 3 HP से 10 HP तक; अनुदान केवल 7.5 HP क्षमता तक देय है"
       }
     ],
     "required_documents": [
@@ -1483,11 +1483,11 @@
       },
       {
         "en": "Water-source/storage-structure evidence",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Water-source/storage-structure evidence"
+        "hi": "जल स्रोत/भंडारण संरचना का प्रमाण"
       },
       {
         "en": "Required self-declarations and implementing-firm technical survey/agreement",
-        "hi": "आवश्यक self-declarations and implementing-firm technical survey/agreement"
+        "hi": "आवश्यक स्व-घोषणाएँ और कार्यान्वयन फर्म का तकनीकी सर्वेक्षण/अनुबंध"
       }
     ],
     "application_url": "https://rajkisan.rajasthan.gov.in/WebsiteNew/solarpumpset.html",
@@ -1535,7 +1535,7 @@
           ],
           "description": {
             "en": "Applicant does not have an agricultural electricity connection",
-            "hi": "आवेदक does not have an agricultural electricity connection"
+            "hi": "आवेदक के पास कृषि बिजली कनेक्शन नहीं है"
           }
         },
         {
@@ -1547,7 +1547,7 @@
           ],
           "description": {
             "en": "Required drip, mini-sprinkler, sprinkler, or other stated water-saving use will be used",
-            "hi": "आवश्यक drip, mini-sprinkler, sprinkler, or other stated water-saving use will be used"
+            "hi": "आवश्यक ड्रिप, मिनी-स्प्रिंकलर, स्प्रिंकलर या अन्य निर्दिष्ट जल-बचत प्रणाली का उपयोग किया जाएगा"
           }
         },
         {
@@ -1563,7 +1563,7 @@
                   ],
                   "description": {
                     "en": "Applicant requests a 3 HP solar pump",
-                    "hi": "आवेदक requests a 3 HP solar pump"
+                    "hi": "आवेदक 3 HP सौर पंप चाहता है"
                   }
                 },
                 {
@@ -1575,7 +1575,7 @@
                   ],
                   "description": {
                     "en": "Applicant owns at least 0.4 hectares required for 3 HP",
-                    "hi": "आवेदक owns at least 0.4 hectares required for 3 HP"
+                    "hi": "आवेदक के पास 3 HP के लिए आवश्यक कम से कम 0.4 हेक्टेयर भूमि है"
                   }
                 }
               ]
@@ -1591,7 +1591,7 @@
                   ],
                   "description": {
                     "en": "Applicant requests a 5 HP solar pump",
-                    "hi": "आवेदक requests a 5 HP solar pump"
+                    "hi": "आवेदक 5 HP सौर पंप चाहता है"
                   }
                 },
                 {
@@ -1603,7 +1603,7 @@
                   ],
                   "description": {
                     "en": "Applicant owns at least 0.75 hectares required for 5 HP",
-                    "hi": "आवेदक owns at least 0.75 hectares required for 5 HP"
+                    "hi": "आवेदक के पास 5 HP के लिए आवश्यक कम से कम 0.75 हेक्टेयर भूमि है"
                   }
                 }
               ]
@@ -1619,7 +1619,7 @@
                   ],
                   "description": {
                     "en": "Applicant requests a 7.5 HP solar pump",
-                    "hi": "आवेदक requests a 7.5 HP solar pump"
+                    "hi": "आवेदक 7.5 HP सौर पंप चाहता है"
                   }
                 },
                 {
@@ -1631,7 +1631,7 @@
                   ],
                   "description": {
                     "en": "Applicant owns at least 1 hectares required for 7.5 HP",
-                    "hi": "आवेदक owns at least 1 hectares required for 7.5 HP"
+                    "hi": "आवेदक के पास 7.5 HP के लिए आवश्यक कम से कम 1 हेक्टेयर भूमि है"
                   }
                 }
               ]
@@ -1647,7 +1647,7 @@
                   ],
                   "description": {
                     "en": "Applicant requests a 10 HP solar pump",
-                    "hi": "आवेदक requests a 10 HP solar pump"
+                    "hi": "आवेदक 10 HP सौर पंप चाहता है"
                   }
                 },
                 {
@@ -1659,7 +1659,7 @@
                   ],
                   "description": {
                     "en": "Applicant owns at least 1.5 hectares required for 10 HP",
-                    "hi": "आवेदक owns at least 1.5 hectares required for 10 HP"
+                    "hi": "आवेदक के पास 10 HP के लिए आवश्यक कम से कम 1.5 हेक्टेयर भूमि है"
                   }
                 }
               ]
@@ -1744,7 +1744,6 @@
     ],
     "application_url": "https://pmkisan.gov.in/",
     "required_profile_fields": [
-      "resident_state",
       "owns_cultivable_land",
       "has_pmkisan_exclusion"
     ],
@@ -2117,29 +2116,29 @@
     "benefits": [
       {
         "en": "Government cash assistance of ₹2,050 for a 14.2 kg cylinder connection or ₹1,300 for a 5 kg cylinder connection",
-        "hi": "सरकारी cash assistance of ₹2,050 for a 14.2 kg cylinder connection or ₹1,300 for a 5 kg cylinder connection"
+        "hi": "14.2 किलो सिलेंडर कनेक्शन के लिए ₹2,050 या 5 किलो सिलेंडर कनेक्शन के लिए ₹1,300 की सरकारी नकद सहायता"
       },
       {
         "en": "Deposit-free LPG connection with the first refill and stove provided free by Oil Marketing Companies",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Deposit-free LPG connection with the first refill and stove provided free by Oil Marketing Companies"
+        "hi": "बिना जमा राशि के एलपीजी कनेक्शन; पहली रिफिल और स्टोव तेल विपणन कंपनियों द्वारा निःशुल्क"
       }
     ],
     "required_documents": [
       {
         "en": "KYC application form and applicant Aadhaar",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): KYC application form and applicant Aadhaar"
+        "hi": "केवाईसी आवेदन पत्र और आवेदक का आधार"
       },
       {
         "en": "Address proof when the current address differs from Aadhaar",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Address proof when the current address differs from Aadhaar"
+        "hi": "जब वर्तमान पता आधार से भिन्न हो तब पते का प्रमाण"
       },
       {
         "en": "Ration card or other state document certifying family composition",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Ration card or other state document certifying family composition"
+        "hi": "राशन कार्ड या परिवार की संरचना प्रमाणित करने वाला अन्य राज्य दस्तावेज"
       },
       {
         "en": "Aadhaar copies of adult family members, bank-account details, and deprivation declaration",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Aadhaar copies of adult family members, bank-account details, and deprivation declaration"
+        "hi": "वयस्क परिवारजनों की आधार प्रतियाँ, बैंक खाते का विवरण और अभावग्रस्तता की घोषणा"
       }
     ],
     "application_url": "https://pmuy.gov.in/",
@@ -2159,7 +2158,7 @@
       ],
       "description": {
         "en": "PMUY accepts applications from adult women",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): PMUY accepts applications from adult women"
+        "hi": "पीएमयूवाई में वयस्क महिलाओं के आवेदन स्वीकार किए जाते हैं"
       }
     },
     "eligibility": {
@@ -2197,7 +2196,7 @@
           ],
           "description": {
             "en": "No OMC LPG connection exists in the household",
-            "hi": "कोई OMC LPG connection exists in the household"
+            "hi": "घर में किसी तेल विपणन कंपनी का एलपीजी कनेक्शन नहीं है"
           }
         },
         {
@@ -2209,7 +2208,7 @@
           ],
           "description": {
             "en": "Applicant belongs to a poor household and can submit the prescribed deprivation declaration",
-            "hi": "आवेदक belongs to a poor household and can submit the prescribed deprivation declaration"
+            "hi": "आवेदक गरीब परिवार से है और निर्धारित अभावग्रस्तता घोषणा प्रस्तुत कर सकता है"
           }
         }
       ]
@@ -2259,17 +2258,17 @@
     "benefits": [
       {
         "en": "₹2 lakh for accidental death or specified total disability and ₹1 lakh for specified partial disability",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): ₹2 lakh for accidental death or specified total disability and ₹1 lakh for specified partial disability"
+        "hi": "दुर्घटना में मृत्यु या निर्दिष्ट पूर्ण विकलांगता पर ₹2 लाख और निर्दिष्ट आंशिक विकलांगता पर ₹1 लाख"
       },
       {
         "en": "Renewable annual cover for a premium of ₹20 per member, paid by auto-debit",
-        "hi": "नवीकरणीय annual cover for a premium of ₹20 per member, paid by auto-debit"
+        "hi": "₹20 प्रति सदस्य के प्रीमियम पर नवीकरणीय वार्षिक कवर, जो ऑटो-डेबिट से चुकाया जाता है"
       }
     ],
     "required_documents": [
       {
         "en": "Prescribed enrollment and auto-debit consent/declaration through a participating bank or post office",
-        "hi": "निर्धारित enrollment and auto-debit consent/declaration through a participating bank or post office"
+        "hi": "भाग लेने वाले बैंक या डाकघर के माध्यम से निर्धारित नामांकन और ऑटो-डेबिट सहमति/घोषणा"
       }
     ],
     "application_url": "https://financialservices.gov.in/pmsby",
@@ -2287,7 +2286,7 @@
       ],
       "description": {
         "en": "A participating bank or post-office account makes PMSBY relevant",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): A participating bank or post-office account makes PMSBY relevant"
+        "hi": "भाग लेने वाले बैंक या डाकघर में खाता होने पर पीएमएसबीवाई प्रासंगिक है"
       }
     },
     "eligibility": {
@@ -2313,7 +2312,7 @@
           ],
           "description": {
             "en": "Applicant is no more than 70 years old",
-            "hi": "आवेदक is no more than 70 years old"
+            "hi": "आवेदक की आयु 70 वर्ष से अधिक नहीं है"
           }
         },
         {
@@ -2325,7 +2324,7 @@
           ],
           "description": {
             "en": "Applicant has an individual account at a participating bank or post office",
-            "hi": "आवेदक has an individual account at a participating bank or post office"
+            "hi": "आवेदक का भाग लेने वाले बैंक या डाकघर में व्यक्तिगत खाता है"
           }
         }
       ]
@@ -2375,17 +2374,17 @@
     "benefits": [
       {
         "en": "₹2 lakh payable to the nominee on the subscriber’s death due to any cause",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): ₹2 lakh payable to the nominee on the subscriber’s death due to any cause"
+        "hi": "किसी भी कारण से ग्राहक की मृत्यु होने पर नामित व्यक्ति को ₹2 लाख देय"
       },
       {
         "en": "Renewable annual cover for ₹436, with official pro-rata premiums for first-time mid-year enrollment",
-        "hi": "नवीकरणीय annual cover for ₹436, with official pro-rata premiums for first-time mid-year enrollment"
+        "hi": "₹436 पर नवीकरणीय वार्षिक कवर; पहली बार वर्ष के बीच में नामांकन पर आधिकारिक आनुपातिक प्रीमियम"
       }
     ],
     "required_documents": [
       {
         "en": "Prescribed enrollment and auto-debit consent/declaration through a participating bank or post office",
-        "hi": "निर्धारित enrollment and auto-debit consent/declaration through a participating bank or post office"
+        "hi": "भाग लेने वाले बैंक या डाकघर के माध्यम से निर्धारित नामांकन और ऑटो-डेबिट सहमति/घोषणा"
       }
     ],
     "application_url": "https://financialservices.gov.in/pmjjby",
@@ -2403,7 +2402,7 @@
       ],
       "description": {
         "en": "A participating bank or post-office account makes PMJJBY relevant",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): A participating bank or post-office account makes PMJJBY relevant"
+        "hi": "भाग लेने वाले बैंक या डाकघर में खाता होने पर पीएमजेजेबीवाई प्रासंगिक है"
       }
     },
     "eligibility": {
@@ -2429,7 +2428,7 @@
           ],
           "description": {
             "en": "Applicant is no more than 50 years old at entry",
-            "hi": "आवेदक is no more than 50 years old at entry"
+            "hi": "आवेदक की आयु प्रवेश के समय 50 वर्ष से अधिक नहीं है"
           }
         },
         {
@@ -2441,7 +2440,7 @@
           ],
           "description": {
             "en": "Applicant has an individual account at a participating bank or post office",
-            "hi": "आवेदक has an individual account at a participating bank or post office"
+            "hi": "आवेदक का भाग लेने वाले बैंक या डाकघर में व्यक्तिगत खाता है"
           }
         }
       ]
@@ -2491,25 +2490,25 @@
     "benefits": [
       {
         "en": "Collateral-free working-capital loans up to ₹15,000, ₹25,000, and ₹50,000 in progressive tranches",
-        "hi": "बिना जमानत working-capital loans up to ₹15,000, ₹25,000, and ₹50,000 in progressive tranches"
+        "hi": "बिना गारंटी के कार्यशील पूंजी ऋण: क्रमिक किस्तों में ₹15,000, ₹25,000 और ₹50,000 तक"
       },
       {
         "en": "7% annual interest subsidy for standard loan accounts and digital-transaction cashback incentives",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): 7% annual interest subsidy for standard loan accounts and digital-transaction cashback incentives"
+        "hi": "मानक ऋण खातों पर 7% वार्षिक ब्याज अनुदान और डिजिटल लेनदेन पर कैशबैक प्रोत्साहन"
       },
       {
         "en": "UPI-linked RuPay credit card eligibility after successful repayment of the second tranche",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): UPI-linked RuPay credit card eligibility after successful repayment of the second tranche"
+        "hi": "दूसरी किस्त के सफल पुनर्भुगतान के बाद यूपीआई से जुड़े रुपे क्रेडिट कार्ड की पात्रता"
       }
     ],
     "required_documents": [
       {
         "en": "Certificate of Vending, vendor ID card, or approved Letter of Recommendation",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Certificate of Vending, vendor ID card, or approved Letter of Recommendation"
+        "hi": "विक्रय प्रमाण पत्र, विक्रेता पहचान पत्र या अनुमोदित अनुशंसा पत्र"
       },
       {
         "en": "Aadhaar, savings bank account details, and a valid unique UPI ID linked to the account",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): Aadhaar, savings bank account details, and a valid unique UPI ID linked to the account"
+        "hi": "आधार, बचत बैंक खाते का विवरण और खाते से जुड़ी मान्य विशिष्ट यूपीआई आईडी"
       }
     ],
     "application_url": "https://pmsvanidhi.mohua.gov.in/",
@@ -2528,7 +2527,7 @@
       ],
       "description": {
         "en": "PM SVANidhi is intended for street vendors and hawkers",
-        "hi": "हिंदी अनुवाद (मानव समीक्षा अपेक्षित): PM SVANidhi is intended for street vendors and hawkers"
+        "hi": "पीएम स्वनिधि रेहड़ी-पटरी वालों और फेरीवालों के लिए है"
       }
     },
     "eligibility": {
@@ -2554,7 +2553,7 @@
           ],
           "description": {
             "en": "Applicant is a street vendor or hawker",
-            "hi": "आवेदक is a street vendor or hawker"
+            "hi": "आवेदक रेहड़ी-पटरी वाला या फेरीवाला है"
           }
         },
         {
@@ -2566,7 +2565,7 @@
           ],
           "description": {
             "en": "Applicant has a CoV, vendor ID, or approved Letter of Recommendation",
-            "hi": "आवेदक has a CoV, vendor ID, or approved Letter of Recommendation"
+            "hi": "आवेदक के पास विक्रय प्रमाण पत्र, विक्रेता पहचान पत्र या अनुमोदित अनुशंसा पत्र है"
           }
         }
       ]
