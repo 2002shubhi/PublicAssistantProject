@@ -11,6 +11,7 @@ import os
 from .chat_retrieval import retrieve_schemes
 from .models import ChatCitation, ChatResponse, Language, Scheme
 from .repository import load_schemes
+from .scheme_labels import DETAIL_SECTIONS, LABELS
 
 TEXT = {
     Language.en: {
@@ -51,12 +52,17 @@ def llm_configured(provider: str | None = None) -> bool:
 def _describe(scheme: Scheme, language: Language) -> str:
     labels = TEXT[language]
     lines = [f"**{scheme.name.resolve(language)}** — {scheme.summary.resolve(language)}"]
+    if scheme.confidence:
+        lines.append(f"- {LABELS[scheme.label][language.value]['meaning']}")
     if scheme.benefits:
         lines.append(f"- {labels['benefits']}: " + "; ".join(item.resolve(language) for item in scheme.benefits))
     if scheme.required_documents:
         lines.append(f"- {labels['documents']}: " + "; ".join(item.resolve(language) for item in scheme.required_documents))
     if scheme.unresolved_conditions:
         lines.append(f"- {labels['review']}: " + "; ".join(item.en for item in scheme.unresolved_conditions))
+    for field, headings in DETAIL_SECTIONS:
+        if getattr(scheme, field):
+            lines.append(f"- {headings[language.value]}: " + "; ".join(item.resolve(language) for item in getattr(scheme, field)))
     lines.append(f"- {labels['apply']}: {scheme.application_url}")
     return "\n".join(lines)
 

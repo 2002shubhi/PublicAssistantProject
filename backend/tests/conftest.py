@@ -4,6 +4,8 @@ import pytest
 
 # Tests must not depend on a developer's local .env file.
 os.environ['NERD_SKIP_DOTENV'] = '1'
+# most tests describe the reviewed catalog; test_collect switches the collected records on
+os.environ['INCLUDE_COLLECTED'] = '0'
 
 
 @pytest.fixture(autouse=True)

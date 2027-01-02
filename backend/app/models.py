@@ -33,6 +33,8 @@ class Relevance(str, Enum):
 class LocalizedText(BaseModel):
     en: str
     hi: str | None = None
+    quote: str | None = None  # exact line on the official page (automatically collected records)
+    url: str | None = None
 
     def resolve(self, language: Language = Language.en) -> str:
         return self.hi if language == Language.hi and self.hi else self.en
@@ -91,6 +93,21 @@ class Scheme(BaseModel):
     eligibility: Rule | None = None
     sources: list[SourceReference]
     disclaimer: LocalizedText
+    # extra details; "official_page" marks records collected automatically and not yet checked by a person
+    confidence: Literal["official_page"] | None = None
+    stated_conditions: list[LocalizedText] = Field(default_factory=list)
+    how_to_apply: list[LocalizedText] = Field(default_factory=list)
+    where_to_apply: list[LocalizedText] = Field(default_factory=list)
+    contacts: list[LocalizedText] = Field(default_factory=list)
+
+    @property
+    def label(self) -> str:
+        """checked | official_page | incomplete: says where the information came from."""
+        if self.status == SchemeStatus.verified:
+            return "checked"
+        if self.confidence == "official_page" and self.benefits and self.required_documents:
+            return "official_page"
+        return "incomplete"
 
 
 class ApplicantProfile(BaseModel):

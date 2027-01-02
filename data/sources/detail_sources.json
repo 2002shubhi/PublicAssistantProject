@@ -1,0 +1,104 @@
+[
+  {
+    "id": "old-age-pension",
+    "name": {
+      "en": "Chief Minister Old Age Pension (Mukhyamantri Vriddhajan Samman Pension)",
+      "hi": "मुख्यमंत्री वृद्धजन सम्मान पेंशन"
+    },
+    "focus": "the old age pension for older residents of Rajasthan only (not widow, disability or farmer pensions)",
+    "category": "social",
+    "department": "Social Justice and Empowerment Department, Rajasthan",
+    "application_url": "https://ssp.rajasthan.gov.in/",
+    "urls": [
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf",
+      "https://ssp.rajasthan.gov.in/LoginContent/MidLogin.aspx"
+    ],
+    "summary": {
+      "en": "Monthly state pension for older residents of Rajasthan.",
+      "hi": "राजस्थान के बुज़ुर्ग निवासियों के लिए राज्य की मासिक पेंशन।"
+    }
+  },
+  {
+    "id": "rajasthan-widow-support",
+    "name": {
+      "en": "Chief Minister Ekal Nari Samman Pension (widow, divorced and abandoned women)",
+      "hi": "मुख्यमंत्री एकल नारी सम्मान पेंशन (विधवा, तलाकशुदा, परित्यक्ता)"
+    },
+    "focus": "the Ekal Nari (widow / divorced / abandoned woman) pension only (not old age, disability or farmer pensions)",
+    "category": "social",
+    "department": "Social Justice and Empowerment Department, Rajasthan",
+    "application_url": "https://ssp.rajasthan.gov.in/",
+    "urls": [
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf",
+      "https://ssp.rajasthan.gov.in/LoginContent/MidLogin.aspx"
+    ],
+    "summary": {
+      "en": "Monthly state pension for widowed, divorced and abandoned women in Rajasthan.",
+      "hi": "राजस्थान की विधवा, तलाकशुदा और परित्यक्ता महिलाओं के लिए राज्य की मासिक पेंशन।"
+    }
+  },
+  {
+    "id": "palanhar",
+    "name": {
+      "en": "Palanhar Scheme",
+      "hi": "पालनहार योजना"
+    },
+    "focus": "the Palanhar scheme",
+    "category": "social",
+    "department": "Social Justice and Empowerment Department, Rajasthan",
+    "application_url": "https://sje.rajasthan.gov.in/Default.aspx?PageID=349",
+    "urls": [
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    ],
+    "summary": {
+      "en": "Money for the care of orphaned and other eligible children who are brought up within a family.",
+      "hi": "परिवार में पल रहे अनाथ और अन्य पात्र बच्चों की देखभाल के लिए आर्थिक सहायता।"
+    }
+  },
+  {
+    "id": "nfsa-ration-card",
+    "name": {
+      "en": "Ration card and food security (NFSA) in Rajasthan",
+      "hi": "राशन कार्ड और खाद्य सुरक्षा (एनएफएसए)"
+    },
+    "focus": "getting a ration card and being added to the National Food Security Act list in Rajasthan",
+    "category": "social",
+    "department": "Food and Civil Supplies Department, Rajasthan",
+    "application_url": "https://food.rajasthan.gov.in/Form_Download.aspx",
+    "urls": [
+      "https://food.rajasthan.gov.in/RationCard.aspx",
+      "https://food.rajasthan.gov.in/Docs/NFSA_Application_11042022.pdf",
+      "https://food.rajasthan.gov.in/NFSA_Application.aspx"
+    ],
+    "summary": {
+      "en": "Getting a ration card and being added to the food security (NFSA) list in Rajasthan.",
+      "hi": "राजस्थान में राशन कार्ड बनवाना और खाद्य सुरक्षा (एनएफएसए) सूची में नाम जुड़वाना।"
+    }
+  },
+  {
+    "id": "sje-scholarship",
+    "name": {
+      "en": "Social Justice Department scholarships for college students",
+      "hi": "सामाजिक न्याय विभाग की छात्रवृत्ति (कॉलेज विद्यार्थी)"
+    },
+    "focus": "the post-matric / college scholarships run by the Social Justice and Empowerment Department (SJED)",
+    "category": "social",
+    "department": "Social Justice and Empowerment Department, Rajasthan",
+    "application_url": "https://sje.rajasthan.gov.in/Scholarship_Portal.aspx",
+    "urls": [
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191524209649.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612291236175696.pdf",
+      "https://sje.rajasthan.gov.in/siteadmin/Uploads/202605291757186780.pdf"
+    ],
+    "summary": {
+      "en": "Scholarships for college students from the Social Justice and Empowerment Department.",
+      "hi": "सामाजिक न्याय और अधिकारिता विभाग की कॉलेज विद्यार्थियों के लिए छात्रवृत्ति।"
+    }
+  }
+]

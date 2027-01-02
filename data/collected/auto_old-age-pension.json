@@ -1,0 +1,194 @@
+{
+  "id": "old-age-pension",
+  "version": "auto-2027-01-02",
+  "status": "needs_review",
+  "name": {
+    "en": "Chief Minister Old Age Pension (Mukhyamantri Vriddhajan Samman Pension)",
+    "hi": "मुख्यमंत्री वृद्धजन सम्मान पेंशन"
+  },
+  "summary": {
+    "en": "Monthly state pension for older residents of Rajasthan.",
+    "hi": "राजस्थान के बुज़ुर्ग निवासियों के लिए राज्य की मासिक पेंशन।"
+  },
+  "category": "social",
+  "department": "Social Justice and Empowerment Department, Rajasthan",
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
+  },
+  "benefits": [
+    {
+      "en": "The old age pension amount is increased to 1450 rupees per month effective from 1 January 2027 (payable from February 2027).",
+      "hi": "वृद्धावस्था पेंशन राशि को 1 जनवरी 2027 (फरवरी 2027 से देय) से बढ़ाकर 1450 रुपये प्रतिमाह किया जाता है।",
+      "quote": "राजस्थान सामाजिक सुरक्षा वृद्धावस्था, विधवा/एकलनारी, दिव्यांग व्यक्तियों तथा लघु एवं सीमान्त कृषकों को वर्तमान में देय पेंशन राशि रुपये 1350 को बढ़ाकर दिनांक 1 जनवरी, 2027 (फरवरी, 2027 से देय) रुपये 1450 प्रतिमाह की जाती है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf"
+    },
+    {
+      "en": "Payment is made through DBT (Direct Benefit Transfer) to the bank account linked with the beneficiary's Jan Aadhaar data.",
+      "hi": "लाभार्थी के जनआधार डेटा से लिंक्ड बैंक खाते में डीबीटी के माध्यम से भुगतान किया जाता है।",
+      "quote": "उपरोक्त स्वीकृति के आधार पर सम्बन्धित लाभार्थी के जनाधार डेटा से लिंक्ड बैंक खाते में डीबीटी के माध्यम से भुगतान किया जाएगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "The pension approval order is made available on the e-wallet linked to the beneficiary's Jan Aadhaar.",
+      "hi": "पेंशन स्वीकृति आदेश लाभार्थी के जनआधार से जुड़े ई-वाल्ट पर उपलब्ध होता है।",
+      "quote": "यह स्वीकृति आदेश्ा पेंश्ान के जनाधार से जुड़े ई-वाल्ट पर उपलब्ध होता है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    }
+  ],
+  "required_documents": [
+    {
+      "en": "Applicant's Aadhaar number on Jan-Aadhaar",
+      "hi": "जन-आधार पर आवेदक का आधार नंबर",
+      "quote": "आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    },
+    {
+      "en": "Bank details on Jan-Aadhaar",
+      "hi": "जन-आधार पर बैंक विवरण",
+      "quote": "आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    },
+    {
+      "en": "Annual income of all family members recorded on Jan-Aadhaar",
+      "hi": "जन-आधार पर परिवार के सभी सदस्यों की वार्षिक आय",
+      "quote": "आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    }
+  ],
+  "application_url": "https://ssp.rajasthan.gov.in/",
+  "required_profile_fields": [],
+  "unresolved_conditions": [],
+  "sources": [
+    {
+      "source_id": "old-age-pension-1",
+      "title": "Chief Minister Old Age Pension (Mukhyamantri Vriddhajan Samman Pension): official page 1",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है। … आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है। … आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है।",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "old-age-pension-2",
+      "title": "Chief Minister Old Age Pension (Mukhyamantri Vriddhajan Samman Pension): official page 2",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "राजस्थान सामाजिक सुरक्षा वृद्धावस्था, विधवा/एकलनारी, दिव्यांग व्यक्तियों तथा लघु एवं सीमान्त कृषकों को वर्तमान में देय पेंशन राशि रुपये 1350 को बढ़ाकर दिनांक 1 जनवरी, 2027 (फरवरी, 2027 से देय) रुपये 1450 प्रतिमाह की जाती है। … उपरोक्त अधिनियम के अध्याय 4 के बिन्दु संख्या 7 (2) के अनुसार पेंशन राशि में वृद्धि पेंशन स्वीकृति की दिनांक से 12 माह उपरान्त देय होगी। … ई-मेलः adpension.sje@rajasthan.gov.in दूरभाषः 0141-2740637",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "old-age-pension-3",
+      "title": "Chief Minister Old Age Pension (Mukhyamantri Vriddhajan Samman Pension): official page 3",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "उपरोक्त स्वीकृति के आधार पर सम्बन्धित लाभार्थी के जनाधार डेटा से लिंक्ड बैंक खाते में डीबीटी के माध्यम से भुगतान किया जाएगा। … यह स्वीकृति आदेश्ा पेंश्ान के जनाधार से जुड़े ई-वाल्ट पर उपलब्ध होता है। … यदि किसी वर्तमान पेंशनर द्वारा जनआधार पर स्वयं की आयु, आय या अन्य कोई ऐसा परिवर्तन करवाया गया है जिसके कारण वह पेंशन के लिए अपात्र हो सकते हैं तो ऐसे परिवर्तनों के उपरान्त उनकी पेंशन स्वतः निरस्त हो जाएगी।",
+      "verification_status": "needs_review"
+    }
+  ],
+  "disclaimer": {
+    "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+    "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+  },
+  "confidence": "official_page",
+  "stated_conditions": [
+    {
+      "en": "According to Chapter 4 point number 7 (2) of the Act, the increase in pension amount will be payable after 12 months from the date of pension approval.",
+      "hi": "अधिनियम के अध्याय 4 के बिन्दु संख्या 7 (2) के अनुसार पेंशन राशि में वृद्धि पेंशन स्वीकृति की दिनांक से 12 माह उपरान्त देय होगी।",
+      "quote": "उपरोक्त अधिनियम के अध्याय 4 के बिन्दु संख्या 7 (2) के अनुसार पेंशन राशि में वृद्धि पेंशन स्वीकृति की दिनांक से 12 माह उपरान्त देय होगी।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf"
+    },
+    {
+      "en": "If any changes are made by a current pensioner in Jan Aadhaar regarding their own age, income, or other details making them ineligible, the pension will be automatically cancelled.",
+      "hi": "यदि किसी वर्तमान पेंशनर द्वारा जनआधार पर स्वयं की आयु, आय या अन्य कोई ऐसा परिवर्तन करवाया गया है जिसके कारण वह पेंशन के लिए अपात्र हो सकते हैं तो ऐसे परिवर्तनों के उपरान्त उनकी पेंशन स्वतः निरस्त हो जाएगी।",
+      "quote": "यदि किसी वर्तमान पेंशनर द्वारा जनआधार पर स्वयं की आयु, आय या अन्य कोई ऐसा परिवर्तन करवाया गया है जिसके कारण वह पेंशन के लिए अपात्र हो सकते हैं तो ऐसे परिवर्तनों के उपरान्त उनकी पेंशन स्वतः निरस्त हो जाएगी।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "If a current pensioner changes their Jan Aadhaar ID or Member ID, the pension will automatically be cancelled, and they must reapply through the changed ID.",
+      "hi": "यदि किसी वर्तमान पेंशनर द्वारा जनआधार आईडी अथवा मेम्बर आईडी में परिवर्तन करवाया गया है तो भी पेंशन स्वतः निरस्त हो जाएगी, उन्हें परिवर्तित आईडी के माध्यम से पुनः पेंशन के लिए आवेदन करना होगा।",
+      "quote": "यदि किसी वर्तमान पेंशनर द्वारा जनआधार आईडी अथवा मेम्बर आईडी में परिवर्तन करवाया गया है तो भी पेंशन स्वतः निरस्त हो जाएगी, उन्हें परिवर्तित आईडी के माध्यम से पुनः पेंशन के लिए आवेदन करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    }
+  ],
+  "how_to_apply": [
+    {
+      "en": "Submit online application through E-Mitra kiosk using own Jan-Aadhaar ID",
+      "hi": "स्वयं की जन-आधार आईडी के माध्यम से ई-मित्र कियोस्क के जरिए ऑनलाइन आवेदन प्रस्तुत करें",
+      "quote": "आवेदक स्वयं के जनआधार आईडी के द्वारा ई-मित्र कियोस्क के माध्यम से ऑनलाइन आवेदन प्रस्तुत कर सकते हैं।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    },
+    {
+      "en": "First, enter the Jan Aadhaar number of the applicant's family.",
+      "hi": "सर्वप्रथम आवेदक के परिवार का जनाधार क्रमांक अंकित किया जाएगा-",
+      "quote": "सर्वप्रथम आवेदक के परिवार का जनाधार क्रमांक अंकित किया जाएगा-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Select the relevant beneficiary from the family members obtained from the Jan Aadhaar portal.",
+      "hi": "जनाधार पोर्टल से प्राप्त परिवार के सदस्यों में से संबंधित लाभार्थी का चयन करना-",
+      "quote": "जनाधार पोर्टल से प्राप्त परिवार के सदस्यों में से संबंधित लाभार्थी का चयन करना-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Select one of the potential pension schemes based on the selected beneficiary's eligibility.",
+      "hi": "चयनित लाभार्थी की पात्रता के आधार पर संभावित पेंश्ान योजनाओं में किसी एक योजना का चयन करना-",
+      "quote": "चयनित लाभार्थी की पात्रता के आधार पर संभावित पेंश्ान योजनाओं में किसी एक योजना का चयन करना-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Provide consent to collect biometrics according to the applicant's Aadhaar number.",
+      "hi": "संबंधित लाभार्थी के आधार क्रमांक के अनुसार बॉयोमैट्रिक संकलित किए जाने की सहमति-",
+      "quote": "संबंधित लाभार्थी के आधार क्रमांक के अनुसार बॉयोमैट्रिक संकलित किए जाने की सहमति-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "After verification from the Aadhaar portal, applicant's desired information is auto-displayed from the Jan Aadhaar portal.",
+      "hi": "आधार पोर्टल से सत्यापन के पश्चात्, आवेदक की वांछित सूचनाएं जनाधार पोर्टल से स्वतः प्रदर्शित की गई सूचनाएं-",
+      "quote": "आधार पोर्टल से सत्यापन के पश्चात्, आवेदक की वांछित सूचनाएं जनाधार पोर्टल से स्वतः प्रदर्शित की गई सूचनाएं-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "After clicking SUBMIT on the auto-filled application form, the application number is displayed via the SJSAC portal.",
+      "hi": "स्वतः भरे गए आवेदन पत्र पर ै।टम् ठन्ज्ज्व्छ पर क्लिक करने के उपरान्त त्।श्रैैच् पोर्टल के माध्यम से आवेदन क्रमांक प्रदशि्ार्त हो जाता है-",
+      "quote": "स्वतः भरे गए आवेदन पत्र पर ै।टम् ठन्ज्ज्व्छ पर क्लिक करने के उपरान्त त्।श्रैैच् पोर्टल के माध्यम से आवेदन क्रमांक प्रदशि्ार्त हो जाता है-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Display the bank details received from the Jan Aadhaar portal and link them with the application form.",
+      "hi": "जनाधार पोर्टल से प्राप्त आवेदक बैंक विवरण का प्रदश्ार्न एवं उसका आवेदन पत्र के साथ जोड़ना-",
+      "quote": "जनाधार पोर्टल से प्राप्त आवेदक बैंक विवरण का प्रदश्ार्न एवं उसका आवेदन पत्र के साथ जोड़ना-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Give consent for the applicant to verify the details of the application form.",
+      "hi": "आवेदक द्वारा आवेदन पत्र के विवरण का सत्यापन किए जाने के लिए सहमति-",
+      "quote": "आवेदक द्वारा आवेदन पत्र के विवरण का सत्यापन किए जाने के लिए सहमति-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    }
+  ],
+  "where_to_apply": [
+    {
+      "en": "E-Mitra kiosk",
+      "hi": "ई-मित्र कियोस्क",
+      "quote": "ई-मित्र कियोस्क के माध्यम से ऑनलाइन आवेदन प्रस्तुत कर सकते हैं।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    },
+    {
+      "en": "Apply online through the SJSAC portal or via e-Mitra.",
+      "hi": "एसजेएसएसी पोर्टल के माध्यम से ऑनलाइन आवेदन करें या ई-मित्र के माध्यम से।",
+      "quote": "आवेदन पत्र प्रस्तुत करने के उपरान्त ई-मित्र के माध्यम से जारी टोकन/रसीद-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    }
+  ],
+  "contacts": [
+    {
+      "en": "Email: adpension.sje@rajasthan.gov.in, Telephone: 0141-2740637",
+      "hi": "ई-मेलः adpension.sje@rajasthan.gov.in दूरभाषः 0141-2740637",
+      "quote": "ई-मेलः adpension.sje@rajasthan.gov.in दूरभाषः 0141-2740637",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf"
+    }
+  ]
+}

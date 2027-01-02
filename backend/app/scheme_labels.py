@@ -1,0 +1,35 @@
+"""Visitor-facing labels that say where a scheme's information came from, and the extra detail sections."""
+from __future__ import annotations
+
+from .models import Scheme
+
+LABELS = {
+    "checked": {
+        "en": {"icon": "✅", "short": "Rules checked", "meaning": "Rules checked against an official source."},
+        "hi": {"icon": "✅", "short": "नियम जाँचे गए", "meaning": "नियम आधिकारिक स्रोत से मिलाकर जाँचे गए हैं।"},
+    },
+    "official_page": {
+        "en": {"icon": "📄", "short": "From the official page",
+               "meaning": "Collected automatically from official pages and not checked by a person. Open the links to confirm."},
+        "hi": {"icon": "📄", "short": "सरकारी पेज से",
+               "meaning": "सरकारी पेजों से अपने-आप इकट्ठा किया गया है, किसी व्यक्ति ने नहीं जाँचा। लिंक खोलकर पुष्टि करें।"},
+    },
+    "incomplete": {
+        "en": {"icon": "⚠️", "short": "Incomplete: confirm first",
+               "meaning": "Only part of the information was found. Confirm at the official office or website first."},
+        "hi": {"icon": "⚠️", "short": "अधूरी जानकारी: पहले पुष्टि करें",
+               "meaning": "जानकारी का केवल एक हिस्सा मिला है। पहले सरकारी कार्यालय या वेबसाइट पर पुष्टि करें।"},
+    },
+    "report": {"en": "Spotted a mistake? Write to", "hi": "कोई गलती दिखी? लिखें"},
+}
+DETAIL_SECTIONS = (
+    ("stated_conditions", {"en": "Conditions stated on the official pages", "hi": "सरकारी पेज पर लिखी शर्तें"}),
+    ("how_to_apply", {"en": "How to apply", "hi": "आवेदन कैसे करें"}),
+    ("where_to_apply", {"en": "Where to go", "hi": "कहाँ जाएँ"}),
+    ("contacts", {"en": "Helplines and contacts", "hi": "हेल्पलाइन और संपर्क"}),
+)
+
+
+def screenable(schemes: list[Scheme]) -> list[Scheme]:
+    """Automatically collected records have no rules, so they stay out of eligibility screening."""
+    return [s for s in schemes if s.confidence is None or s.relevance is not None]

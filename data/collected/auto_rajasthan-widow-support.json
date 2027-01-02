@@ -1,0 +1,128 @@
+{
+  "id": "rajasthan-widow-support",
+  "version": "auto-2027-01-02",
+  "status": "needs_review",
+  "name": {
+    "en": "Chief Minister Ekal Nari Samman Pension (widow, divorced and abandoned women)",
+    "hi": "मुख्यमंत्री एकल नारी सम्मान पेंशन (विधवा, तलाकशुदा, परित्यक्ता)"
+  },
+  "summary": {
+    "en": "Monthly state pension for widowed, divorced and abandoned women in Rajasthan.",
+    "hi": "राजस्थान की विधवा, तलाकशुदा और परित्यक्ता महिलाओं के लिए राज्य की मासिक पेंशन।"
+  },
+  "category": "social",
+  "department": "Social Justice and Empowerment Department, Rajasthan",
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
+  },
+  "benefits": [
+    {
+      "en": "The Ekal Nari pension amount is increased to ₹1450 per month effective from 1 January 2027 (payable from February 2027).",
+      "hi": "एकल नारी पेंशन राशि को दिनांक 1 जनवरी, 2027 (फरवरी, 2027 से देय) रुपये 1450 प्रतिमाह किया जाता है।",
+      "quote": "राजस्थान सामाजिक सुरक्षा वृद्धावस्था, विधवा/एकलनारी, दिव्यांग व्यक्तियों तथा लघु एवं सीमान्त कृषकों को वर्तमान में देय पेंशन राशि रुपये 1350 को बढ़ाकर दिनांक 1 जनवरी, 2027 (फरवरी, 2027 से देय) रुपये 1450 प्रतिमाह की जाती है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf"
+    },
+    {
+      "en": "Payment is made through DBT directly into the beneficiary's bank account linked with their Jan Aadhaar data based on the pension approval order.",
+      "hi": "पेंशन स्वीकृति आदेश के आधार पर डीबीटी के माध्यम से सीधे लाभार्थी के जनआधार डेटा से लिंक्ड बैंक खाते में भुगतान किया जाता है।",
+      "quote": "उपरोक्त स्वीकृति के आधार पर सम्बन्धित लाभार्थी के जनाधार डेटा से लिंक्ड बैंक खाते में डीबीटी के माध्यम से भुगतान किया जाएगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    }
+  ],
+  "required_documents": [
+    {
+      "en": "Applicant's Aadhaar number, bank details, and annual income of all family members must be recorded on the Jan Aadhaar.",
+      "hi": "जन आधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है।",
+      "quote": "आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    }
+  ],
+  "application_url": "https://ssp.rajasthan.gov.in/",
+  "required_profile_fields": [],
+  "unresolved_conditions": [],
+  "sources": [
+    {
+      "source_id": "rajasthan-widow-support-1",
+      "title": "Chief Minister Ekal Nari Samman Pension (widow, divorced and abandoned women): official page 1",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "आवेदन करते समय जनआधार पर आवेदक का आधार नम्बर, बैंक विवरण एवं परिवार के सभी सदस्यों की वाषिंक आय अंकित होना आवश्यक है। … साथ ही उनकी वैवाहिक स्थिति में विधवा/तलाकशुदा/ परित्यक्ता अंकित होना चाहिए। … आवेदक स्वयं के जनआधार आईडी के द्वारा ई-मित्र कियोस्क के माध्यम से ऑनलाइन आवेदन प्रस्तुत कर सकते हैं।",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "rajasthan-widow-support-2",
+      "title": "Chief Minister Ekal Nari Samman Pension (widow, divorced and abandoned women): official page 2",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "राजस्थान सामाजिक सुरक्षा वृद्धावस्था, विधवा/एकलनारी, दिव्यांग व्यक्तियों तथा लघु एवं सीमान्त कृषकों को वर्तमान में देय पेंशन राशि रुपये 1350 को बढ़ाकर दिनांक 1 जनवरी, 2027 (फरवरी, 2027 से देय) रुपये 1450 प्रतिमाह की जाती है। … ई-मेलः adpension.sje@rajasthan.gov.in दूरभाषः 0141-2740637",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "rajasthan-widow-support-3",
+      "title": "Chief Minister Ekal Nari Samman Pension (widow, divorced and abandoned women): official page 3",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "उपरोक्त स्वीकृति के आधार पर सम्बन्धित लाभार्थी के जनाधार डेटा से लिंक्ड बैंक खाते में डीबीटी के माध्यम से भुगतान किया जाएगा। … सर्वप्रथम आवेदक के परिवार का जनाधार क्रमांक अंकित किया जाएगा- … जनाधार पोर्टल से प्राप्त परिवार के सदस्यों में से संबंधित लाभार्थी का चयन करना-",
+      "verification_status": "needs_review"
+    }
+  ],
+  "disclaimer": {
+    "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+    "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+  },
+  "confidence": "official_page",
+  "stated_conditions": [
+    {
+      "en": "Marital status must be recorded as widow, divorced, or abandoned in the Jan Aadhaar.",
+      "hi": "उनकी वैवाहिक स्थिति में विधवा/तलाकशुदा/ परित्यक्ता अंकित होना चाहिए।",
+      "quote": "साथ ही उनकी वैवाहिक स्थिति में विधवा/तलाकशुदा/ परित्यक्ता अंकित होना चाहिए।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    }
+  ],
+  "how_to_apply": [
+    {
+      "en": "Applicants can submit online applications themselves through e-Mitra Kiosks using their Jan Aadhaar ID.",
+      "hi": "आवेदक स्वयं के जनआधार आईडी के द्वारा ई-मित्र कियोस्क के माध्यम से ऑनलाइन आवेदन प्रस्तुत कर सकते हैं।",
+      "quote": "आवेदक स्वयं के जनआधार आईडी के द्वारा ई-मित्र कियोस्क के माध्यम से ऑनलाइन आवेदन प्रस्तुत कर सकते हैं।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    },
+    {
+      "en": "First, enter the Jan Aadhaar number of the applicant's family.",
+      "hi": "सर्वप्रथम आवेदक के परिवार का जनाधार क्रमांक अंकित किया जाएगा-",
+      "quote": "सर्वप्रथम आवेदक के परिवार का जनाधार क्रमांक अंकित किया जाएगा-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Select the concerned beneficiary from the family members obtained from the Jan Aadhaar portal.",
+      "hi": "जनाधार पोर्टल से प्राप्त परिवार के सदस्यों में से संबंधित लाभार्थी का चयन करना-",
+      "quote": "जनाधार पोर्टल से प्राप्त परिवार के सदस्यों में से संबंधित लाभार्थी का चयन करना-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    },
+    {
+      "en": "Select one scheme among the potential pension schemes based on the eligibility of the selected beneficiary.",
+      "hi": "चयनित लाभार्थी की पात्रता के आधार पर संभावित पेंश्ान योजनाओं में किसी एक योजना का चयन करना-",
+      "quote": "चयनित लाभार्थी की पात्रता के आधार पर संभावित पेंश्ान योजनाओं में किसी एक योजना का चयन करना-",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf"
+    }
+  ],
+  "where_to_apply": [
+    {
+      "en": "Online applications can be submitted through e-Mitra Kiosks using the applicant's Jan Aadhaar ID.",
+      "hi": "ई-मित्र कियोस्क के माध्यम से जनआधार आईडी के द्वारा ऑनलाइन आवेदन प्रस्तुत किए जा सकते हैं।",
+      "quote": "ई-मित्र कियोस्क के माध्यम से ऑनलाइन आवेदन प्रस्तुत कर सकते हैं।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf"
+    }
+  ],
+  "contacts": [
+    {
+      "en": "Email: adpension.sje@rajasthan.gov.in, Telephone: 0141-2740637",
+      "hi": "ई-मेलः adpension.sje@rajasthan.gov.in दूरभाषः 0141-2740637",
+      "quote": "ई-मेलः adpension.sje@rajasthan.gov.in दूरभाषः 0141-2740637",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf"
+    }
+  ]
+}

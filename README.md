@@ -102,6 +102,14 @@ Run these from the project folder (first time: `.\.venv\Scripts\python.exe -m pi
 - Common first questions are answered from memory for 6 hours (`AI_CACHE_HOURS`). Aadhaar, PAN, phone and account numbers and email addresses typed into the chat are masked before anything is stored or sent.
 - Eligibility rules are only ever written and approved by a person.
 
+## Schemes collected automatically
+
+```powershell
+$env:PYTHONPATH="backend"; .\.venv\Scripts\python.exe -m crawler.collect
+```
+
+Reads the official pages listed in `data/sources/detail_sources.json` and saves documents, steps, places, contacts and amounts to `data/collected/`. Each item must quote a line on the page, may not add numbers, and passes a second AI check. Hindi PDFs in the old Kruti Dev font are converted first. No person reviews the result, so the site labels it **From the official page** (or **Incomplete**), links each item to its source and never screens eligibility from it. `INCLUDE_COLLECTED=0` hides these records. Read the differences (`git diff data/collected`) after each run: the AI does not give identical results every time.
+
 ## Compare AI models
 
 ```powershell

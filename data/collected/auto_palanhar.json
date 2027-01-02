@@ -1,0 +1,195 @@
+{
+  "id": "palanhar",
+  "version": "auto-2027-01-02",
+  "status": "needs_review",
+  "name": {
+    "en": "Palanhar Scheme",
+    "hi": "पालनहार योजना"
+  },
+  "summary": {
+    "en": "Money for the care of orphaned and other eligible children who are brought up within a family.",
+    "hi": "परिवार में पल रहे अनाथ और अन्य पात्र बच्चों की देखभाल के लिए आर्थिक सहायता।"
+  },
+  "category": "social",
+  "department": "Social Justice and Empowerment Department, Rajasthan",
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
+  },
+  "benefits": [
+    {
+      "en": "Financial assistance of ₹1500 per month for orphan children aged 0-6 years and ₹2500 per month for those aged 6-18 years (Anganwadi/school attendance mandatory).",
+      "hi": "अनाथ श्रेणी के 0-6 वर्ष तक की आयु के बच्चे हेतु 1500 रूपये प्रतिमाह तथा 6-18 वर्ष तक की आयु के बच्चे हेतु 2500 रूपये प्रतिमाह (आंगनबाड़ी/विद्यालय जाना अनिवार्य)।",
+      "quote": "1- अनाथ श्रेणी के 0-6 वर्ष तक की आयु के बच्चे हेतु - 1500 रूपये प्रतिमाह तथा 6-18 वर्ष तक की आयु के बच्चे हेतु - 2500 रूपये प्रतिमाह (आंगनबाड़ी/विद्यालय जाना अनिवार्य)",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    },
+    {
+      "en": "Financial assistance of ₹750 per month for children aged 0-6 years and ₹1500 per month for children aged 6-18 years in all other remaining categories (Anganwadi/school attendance mandatory).",
+      "hi": "शेष अन्य सभी श्रेणी के 0-6 वर्ष तक की आयु के बच्चे हेतु - 750 रुपये प्रतिमाह तथा 6-18 वर्ष तक की आयु के बच्चे हेतु - 1500 रुपये प्रतिमाह (आंगनबाड़ी/विद्यालय जाना अनिवार्य)।",
+      "quote": "2- शेष अन्य सभी श्रेणी के 0-6 वर्ष तक की आयु के बच्चे हेतु - 750 रुपये प्रतिमाह तथा 6-18 वर्ष तक की आयु के बच्चे हेतु - 1500 रुपये प्रतिमाह (आंगनबाड़ी/विद्यालय जाना अनिवार्य)",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    },
+    {
+      "en": "An additional one-time annual grant of ₹2000 for books/stationery, clothes, sweaters, shoes, etc. (not payable in widow palanhar and nata palanhar).",
+      "hi": "पुस्तकें/स्टेशनरी, वस्त्र, स्वेटर, जूते आदि हेतु - 2000 रुपये वार्षिक अतिरिक्त एकमुश्त देय (विधवा व नाता पालनहार में देय नहीं)।",
+      "quote": "3- पुस्तकें/स्टेशनरी, वस्त्र, स्वेटर, जूते आदि हेतु - 2000 रुपये वार्षिक अतिरिक्त एकमुश्त देय (विधवा पालनहार व नाता पालनहार में देय नहीं)",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    }
+  ],
+  "required_documents": [
+    {
+      "en": "Janadhar card",
+      "hi": "जनाधार कार्ड",
+      "quote": "1- जनाधार कार्ड",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Applicant's domicile certificate / ration card / voter ID card as proof of being a resident of Rajasthan or living in the state for at least three years",
+      "hi": "आवेदक के मूल निवास प्रमाण पत्र/राशन कार्ड/मतदाता पहचान पत्र आवश्यक है",
+      "quote": "राजस्थान राज्य के निवासी होने अथवा राज्य में कम से कम तीन साल से रहने का प्रमाण हेतु आवेदक के मूल निवास प्रमाण पत्र/राशन कार्ड/मतदाता पहचान पत्र आवश्यक है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Child's Aadhaar card",
+      "hi": "आधार कार्ड",
+      "quote": "1- आधार कार्ड",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Proof of child being registered at anganwadi center or studying in school",
+      "hi": "बच्चे का आंगनबाडी केन्द्र पर पंजीकृत होने/विद्यालय में अध्ययनरत होने का प्रमाण पत्र",
+      "quote": "बच्चे का आंगनबाडी केन्द्र पर पंजीकृत होने/विद्यालय में अध्ययनरत होने का प्रमाण पत्र",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Death certificate of parents in case of an orphan child",
+      "hi": "अनाथ बच्चे के संदर्भ में बच्चे के माता-पिता की मृत्यु का प्रमाण पत्र",
+      "quote": "अनाथ बच्चे के संदर्भ में बच्चे के माता-पिता की मृत्यु का प्रमाण पत्र प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Copy of court order for parents sentenced to death or life imprisonment through judicial process",
+      "hi": "न्यायिक प्रक्रिया से मृत्यु दण्ड/आजीवन कारावास प्राप्त माता-पिता के बच्चे के संदर्भ में न्यायालय द्वारा जारी दण्डादेश की प्रति",
+      "quote": "न्यायिक प्रक्रिया से मृत्यु दण्ड/आजीवन कारावास प्राप्त माता-पिता के बच्चे के संदर्भ में न्यायालय द्वारा जारी दण्डादेश की प्रति प्रस्तुत करनी होगी।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Social Security Pension Payment Order (PPO) in case of a widow woman",
+      "hi": "विधवा महिला के संदर्भ में सामाजिक सुरक्षा पेंशन भुगतान आदेश (पी-पी-ओ-)",
+      "quote": "विधवा महिला के संदर्भ में सामाजिक सुरक्षा पेंशन भुगतान आदेश (पी-पी-ओ-) प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Certificate of remarriage in case of remarried widow mother",
+      "hi": "पुनविंवाहित विधवा माता के संदर्भ में पुनविंवाह का प्रमाण पत्र",
+      "quote": "पुनविंवाहित विधवा माता के संदर्भ में पुनविंवाह का प्रमाण पत्र प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Registration certificate / green diary from Rajasthan State AIDS Control Society for HIV/AIDS affected parent",
+      "hi": "एच-आई-वी-/एड्स पीड़ित माता/पिता के संदर्भ में राजस्थान एड्स कंट्रोेल सोसायटी में कराए गए पंजीयन का प्रमाण पत्र/ग्रीन डायरी",
+      "quote": "एच-आई-वी-/एड्स पीड़ित माता/पिता के संदर्भ में राजस्थान एड्स कंट्रोेल सोसायटी में कराए गए पंजीयन का प्रमाण पत्र/ग्रीन डायरी प्रस्तुत करनी होगी।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Medical certificate issued by authorized medical officer/board for leprosy affected parent",
+      "hi": "कुष्ठ रोग से पीड़ित माता/पिता के संदर्भ में चिकित्सा अधिकारी/बोर्ड (राज्य सरकार द्वारा अधिकृत) द्वारा जारी किया गया चिकित्सा प्रमाण पत्र",
+      "quote": "कुष्ठ रोग से पीड़ित माता/पिता के संदर्भ में चिकित्सा अधिकारी/बोर्ड (राज्य सरकार द्वारा अधिकृत) द्वारा जारी किया गया चिकित्सा प्रमाण पत्र प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Certificate issued by Sub-Divisional Officer based on joint report for a mother who has exercised Nata",
+      "hi": "नाता जाने वाली माता के संदर्भ में संबंधित उपखण्ड अधिकारी द्वारा जारी किया गया प्रमाण पत्र",
+      "quote": "नाता जाने वाली माता के संदर्भ में ग्रामीण क्षेत्र में सम्बन्धित ग्राम सचिव, ग्राम पंचायत एवं पटवारी की संयुक्त रिपोर्ट एवं नगरीय क्षेत्र में वार्ड मेम्बर/पार्षद, पटवारी एवं मुख्य कार्यकारी अधिकारी/स्थानीय निकाय की संयुक्त रिपोर्ट के आधार पर संबंधित उपखण्ड अधिकारी द्वारा जारी किया गया प्रमाण पत्र प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Disability certificate of 40 percent or more for specially-abled parent",
+      "hi": "विशेष योग्यजन माता/पिता के संदर्भ में 40 प्रतिशत या उससे अधिक निःशक्तता का निःशक्तता प्रमाण पत्र",
+      "quote": "विशेष योग्यजन माता/पिता के संदर्भ में चिकित्सा अधिकारी/बोर्ड (राज्य सरकार द्वारा अधिकृत) द्वारा जारी 40 प्रतिशत या उससे अधिक निःशक्तता का निःशक्तता प्रमाण पत्र प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Social Security Pension Payment Order (PPO) in case of divorced/abandoned woman",
+      "hi": "तलाकशुदा/परित्यक्ता महिला के संदर्भ में सामाजिक सुरक्षा पेंशन भुगतान आदेश (पी-पी-ओ-)",
+      "quote": "तलाकशुदा/परित्यक्ता महिला के संदर्भ में सामाजिक सुरक्षा पेंशन भुगतान आदेश (पी-पी-ओ-) प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    },
+    {
+      "en": "Certificate issued by authorized medical officer/board for silicosis affected parent",
+      "hi": "सिलिकोसिस पीडित माता/पिता के संदर्भ में सक्षम चिकित्सा अधिकारी/बोर्ड (राज्य सरकार द्वारा अधिकृत) द्वारा जारी किया गया प्रमाण पत्र",
+      "quote": "सिलिकोसिस पीडित माता/पिता के संदर्भ में सक्षम चिकित्सा अधिकारी/बोर्ड (राज्य सरकार द्वारा अधिकृत) द्वारा जारी किया गया प्रमाण पत्र प्रस्तुत करना होगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf"
+    }
+  ],
+  "application_url": "https://sje.rajasthan.gov.in/Default.aspx?PageID=349",
+  "required_profile_fields": [],
+  "unresolved_conditions": [],
+  "sources": [
+    {
+      "source_id": "palanhar-1",
+      "title": "Palanhar Scheme: official page 1",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "1- जनाधार कार्ड … राजस्थान राज्य के निवासी होने अथवा राज्य में कम से कम तीन साल से रहने का प्रमाण हेतु आवेदक के मूल निवास प्रमाण पत्र/राशन कार्ड/मतदाता पहचान पत्र आवश्यक है। … 1- आधार कार्ड",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "palanhar-2",
+      "title": "Palanhar Scheme: official page 2",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "1- अनाथ श्रेणी के 0-6 वर्ष तक की आयु के बच्चे हेतु - 1500 रूपये प्रतिमाह तथा 6-18 वर्ष तक की आयु के बच्चे हेतु - 2500 रूपये प्रतिमाह (आंगनबाड़ी/विद्यालय जाना अनिवार्य) … 2- शेष अन्य सभी श्रेणी के 0-6 वर्ष तक की आयु के बच्चे हेतु - 750 रुपये प्रतिमाह तथा 6-18 वर्ष तक की आयु के बच्चे हेतु - 1500 रुपये प्रतिमाह (आंगनबाड़ी/विद्यालय जाना अनिवार्य) … 3- पुस्तकें/स्टेशनरी, वस्त्र, स्वेटर, जूते आदि हेतु - 2000 रुपये वार्षिक अतिरिक्त एकमुश्त देय (विधवा पालनहार व नाता पालनहार में देय नहीं)",
+      "verification_status": "needs_review"
+    }
+  ],
+  "disclaimer": {
+    "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+    "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+  },
+  "confidence": "official_page",
+  "stated_conditions": [
+    {
+      "en": "Eligible categories of children include orphans, children of parents sentenced to death/life imprisonment, widow mothers receiving pension, remarried widow mothers, HIV/AIDS affected parents, leprosy-affected parents, Nata-going mothers, specially abled parents, divorced/abandoned women, and silicosis-affected parents.",
+      "quote": "उत्तर पालनहार योजना में निम्न श्रेणी के बालक/बालिका पात्र हैः- 1- अनाथ बालक/बालिका 2- न्यायिक आदेशों के तहत् मृत्यु दण्ड/आजीवन कारावास प्राप्त माता-पिता के बच्चे 3- पेंशन प्राप्त कर रही विधवा माता के बच्चे (एक समय में अधिकतम 3 बच्चे) 4- पुनर्विवाहित विधवा माता के बच्चे 5- एच-आई-वी-/एड्स पीड़ित माता/पिता के बच्चे 6- कुष्ठ रोग से पीड़ित माता/पिता के बच्चे 7- नाता जाने वाली माता के बच्चे (एक समय में अधिकतम 3 बच्चे) 8- विश्ोष योग्यजन माता/पिता के बच्चे 9- पेंशन प्राप्त कर रही तलाकश्ाुदा/परित्यक्ता महिला के बच्चे 10- सिलिकोसिस पीडित माता/पिता के बच्चे",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    },
+    {
+      "en": "Children studying in other districts or states are also eligible for the grant.",
+      "hi": "पालनहार योजना में बालक/बालिका द्वारा अन्य जिले/राज्य में अध्ययनरत् होने की स्थिति में भी अनुदान पात्रता मानी जायेगी।",
+      "quote": "उत्तर पालनहार योजना में बालक/बालिका द्वारा अन्य जिले/राज्य में अध्ययनरत् होने की स्थिति में भी अनुदान पात्रता मानी जायेगी।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    },
+    {
+      "en": "If objections raised on an application are not rectified within 90 days, the application will be automatically rejected.",
+      "hi": "पालनहार योजना में आवेदन पत्र में लगाये गये आक्षेपों की 90 दिवस में आवेदक द्वारा कमी-पूर्ति नहीं करने की स्थिति में आवेदन को स्वतः निरस्त कर दिया जावेगा।",
+      "quote": "उत्तर पालनहार योजना में आवेदन पत्र में लगाये गये आक्षेपों की 90 दिवस में आवेदक द्वारा कमी-पूर्ति नहीं करने की स्थिति में आवेदन को स्वतः निरस्त कर दिया जावेगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    },
+    {
+      "en": "Children who turn 18 before completing class 12 or lower classes are eligible to receive benefits for one additional year (up to 19 years of age).",
+      "hi": "बच्चे द्वारा 12 वीं कक्षा अथवा निम्न कक्षा में अध्ययनरत् होने/रहने से पूर्व यदि 18 वर्ष की उम्र पूर्ण कर ली जाती है, तो ऐसी स्थिति में ऐसे बच्चे को एक अतिरिक्त वर्ष तक (19 वर्ष तक) की उम्र पूर्ण करने तक लाभ प्रदान किये जाने का प्रावधान है।",
+      "quote": "उत्तर बच्चे द्वारा 12 वीं कक्षा अथवा निम्न कक्षा में अध्ययनरत् होने/रहने से पूर्व यदि 18 वर्ष की उम्र पूर्ण कर ली जाती है, तो ऐसी स्थिति में ऐसे बच्चे को एक अतिरिक्त वर्ष तक (19 वर्ष तक) की उम्र पूर्ण करने तक लाभ प्रदान किये जाने का प्रावधान है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    }
+  ],
+  "how_to_apply": [
+    {
+      "en": "Submit online applications through any nearby E-Mitra kiosk center, via the SSO portal, or through face authentication using the Palanhar Scheme mobile app.",
+      "hi": "पालनहार योजना में आॅनलाइन आवेदन पत्र ही स्वीकार्य होंगे, जो किसी भी नजदीकी ई-मित्र कियोस्क केन्द्र अथवा एस-एस-ओ- पोर्टल के माध्यम से/फेस प्रमाणीकरण के माध्यम से किया जा सकता है।",
+      "quote": "उत्तर पालनहार योजना में आॅनलाइन आवेदन पत्र ही स्वीकार्य होंगे, जो किसी भी नजदीकी ई-मित्र कियोस्क केन्द्र अथवा एस-एस-ओ- पोर्टल के माध्यम से/फेस प्रमाणीकरण के माध्यम से किया जा सकता है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    }
+  ],
+  "where_to_apply": [
+    {
+      "en": "Any nearby E-Mitra kiosk center, SSO portal, or the Palanhar Scheme App.",
+      "hi": "नजदीकी ई-मित्र कियोस्क केन्द्र अथवा एस-एस-ओ- पोर्टल के माध्यम से/फेस प्रमाणीकरण के माध्यम से।",
+      "quote": "उत्तर पालनहार योजना में आॅनलाइन आवेदन पत्र ही स्वीकार्य होंगे, जो किसी भी नजदीकी ई-मित्र कियोस्क केन्द्र अथवा एस-एस-ओ- पोर्टल के माध्यम से/फेस प्रमाणीकरण के माध्यम से किया जा सकता है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    }
+  ],
+  "contacts": []
+}

@@ -1,0 +1,134 @@
+{
+  "id": "sje-scholarship",
+  "version": "auto-2027-01-02",
+  "status": "needs_review",
+  "name": {
+    "en": "Social Justice Department scholarships for college students",
+    "hi": "सामाजिक न्याय विभाग की छात्रवृत्ति (कॉलेज विद्यार्थी)"
+  },
+  "summary": {
+    "en": "Scholarships for college students from the Social Justice and Empowerment Department.",
+    "hi": "सामाजिक न्याय और अधिकारिता विभाग की कॉलेज विद्यार्थियों के लिए छात्रवृत्ति।"
+  },
+  "category": "social",
+  "department": "Social Justice and Empowerment Department, Rajasthan",
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
+  },
+  "benefits": [],
+  "required_documents": [
+    {
+      "en": "Aadhaar card obtained from Jan Aadhaar.",
+      "hi": "जन आधार से प्राप्त आधार कार्ड।",
+      "quote": "1- आधार कार्ड - जनाधार से प्राप्त",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Jan Aadhaar card.",
+      "hi": "जन आधार कार्ड।",
+      "quote": "2- जनाधार कार्ड - विद्यार्थी द्वारा अंकित",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Domicile certificate obtained from Jan Aadhaar.",
+      "hi": "जन आधार से प्राप्त मूल निवास प्रमाण पत्र।",
+      "quote": "3- मूल निवास प्रमाण पत्र - जनाधार से प्राप्त",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Income certificate obtained from Jan Aadhaar.",
+      "hi": "जन आधार से प्राप्त आय प्रमाण पत्र।",
+      "quote": "4- आय प्रमाण पत्र - जनाधार से प्राप्त",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Caste certificate obtained from Jan Aadhaar.",
+      "hi": "जन आधार से प्राप्त जाति प्रमाण पत्र।",
+      "quote": "5- जाति प्रमाण पत्र - जनाधार से प्राप्त",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "10th grade marksheet from DigiLocker or e-Vault.",
+      "hi": "डिजीलॉकर या ई-वाल्ट से प्राप्त 10वीं की अंकतालिका।",
+      "quote": "6- 10वी की अंकतालिका - डिजीलॉकर या ई-वाल्ट द्वारा प्राप्त",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Last passed exam marksheet uploaded by the student.",
+      "hi": "विद्यार्थी द्वारा अपलोड की गई अंतिम उत्तीर्ण अंकतालिका।",
+      "quote": "7- अंतिम उतीर्ण अंकतालिका - विद्यार्थी द्वारा अपलोड",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Fee receipt uploaded by the student.",
+      "hi": "विद्यार्थी द्वारा अपलोड की गई फीस रसीद।",
+      "quote": "8- फीस रसीद - विद्यार्थी द्वारा अपलोड",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Bank account details obtained from Jan Aadhaar.",
+      "hi": "जन आधार से प्राप्त बैंक खाता विवरण।",
+      "quote": "9- बैंक खाता विवरण। - जनाधार से प्राप्त",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    }
+  ],
+  "application_url": "https://sje.rajasthan.gov.in/Scholarship_Portal.aspx",
+  "required_profile_fields": [],
+  "unresolved_conditions": [],
+  "sources": [
+    {
+      "source_id": "sje-scholarship-1",
+      "title": "Social Justice Department scholarships for college students: official page 1",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "1- आधार कार्ड - जनाधार से प्राप्त … 2- जनाधार कार्ड - विद्यार्थी द्वारा अंकित … 3- मूल निवास प्रमाण पत्र - जनाधार से प्राप्त",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "sje-scholarship-2",
+      "title": "Social Justice Department scholarships for college students: official page 2",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202605291757186780.pdf",
+      "authority": "Social Justice and Empowerment Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "विद्यार्थी द्वारा आॅनलाईन पंजीकरण कर छात्रवृति आवदेन करने की अन्तिम निर्धारित तिथि … शिक्षण संस्थाओं के छात्रवृति पोर्टल पर",
+      "verification_status": "needs_review"
+    }
+  ],
+  "disclaimer": {
+    "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+    "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+  },
+  "confidence": "official_page",
+  "stated_conditions": [
+    {
+      "en": "Update all documents in Jan Aadhaar/e-Vault/DigiLocker before applying to avoid delays.",
+      "hi": "अनावश्यक विलम्ब से बचने के लिए आवेदन से पूर्व अपने सभी दस्तावेज जन आधार/ई-वाल्ट/डिजीलॉकर में अद्यतन कर लें।",
+      "quote": "अभ्यर्थी आवेदन से पूर्व अपने सभी दस्तावेज जनाधार/ई-वाल्ट/डिजीलॉकर में अद्यतन कर ले जिससे अनावश्यक विलम्ब/परेशानी न हो।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Ensure bank account details are correct to avoid payment issues due to inactive accounts or errors.",
+      "hi": "भुगतान में समस्या से बचने के लिए अपने बैंक खाता विवरण की पूरी तरह जांच कर लें।",
+      "quote": "अभ्यर्थी आवेदन से पूर्व अपने बैंक खाता विवरण की पूर्ण रूप से जांच कर ले जिससे बैंक खाता अक्रियाशील अथवा त्रुटि आदि होने के कारण भुगतान में समस्या उत्पन्न ना हो।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    }
+  ],
+  "how_to_apply": [
+    {
+      "en": "Apply through the official departmental website.",
+      "hi": "विभागीय वेबसाइट के माध्यम से आवेदन करें।",
+      "quote": "विभागीय वेबसाइट पर छात्रवृत्ति योजना में आवेदन",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf"
+    },
+    {
+      "en": "Students must complete paperless online application registration on the scholarship portal.",
+      "hi": "विद्यार्थियों को छात्रवृत्ति पोर्टल पर पेपरलैस ऑनलाइन आवेदन पंजीकरण करना होगा।",
+      "quote": "विद्यार्थी द्वारा आॅनलाईन पंजीकरण कर छात्रवृति आवदेन करने की अन्तिम निर्धारित तिथि",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202605291757186780.pdf"
+    }
+  ],
+  "where_to_apply": [],
+  "contacts": []
+}

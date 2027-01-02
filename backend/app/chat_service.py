@@ -26,6 +26,7 @@ from .models import (
 )
 from .privacy import redact
 from .repository import load_schemes
+from .scheme_labels import DETAIL_SECTIONS, screenable
 from .services import evaluate_scheme
 
 SYSTEM_PROMPT = """You answer questions about a curated government-scheme catalog.
@@ -34,6 +35,7 @@ Never independently decide eligibility or change a deterministic decision. Use t
 If the evidence does not answer the question, say so plainly. Preserve needs-review caveats.
 Never request Aadhaar, Jan Aadhaar, account numbers, or uploaded documents.
 Cite factual claims using source markers exactly like [source:SOURCE_ID]. Keep the answer concise and practical.
+A scheme with record_label "official_page" or "incomplete" was collected automatically from official pages: say that it has not been checked by our team, state its conditions only as the page states them, and never say whether the person qualifies.
 """
 EXTRACTION_PROMPT = """Understand Devanagari Hindi, English, and conversational Hinglish. Extract only profile facts explicitly stated in the latest user message.
 Return JSON with `updates` and `cleared_fields`. Never infer unstated facts.
@@ -130,6 +132,8 @@ def _scheme_payload(scheme: Scheme, language: Language) -> dict[str, Any]:
         "required_documents": [item.resolve(language) for item in scheme.required_documents],
         "application_url": scheme.application_url,
         "unresolved_conditions": [item.en for item in scheme.unresolved_conditions],
+        "record_label": scheme.label,
+        **{field: [item.resolve(language) for item in getattr(scheme, field)] for field, _ in DETAIL_SECTIONS},
         "sources": [_source_payload(source) for source in scheme.sources],
     }
 
@@ -363,7 +367,7 @@ def answer_catalog_question(
 
     merged_profile, changed_fields = merge_profile(profile or ApplicantProfile(), extraction)
     has_profile = bool(merged_profile.model_dump(exclude_none=True))
-    screening_results, follow_up_fields = screen_profile(merged_profile, catalog, language) if has_profile else ([], [])
+    screening_results, follow_up_fields = screen_profile(merged_profile, screenable(catalog), language) if has_profile else ([], [])
 
     retrieved = retrieve_schemes(question, schemes=catalog, top_k=int(os.getenv("CHAT_RETRIEVAL_LIMIT", "4")))
     evidence_schemes = {item.scheme.id: item.scheme for item in retrieved}

@@ -17,6 +17,7 @@ if str(BACKEND) not in sys.path:
 from app.chat_service import ChatUnavailableError, answer_catalog_question  # noqa: E402
 from app.models import ApplicantProfile, ChatMessage, Language, Relevance  # noqa: E402
 from app.repository import load_schemes  # noqa: E402
+from app.scheme_labels import DETAIL_SECTIONS, LABELS, screenable  # noqa: E402
 from app.services import evaluate_scheme
 from app import answer_cache  # noqa: E402
 from app.freshness import freshness_warning, load_health  # noqa: E402
@@ -78,8 +79,9 @@ UI = {
             "This is **not an official government service**. It helps you find Rajasthan and central schemes that may apply to you "
             "and shows what to carry. The responsible department always makes the final decision.\n\n"
             "### What the labels mean\n"
-            "- **Verified**: the rules were checked against an official source, with the date shown.\n"
-            "- **Needs review**: a pointer only. Check the official page before acting.\n\n"
+            "- **Rules checked**: the rules were checked against an official source, with the date shown.\n"
+            "- **From the official page**: collected automatically, each item linked to its page. Not checked by a person, and the site does not decide whether you qualify.\n"
+            "- **Incomplete: confirm first**: only part of the information was found.\n\n"
             "### Your privacy\n"
             "Your answers stay in this browser session and are not saved. Do not enter Aadhaar, Jan Aadhaar, bank details or documents. "
             "If the optional AI chat is on, your typed question is sent to the AI provider to produce an answer.\n\n"
@@ -135,8 +137,9 @@ UI = {
             "यह **सरकारी सेवा नहीं है**। यह आपको राजस्थान और केंद्र की वे योजनाएँ खोजने में मदद करती है जो आपके लिए लागू हो सकती हैं, "
             "और बताती है कि साथ क्या ले जाना है। अंतिम निर्णय हमेशा संबंधित विभाग करता है।\n\n"
             "### लेबल का मतलब\n"
-            "- **सत्यापित**: नियम आधिकारिक स्रोत से जाँचे गए हैं, तारीख दिखाई गई है।\n"
-            "- **समीक्षा बाकी**: केवल संकेत है। कार्रवाई से पहले आधिकारिक पेज देखें।\n\n"
+            "- **नियम जाँचे गए**: नियम आधिकारिक स्रोत से मिलाकर जाँचे गए हैं, तारीख के साथ।\n"
+            "- **सरकारी पेज से**: अपने-आप इकट्ठा, हर बात के साथ पेज का लिंक। किसी व्यक्ति ने नहीं जाँचा, और साइट पात्रता तय नहीं करती।\n"
+            "- **अधूरी जानकारी**: जानकारी का केवल एक हिस्सा मिला है।\n\n"
             "### आपकी गोपनीयता\n"
             "आपके उत्तर केवल इस ब्राउज़र सत्र में रहते हैं और सहेजे नहीं जाते। आधार, जन आधार, बैंक विवरण या दस्तावेज़ न डालें। "
             "यदि वैकल्पिक AI चैट चालू है, तो आपका लिखा प्रश्न उत्तर बनाने के लिए AI प्रदाता को भेजा जाता है।\n\n"
@@ -359,18 +362,15 @@ def last_checked(scheme) -> str:
 
 
 def show_scheme(scheme, standalone: bool = False) -> None:
-    verified = scheme.status.value == "verified"
+    label = LABELS[scheme.label][language.value]
     with st.container(border=True):
         left, right = st.columns([4, 1])
         left.subheader(scheme.name.resolve(language))
-        right.caption(t("Verified") if verified else t("Needs review"))
+        right.caption(f"{label['icon']} {label['short']}")
         st.write(scheme.summary.resolve(language))
         category_name = {"health": "स्वास्थ्य", "agriculture": "कृषि", "social": "सामाजिक"}.get(scheme.category, scheme.category) if language == Language.hi else scheme.category.title()
         st.caption(f"{category_name} · {scheme.department} · Version {scheme.version}")
-        if verified:
-            st.success(t("Rules checked against an official source"))
-        else:
-            st.warning(t("Rules not yet verified: treat this as a pointer, not an answer"))
+        {"checked": st.success, "official_page": st.info, "incomplete": st.warning}[scheme.label](label["meaning"])
         st.caption(f"{t('Last checked against official sources')}: {last_checked(scheme)}")
         warning = freshness_warning(scheme, load_health())
         if warning:
@@ -383,6 +383,15 @@ def show_scheme(scheme, standalone: bool = False) -> None:
             with st.expander(t("What to carry"), expanded=standalone):
                 for document in scheme.required_documents:
                     st.markdown(f"- {document.resolve(language)}")
+        for field, headings in DETAIL_SECTIONS:
+            items = getattr(scheme, field)
+            if items:
+                with st.expander(headings[language.value], expanded=standalone):
+                    for item in items:
+                        link = f" [↗]({item.url})" if item.url else ""
+                        st.markdown(f"- {item.resolve(language)}{link}")
+        if scheme.confidence and os.getenv("REPORT_EMAIL"):
+            st.caption(f"{LABELS['report'][language.value]} {os.getenv('REPORT_EMAIL')} ({scheme.id})")
         if scheme.unresolved_conditions:
             with st.expander(t("Why this scheme still needs review")):
                 for condition in scheme.unresolved_conditions:
@@ -401,12 +410,12 @@ def open_scheme(scheme_id: str) -> None:
 
 def show_scheme_row(scheme) -> None:
     """A compact catalog row: name, status, one-line summary and a Details button."""
-    verified = scheme.status.value == "verified"
+    label = LABELS[scheme.label][language.value]
     with st.container(border=True):
         left, right = st.columns([5, 1])
-        left.markdown(f"**{'✅' if verified else '⚠️'} {scheme.name.resolve(language)}**")
+        left.markdown(f"**{label['icon']} {scheme.name.resolve(language)}**")
         category_name = {"health": "स्वास्थ्य", "agriculture": "कृषि", "social": "सामाजिक"}.get(scheme.category, scheme.category) if language == Language.hi else scheme.category.title()
-        left.caption(f"{category_name} · {t('Verified') if verified else t('Needs review')}")
+        left.caption(f"{category_name} · {label['short']}")
         summary = scheme.summary.resolve(language)
         left.write(summary if len(summary) <= 170 else summary[:167].rsplit(" ", 1)[0] + "…")
         right.button(ui["details"], key=f"details_{scheme.id}", on_click=open_scheme, args=(scheme.id,), use_container_width=True)
@@ -449,7 +458,7 @@ def show_result(result) -> None:
         st.link_button(t("Check official application information"), result.application_url)
         with st.expander(t("Evidence sources")):
             for source in result.sources:
-                st.markdown(f"- [{source.title}]({source.url}) — {source.authority}; reviewed {source.retrieved_at}")
+                st.markdown(f"- [{source.title}]({source.url}) — {source.authority}; read {source.retrieved_at}")
 
 
 st.set_page_config(page_title="Rajasthan Assistant Nerd", page_icon="🧭", layout="wide", initial_sidebar_state="collapsed")
@@ -505,7 +514,7 @@ with screening:
             st.error(ui["invalid"] + str(profile_error))
         else:
             with st.spinner(ui["checking"]):
-                st.session_state.screen_results = [evaluate_scheme(scheme, profile, language) for scheme in visible_schemes]
+                st.session_state.screen_results = [evaluate_scheme(scheme, profile, language) for scheme in screenable(visible_schemes)]
                 st.session_state.screen_profile_fields = list(profile.model_dump(exclude_none=True))
     # keep the last screening on screen even when the chat below reruns the page
     results = st.session_state.get("screen_results")
@@ -625,7 +634,7 @@ with ask:
                 for source in message["web_sources"]:
                     st.markdown(f"- [{source['domain']}]({source['url']})")
             for citation in message.get("citations", []):
-                st.markdown(f"- [{citation['title']}]({citation['url']}) — {citation['authority']}; reviewed {citation['retrieved_at']}")
+                st.markdown(f"- [{citation['title']}]({citation['url']}) — {citation['authority']}; read {citation['retrieved_at']}")
 
     # ---- tier 2: unreviewed live search of official websites, only when the user asks and the catalog had no answer ----
     messages = st.session_state.chat_messages

@@ -19,6 +19,8 @@ from urllib.parse import urldefrag, urljoin, urlparse
 
 import httpx
 
+from .legacy_hindi import fix_legacy_hindi
+
 USER_AGENT = "RajasthanAssistantNerdBot/0.1 (research prototype; reads public official pages)"
 MAX_BYTES = 2 * 1024 * 1024
 MAX_PDF_BYTES = 8 * 1024 * 1024
@@ -143,7 +145,7 @@ def extract_pdf(data: bytes) -> tuple[str, str]:
         title = str((reader.metadata or {}).get("/Title") or "")
     except Exception as exc:  # pypdf raises many different errors on damaged files
         raise CrawlError(f"Could not read the PDF ({type(exc).__name__}).") from exc
-    return title.strip(), _clean_lines(text)
+    return title.strip(), _clean_lines(fix_legacy_hindi(text))
 
 
 def ocr_pdf(data: bytes) -> str:
