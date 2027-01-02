@@ -35,16 +35,16 @@ UI = {
     Language.en: {
         "language": "Language", "title": "Find health, agriculture, and social schemes worth checking",
         "hero": "Ask in Hindi or English, by voice or typing. Or answer a few questions to see which schemes may apply to you.",
-        "ask_tab": "Ask", "welcome": "Namaste! Ask me about Rajasthan and central schemes: who can get them, what you receive, and what to carry. Tap a question below, speak, or type your own.",
+        "ask_tab": "Ask", "welcome": "Namaste! Ask me about government schemes and services. Type below, press the microphone, or choose a topic.",
         "try_asking": "Try asking:", "examples": [
-            ("👵 Old age pension", "How do I get the old age pension?"),
-            ("🍚 Ration card", "How do I get a ration card?"),
-            ("🌾 Money for farmers", "What documents do I need for PM-KISAN?"),
-            ("🏥 Free treatment", "How do I get the Ayushman health insurance card?"),
-            ("🪪 Jan Aadhaar card", "How do I get a Jan Aadhaar card?"),
-            ("👶 Birth certificate", "How do I get a birth certificate?"),
-            ("🛵 Driving licence", "How do I get a learner driving licence?"),
-            ("📢 Make a complaint", "My pension has stopped. Where do I complain?"),
+            ("Old age pension", "How do I get the old age pension?"),
+            ("Ration card", "How do I get a ration card?"),
+            ("Money for farmers", "What documents do I need for PM-KISAN?"),
+            ("Free treatment", "How do I get the Ayushman health insurance card?"),
+            ("Jan Aadhaar card", "How do I get a Jan Aadhaar card?"),
+            ("Birth certificate", "How do I get a birth certificate?"),
+            ("Driving licence", "How do I get a learner driving licence?"),
+            ("Make a complaint", "My pension has stopped. Where do I complain?"),
         ],
         "voice_more": "More voice options (Gemini)", "mic_tip": "Tap the microphone, speak, check the words in the box below, then press Enter.",
         "sum_match": "May apply", "sum_more": "Need more answers", "sum_no": "Likely not",
@@ -61,7 +61,7 @@ UI = {
         "audio": "Record with the Gemini speech service (needs a Gemini key)", "transcript": "Review transcript before sending", "get_transcript": "Transcribe recording", "send": "Send transcript",
         "thinking": "Looking through the reviewed catalog...", "no_key": "AI chat is off because no API key is set, so answers come straight from the reviewed catalog. See the README (Voice and keys) to turn it on.",
         "ai_failed": "The AI service did not respond, so this answer comes straight from the reviewed catalog.",
-        "invalid": "Some answers are out of range: ", "placeholder": "For example: I live in Rajasthan and I am a farmer. What may apply?",
+        "invalid": "Some answers are out of range: ", "placeholder": "Type your question",
         "about": "About you", "farm": "Farming and water", "health": "Health", "social": "Social welfare and livelihoods",
         "none_group": "No schemes in this group.", "footer": "Do not share Aadhaar, account numbers, or other sensitive identifiers. The responsible authority makes every final eligibility decision.",
         "stored": "No profile data is stored. The responsible government department makes every final eligibility decision.",
@@ -81,9 +81,9 @@ UI = {
         "web_help": "Official places to ask: rajasthan.gov.in, myscheme.gov.in, your nearest e-Mitra counter.",
         "web_english_note": "This is the English text from the official pages. A Hindi translation could not be checked safely.",
         "web_english_original": "English text checked against the official pages",
-        "about_tab": "About", "ask_here": "Ask your question", "tap_picture": "Or tap one",
-        "new_question": "Ask a new question", "earlier": "Show earlier questions", "where_from": "Where this is from",
-        "call_help": "📞 Call 181: government help line", "safe_line": "🔒 Never say or type your Aadhaar or bank number.", "report": "Report wrong or outdated information",
+        "about_tab": "About", "home": "Home", "chat_title": "Ask Nerd", "chat_sub": "Type or speak, in Hindi or English", "tap_picture": "What do you need help with?",
+        "new_question": "New chat", "earlier": "Show earlier questions", "where_from": "Where this is from",
+        "call_help": "Call 181: government help line", "safe_line": "🔒 Never say or type your Aadhaar or bank number.", "report": "Report wrong or outdated information",
         "report_missing": "To report a problem, contact the person who shared this site with you.",
         "limit": "The AI chat limit for now has been reached, so this answer comes straight from the reviewed catalog.",
         "about_text": (
@@ -104,16 +104,16 @@ UI = {
     Language.hi: {
         "language": "भाषा", "title": "स्वास्थ्य, कृषि और सामाजिक योजनाएँ खोजें",
         "hero": "हिंदी या अंग्रेज़ी में, बोलकर या लिखकर पूछें। या कुछ सवालों के जवाब दें और देखें कि कौन-सी योजनाएँ आपके लिए लागू हो सकती हैं।",
-        "ask_tab": "पूछें", "welcome": "नमस्ते! राजस्थान और केंद्र की योजनाओं के बारे में पूछें: किसे मिलती हैं, क्या मिलता है और साथ क्या ले जाना है। नीचे कोई सवाल दबाएँ, बोलें या अपना सवाल लिखें।",
+        "ask_tab": "पूछें", "welcome": "नमस्ते! सरकारी योजनाओं और सेवाओं के बारे में पूछें। नीचे लिखें, माइक्रोफ़ोन दबाएँ या कोई विषय चुनें।",
         "try_asking": "ये पूछकर देखें:", "examples": [
-            ("👵 बुढ़ापा पेंशन", "वृद्धावस्था पेंशन कैसे मिलेगी?"),
-            ("🍚 राशन कार्ड", "राशन कार्ड कैसे बनवाएँ?"),
-            ("🌾 किसान को पैसा", "पीएम किसान के लिए कौन से दस्तावेज चाहिए?"),
-            ("🏥 मुफ़्त इलाज", "आयुष्मान स्वास्थ्य बीमा कार्ड कैसे बनवाएँ?"),
-            ("🪪 जन आधार कार्ड", "जन आधार कार्ड कैसे बनवाएँ?"),
-            ("👶 जन्म प्रमाण पत्र", "जन्म प्रमाण पत्र कैसे बनवाएँ?"),
-            ("🛵 ड्राइविंग लाइसेंस", "लर्नर ड्राइविंग लाइसेंस कैसे बनवाएँ?"),
-            ("📢 शिकायत करें", "मेरी पेंशन बंद हो गई है। शिकायत कहाँ करें?"),
+            ("बुढ़ापा पेंशन", "वृद्धावस्था पेंशन कैसे मिलेगी?"),
+            ("राशन कार्ड", "राशन कार्ड कैसे बनवाएँ?"),
+            ("किसान को पैसा", "पीएम किसान के लिए कौन से दस्तावेज चाहिए?"),
+            ("मुफ़्त इलाज", "आयुष्मान स्वास्थ्य बीमा कार्ड कैसे बनवाएँ?"),
+            ("जन आधार कार्ड", "जन आधार कार्ड कैसे बनवाएँ?"),
+            ("जन्म प्रमाण पत्र", "जन्म प्रमाण पत्र कैसे बनवाएँ?"),
+            ("ड्राइविंग लाइसेंस", "लर्नर ड्राइविंग लाइसेंस कैसे बनवाएँ?"),
+            ("शिकायत करें", "मेरी पेंशन बंद हो गई है। शिकायत कहाँ करें?"),
         ],
         "voice_more": "और आवाज़ विकल्प (Gemini)", "mic_tip": "माइक्रोफ़ोन दबाएँ, बोलें, नीचे बॉक्स में शब्द जाँचें, फिर Enter दबाएँ।",
         "sum_match": "लागू हो सकती हैं", "sum_more": "और जानकारी चाहिए", "sum_no": "संभवतः नहीं",
@@ -130,7 +130,7 @@ UI = {
         "audio": "Gemini वाक् सेवा से रिकॉर्ड करें (Gemini कुंजी चाहिए)", "transcript": "भेजने से पहले लिखित प्रश्न जाँचें", "get_transcript": "रिकॉर्डिंग को लिखित में बदलें", "send": "लिखित प्रश्न भेजें",
         "thinking": "समीक्षित सूची में खोज रहे हैं...", "no_key": "API कुंजी न होने से AI चैट बंद है, इसलिए उत्तर सीधे समीक्षित सूची से आते हैं। चालू करने के लिए README देखें।",
         "ai_failed": "AI सेवा ने उत्तर नहीं दिया, इसलिए यह उत्तर सीधे समीक्षित सूची से है।",
-        "invalid": "कुछ उत्तर सीमा से बाहर हैं: ", "placeholder": "उदाहरण: मैं राजस्थान का किसान हूँ। मेरे लिए कौन-सी योजना लागू हो सकती है?",
+        "invalid": "कुछ उत्तर सीमा से बाहर हैं: ", "placeholder": "अपना सवाल लिखें",
         "about": "आपके बारे में", "farm": "खेती और पानी", "health": "स्वास्थ्य", "social": "सामाजिक कल्याण और आजीविका",
         "none_group": "इस समूह में कोई योजना नहीं।", "footer": "आधार, खाता संख्या या अन्य संवेदनशील पहचान जानकारी साझा न करें। अंतिम पात्रता निर्णय संबंधित प्राधिकरण करता है।",
         "stored": "कोई प्रोफ़ाइल डेटा सहेजा नहीं जाता। अंतिम पात्रता निर्णय संबंधित सरकारी विभाग करता है।",
@@ -150,9 +150,9 @@ UI = {
         "web_help": "पूछने की आधिकारिक जगहें: rajasthan.gov.in, myscheme.gov.in, आपका नज़दीकी ई-मित्र काउंटर।",
         "web_english_note": "यह सरकारी पेजों का अंग्रेज़ी पाठ है। हिंदी अनुवाद सुरक्षित रूप से जाँचा नहीं जा सका।",
         "web_english_original": "सरकारी पेजों से जाँचा गया अंग्रेज़ी पाठ",
-        "about_tab": "जानकारी", "ask_here": "अपना सवाल पूछें", "tap_picture": "या एक दबाएँ",
-        "new_question": "नया सवाल पूछें", "earlier": "पिछले सवाल देखें", "where_from": "यह जानकारी कहाँ से है",
-        "call_help": "📞 181 पर फ़ोन करें: सरकारी हेल्पलाइन", "safe_line": "🔒 अपना आधार या बैंक नंबर कभी न बोलें, न लिखें।", "report": "गलत या पुरानी जानकारी बताएँ",
+        "about_tab": "जानकारी", "home": "होम", "chat_title": "Nerd से पूछें", "chat_sub": "हिंदी या अंग्रेज़ी में लिखें या बोलें", "tap_picture": "आपको किस काम में मदद चाहिए?",
+        "new_question": "नई चैट", "earlier": "पिछले सवाल देखें", "where_from": "यह जानकारी कहाँ से है",
+        "call_help": "181 पर फ़ोन करें: सरकारी हेल्पलाइन", "safe_line": "🔒 अपना आधार या बैंक नंबर कभी न बोलें, न लिखें।", "report": "गलत या पुरानी जानकारी बताएँ",
         "report_missing": "कोई समस्या बताने के लिए उस व्यक्ति से संपर्क करें जिसने आपको यह साइट भेजी है।",
         "limit": "फ़िलहाल AI चैट की सीमा पूरी हो गई है, इसलिए यह उत्तर सीधे समीक्षित सूची से है।",
         "about_text": (
@@ -174,116 +174,83 @@ UI = {
 
 CUSTOM_CSS = """
 <style>
-  :root { --teal: #0e6b5c; --teal-dark: #0a5246; --teal-tint: #e4f1ee; --saffron: #f59e0b; --ink: #13211c; --line: #dfe8e5; }
-  html { font-size: 17px; }
-  .stApp { background: #f3f6f5; }
+  :root { --green: #153f36; --green-soft: #edf2dd; --lime: #d9eb84; --bg: #f7f7f2; --panel: #fffefa; --ink: #243d33; --muted: #667368; --line: #e4e8df; }
+  html { font-size: 18px; }
+  .stApp { background: var(--bg); color: var(--ink); }
   header[data-testid="stHeader"] { background: transparent; }
   [data-testid="stAppDeployButton"], .stDeployButton { display: none; }
-  .block-container { max-width: 980px; padding-top: 1rem; }
-  [data-testid="stCaptionContainer"], .stCaption { color: #3d4a42 !important; }
-  .stButton > button, .stFormSubmitButton > button, .stLinkButton a { min-height: 44px; border-radius: 12px; }
+  .block-container { max-width: 1420px; padding: 1rem 2rem 2rem; }
+  [data-testid="stCaptionContainer"], .stCaption { color: var(--muted) !important; }
+  .stButton > button, .stFormSubmitButton > button, .stLinkButton a { min-height: 46px; border-radius: 10px; border-color: var(--line); background: var(--panel); }
+  .stButton > button:hover, .stLinkButton a:hover { border-color: var(--green); color: var(--green); }
+  .stButton > button[kind="primary"], .stFormSubmitButton > button[kind="primaryFormSubmit"] { background: var(--green); border-color: var(--green); color: #fff; }
   button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible,
-  [role="tab"]:focus-visible, [role="radio"]:focus-visible, [data-baseweb="select"]:focus-within {
-    outline: 3px solid #0b3d91 !important; outline-offset: 2px;
-  }
+  [role="radio"]:focus-visible, [data-baseweb="select"]:focus-within { outline: 3px solid #0b3d91 !important; outline-offset: 2px; }
 
-  /* header band */
-  .st-key-hero { background: linear-gradient(135deg, #0a5246 0%, #0e6b5c 60%, #15806d 100%); border-radius: 22px;
-                 padding: 1.1rem 1.5rem 1.3rem; box-shadow: inset 0 -6px 0 var(--saffron), 0 6px 18px rgba(10,82,70,.18); margin-bottom: .8rem; }
-  .st-key-hero h1, .st-key-hero h3, .st-key-hero p, .st-key-hero label, .st-key-hero span { color: #fff !important; }
-  .st-key-hero h1 { font-size: 2.1rem !important; line-height: 1.15 !important; margin: .5rem 0 0 !important; padding: 0 !important; }
-  .st-key-hero h3 { font-size: 1.2rem !important; font-weight: 500 !important; opacity: .95; padding: .45rem 0 .15rem !important; }
-  .hero { font-size: 1.02rem; margin: .5rem 0 .4rem; opacity: .92; line-height: 1.5; }
-
-  /* language switch as two pills (sits on the header band) */
-  .st-key-language_choice [role="radiogroup"] label > div:first-child { display: none; }
-  .st-key-language_choice [role="radiogroup"] { gap: .4rem; }
-  .st-key-language_choice [role="radiogroup"] label { background: rgba(255,255,255,.14); border: 1.5px solid rgba(255,255,255,.55); border-radius: 999px;
-                                  padding: .15rem .9rem; margin: 0; cursor: pointer; }
-  .st-key-language_choice [role="radiogroup"] label:has(input:checked) { background: #fff; border-color: #fff; }
-  .st-key-language_choice [role="radiogroup"] label:has(input:checked) * { color: var(--teal-dark) !important; font-weight: 700; }
+  /* slim header: mark, name, language */
+  .st-key-chatpane [data-testid="stVerticalBlock"] { gap: .6rem; }
+  .st-key-hero { border-bottom: 1px solid var(--line); padding-bottom: .6rem; margin-bottom: .8rem; }
+  .brand { display: flex; align-items: center; gap: .7rem; }
+  .brand-mark { display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 11px; background: var(--green);
+                color: var(--lime); font-weight: 700; font-size: 1.3rem; }
+  h1.brand-name { font-weight: 700; font-size: 1.25rem !important; line-height: 1.2 !important; margin: 0 !important; padding: 0 !important; }
+  .brand-sub { color: var(--muted); font-size: .85rem; line-height: 1.3; }
   .st-key-language_choice [data-testid="stWidgetLabel"] { display: none; }
+  .st-key-language_choice [data-testid="stRadio"], .st-key-language_choice [data-testid="stRadio"] > div { width: 100% !important; }
+  .st-key-language_choice [role="radiogroup"] { justify-content: flex-end; gap: .4rem; }
+  .st-key-language_choice [role="radiogroup"] label > div:first-child { display: none; }
+  .st-key-language_choice [role="radiogroup"] label { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: .25rem 1rem; margin: 0; cursor: pointer; }
+  .st-key-language_choice [role="radiogroup"] label:has(input:checked) { background: var(--green); border-color: var(--green); }
+  .st-key-language_choice [role="radiogroup"] label:has(input:checked) * { color: #fff !important; }
 
-  /* scheme-area filter as chips */
+  /* scheme-area filter */
   .st-key-area_screening [role="radiogroup"] label > div:first-child, .st-key-area_catalog [role="radiogroup"] label > div:first-child { display: none; }
-  .st-key-area_screening [role="radiogroup"] label, .st-key-area_catalog [role="radiogroup"] label { background: #fff; border: 1.5px solid var(--line); border-radius: 999px;
-                                                            padding: .15rem .9rem; margin: 0 .35rem .2rem 0; cursor: pointer; }
-  .st-key-area_screening [role="radiogroup"] label:has(input:checked), .st-key-area_catalog [role="radiogroup"] label:has(input:checked) { background: var(--teal); border-color: var(--teal); }
-  .st-key-area_screening [role="radiogroup"] label:has(input:checked) *, .st-key-area_catalog [role="radiogroup"] label:has(input:checked) * { color: #fff !important; font-weight: 600; }
+  .st-key-area_screening [role="radiogroup"] label, .st-key-area_catalog [role="radiogroup"] label { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: .15rem .9rem; margin: 0 .35rem .2rem 0; cursor: pointer; }
+  .st-key-area_screening [role="radiogroup"] label:has(input:checked), .st-key-area_catalog [role="radiogroup"] label:has(input:checked) { background: var(--green); border-color: var(--green); }
+  .st-key-area_screening [role="radiogroup"] label:has(input:checked) *, .st-key-area_catalog [role="radiogroup"] label:has(input:checked) * { color: #fff !important; }
 
-  /* visible edges on inputs, which are white on white cards */
   [data-baseweb="input"], [data-baseweb="base-input"], [data-baseweb="textarea"] { background: #fff !important; }
-  [data-baseweb="input"] { border: 1.5px solid #c9d8d3 !important; border-radius: 10px !important; }
-  [data-baseweb="select"] > div { border: 1.5px solid #c9d8d3 !important; border-radius: 10px !important; background: #fff !important; }
-  [data-testid="stChatInput"] { border: 1.5px solid #c9d8d3; border-radius: 14px; background: #fff; }
+  [data-baseweb="input"], [data-baseweb="select"] > div { border: 1px solid #cdd6c6 !important; border-radius: 10px !important; background: #fff !important; }
+  [data-testid="stForm"], [data-testid="stExpander"], [data-testid="stMetric"], [data-testid="stVerticalBlockBorderWrapper"] { background: var(--panel); border-color: var(--line); border-radius: 14px; }
+  .notice { background: #faf3e7; border: 1px solid #ecdcc2; color: #875c37; border-radius: 10px; padding: .6rem .9rem; font-size: .85rem; margin: 1rem 0 .4rem; }
 
-  /* safety notice: calm amber bar instead of a blue alert */
-  .notice { background: #fff7e0; border-left: 5px solid var(--saffron); color: #5a4300; border-radius: 12px; padding: .7rem 1rem;
-            font-size: .95rem; margin: 0 0 1rem; }
-
-  /* tabs as a clean segmented bar */
-  .stTabs [data-baseweb="tab-list"] { background: #fff; border-radius: 16px; padding: 6px; gap: 6px; border: 1px solid var(--line);
-                                      box-shadow: 0 1px 3px rgba(16,40,34,.06); margin-bottom: .6rem; }
-  .stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] { display: none; }
-  .stTabs [data-baseweb="tab"] { flex: 1 1 0; justify-content: center; height: auto; padding: .65rem .4rem; border-radius: 11px;
-                                 background: transparent; color: #35504a; }
-  .stTabs [data-baseweb="tab"] p { font-size: 1.02rem; font-weight: 600; color: inherit; white-space: nowrap; }
-  .stTabs [data-baseweb="tab"]:hover { background: var(--teal-tint); }
-  .stTabs [data-baseweb="tab"][aria-selected="true"] { background: var(--teal); color: #fff; }
-
-  /* white cards */
-  [data-testid="stVerticalBlockBorderWrapper"]:not(.st-key-hero) { background: #fff; border: 1px solid var(--line); border-radius: 16px;
-                                                                   box-shadow: 0 1px 3px rgba(16,40,34,.05); }
-  [data-testid="stForm"] { background: #fff; border: 1px solid var(--line); border-radius: 16px; }
-  [data-testid="stExpander"] { background: #fff; border: 1px solid var(--line); border-radius: 14px; }
-  [data-testid="stChatMessage"] { background: #fff; border: 1px solid var(--line); border-radius: 16px; }
-  [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) { background: var(--teal-tint); }
-  [data-testid="stMetric"] { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: .6rem .9rem; }
-
-  /* example questions as tappable pills */
-  [class*="st-key-example_"] button { background: #fff; border: 1.5px solid var(--teal); color: var(--teal-dark); border-radius: 999px;
-                                      justify-content: flex-start; text-align: left; font-weight: 600; padding: .4rem 1.1rem; }
-  [class*="st-key-example_"] button:hover { background: var(--teal-tint); border-color: var(--teal-dark); }
-  .stButton > button[kind="primary"], .stFormSubmitButton > button[kind="primaryFormSubmit"] { background: var(--teal); border-color: var(--teal); }
-
-
-  /* large, plain and touch friendly: for older people and people who read little */
-  html { font-size: 19px; }
-  .stButton > button, .stLinkButton a { min-height: 58px; }
-  [class*="st-key-example_"] button { justify-content: center; border-width: 2px; min-height: 68px; border-radius: 18px; }
-  [class*="st-key-example_"] button p { font-size: 1.2rem; font-weight: 700; }
-  .st-key-askbox { background: #fff; border: 2px solid var(--teal); border-radius: 20px; padding: .9rem 1rem; }
-  .st-key-askbox [data-testid="stChatInput"] { border: 2px solid var(--teal); }
-  [data-testid="stChatMessage"] p, [data-testid="stChatMessage"] li { font-size: 1.1rem; line-height: 1.65; }
-
-  .st-key-pictures [data-testid="stHorizontalBlock"] { flex-wrap: nowrap; gap: .6rem; }
-  .st-key-pictures [data-testid="stColumn"] { min-width: 0; flex: 1 1 0; }
-
-  /* the four pages as big buttons in one bar */
+  /* pages on the left */
   [class*="st-key-nav_"], [class*="st-key-nav_"] [data-testid="stRadio"], [class*="st-key-nav_"] [data-testid="stRadio"] > div { width: 100% !important; }
-  [class*="st-key-nav_"] [role="radiogroup"] { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 6px; gap: 6px; width: 100%; }
-  [class*="st-key-nav_"] [role="radiogroup"] label { flex: 1 1 0; justify-content: center; margin: 0; padding: .55rem .3rem; border-radius: 11px; cursor: pointer; }
+  [class*="st-key-nav_"] [role="radiogroup"] { gap: 1.4rem; border-bottom: 1px solid var(--line); width: 100%; }
+  [class*="st-key-nav_"] [role="radiogroup"] label { margin: 0; padding: .4rem .1rem; cursor: pointer; border-bottom: 3px solid transparent; }
   [class*="st-key-nav_"] [role="radiogroup"] label > div:first-child { display: none; }
-  [class*="st-key-nav_"] [role="radiogroup"] label p { font-weight: 700; text-align: center; }
-  [class*="st-key-nav_"] [role="radiogroup"] label:has(input:checked) { background: var(--teal); }
-  [class*="st-key-nav_"] [role="radiogroup"] label:has(input:checked) * { color: #fff !important; }
+  [class*="st-key-nav_"] [role="radiogroup"] label:has(input:checked) { border-bottom-color: var(--green); }
+  [class*="st-key-nav_"] [role="radiogroup"] label:has(input:checked) p { font-weight: 700; }
   [class*="st-key-nav_"] [data-testid="stWidgetLabel"] { display: none; }
 
-  @media (max-width: 640px) {
-    .hero { display: none; }
-    .block-container { padding: .5rem .6rem 6rem; }
-    .st-key-hero { padding: .8rem 1rem 1rem; border-radius: 18px; }
-    .st-key-hero h1 { font-size: 1.55rem !important; }
-    .st-key-hero h3 { font-size: 1.02rem !important; }
-    .stTabs [data-baseweb="tab"] { padding: .55rem .15rem; }
-    .stTabs [data-baseweb="tab"] p { font-size: .9rem; }
-    h2, h3 { font-size: 1.25rem !important; }
-    .st-key-hero h3 { display: none; }
-    .st-key-hero h1 { font-size: 1.35rem !important; }
-    [class*="st-key-nav_"] [role="radiogroup"] { gap: 2px; padding: 4px; }
-    [class*="st-key-nav_"] [role="radiogroup"] label { padding: .4rem .1rem; min-width: 0; }
-    [class*="st-key-nav_"] [role="radiogroup"] label p { font-size: .72rem; line-height: 1.5; overflow-wrap: normal; word-break: keep-all; }
-    .st-key-askbox h4 { font-size: 1.15rem !important; }
+  /* topics: one line icon and a short name each */
+  [class*="st-key-example_"] button { min-height: 84px; border-radius: 14px; justify-content: flex-start; gap: .8rem; padding: .8rem 1.1rem; }
+  [class*="st-key-example_"] button p { font-size: 1.05rem; font-weight: 600; text-align: left; }
+  [class*="st-key-example_"] button [data-testid="stIconMaterial"] { font-size: 1.9rem; color: var(--green); }
+
+  /* the assistant, a panel beside the content */
+  .st-key-chatpane { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; box-shadow: 0 5px 24px rgba(33,63,43,.06); }
+  .st-key-chatpane [data-testid="stChatMessage"] { background: #f1f3ea; border-radius: 12px; padding: .7rem .8rem; }
+  .st-key-chatpane [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]),
+  .st-key-chatpane [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarCustom"][aria-label*="person"]) { background: var(--green-soft); }
+  .st-key-chatpane [data-testid="stChatMessage"] p, .st-key-chatpane [data-testid="stChatMessage"] li { font-size: .98rem; line-height: 1.65; }
+  .st-key-chatpane [data-testid="stChatInput"] { border: 1.5px solid var(--green); border-radius: 12px; background: #fff; }
+  .chat-title { font-weight: 700; font-size: 1.05rem; }
+  .chat-sub { color: var(--muted); font-size: .8rem; }
+
+  @media (min-width: 901px) {
+    [data-testid="stColumn"]:has(.st-key-chatpane) { position: sticky; top: .5rem; align-self: flex-start; }
+  }
+  @media (max-width: 900px) {
+    .block-container { padding: .5rem .6rem 3rem; }
+    .st-key-layout > div > [data-testid="stHorizontalBlock"], .st-key-layout [data-testid="stHorizontalBlock"]:has(.st-key-chatpane) { flex-direction: column; }
+    [data-testid="stColumn"]:has(.st-key-chatpane) { order: -1; }
+    .brand-sub { display: none; }
+    .st-key-chatlog, .st-key-chatlog > div:first-child { height: 250px !important; max-height: 250px; }
+    [class*="st-key-nav_"] [role="radiogroup"] { gap: .7rem; }
+    [class*="st-key-nav_"] [role="radiogroup"] label p { font-size: .8rem; }
+    .st-key-pictures [data-testid="stHorizontalBlock"] { flex-wrap: nowrap; gap: .6rem; }
+    .st-key-pictures [data-testid="stColumn"] { min-width: 0; flex: 1 1 0; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -534,6 +501,10 @@ def show_result(result) -> None:
                 st.markdown(f"- [{source.title}]({source.url}) — {source.authority}; read {source.retrieved_at}")
 
 
+BOT, PERSON = ":material/support_agent:", ":material/person:"
+TOPIC_ICONS = ['elderly', 'shopping_basket', 'agriculture', 'local_hospital', 'badge', 'child_care', 'two_wheeler', 'campaign']
+
+
 def search_official(last: dict) -> None:
     """Look at saved official pages, then official websites, and add what is found under the latest answer."""
     last["searched"] = True  # set first, so a failed search is not repeated on every rerun
@@ -578,7 +549,7 @@ def search_official(last: dict) -> None:
 
 
 def show_message(message: dict) -> None:
-    with st.chat_message(message["role"]):
+    with st.chat_message(message["role"], avatar=BOT if message["role"] == "assistant" else PERSON):
         st.markdown(clean_answer(message["content"]))
         if message.get("web_suggestions"):
             # directly under the answer, as Google's terms ask; links open in a new tab because Google refuses frames
@@ -602,20 +573,12 @@ def show_message(message: dict) -> None:
         if links and label == "unconfirmed":
             st.markdown(f"**{ui['web_links']}**\n" + "\n".join(links))
         elif links:
-            with st.expander(f"🔗 {ui['where_from']}"):
+            with st.expander(ui["where_from"], icon=":material/link:"):
                 if message.get("web_total"):
                     st.caption(ui["web_backed"].format(b=message["web_backed"], t=message["web_total"]))
                 if message.get("web_collected"):
                     st.caption(ui["collected"].format(d=message["web_collected"]))
                 st.markdown("\n".join(links))
-
-
-def show_turn(turn: list) -> None:
-    """One question with its answers. A "not in our catalog" reply is dropped once the search has added something."""
-    for index, message in enumerate(turn):
-        if message.get("no_match") and index + 1 < len(turn):
-            continue
-        show_message(message)
 
 
 st.set_page_config(page_title="Rajasthan Assistant Nerd", page_icon="🧭", layout="wide", initial_sidebar_state="collapsed")
@@ -625,11 +588,15 @@ st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 if "language_choice" not in st.session_state:
     st.session_state.language_choice = "English" if st.query_params.get("lang") == "en" else "हिंदी"
 with st.container(key="hero"):
-    language_label = st.radio("Language / भाषा", ["English", "हिंदी"], horizontal=True, key="language_choice")
+    left, right = st.columns([3, 1], vertical_alignment="center")
+    brand = left.empty()
+    language_label = right.radio("Language / भाषा", ["English", "हिंदी"], horizontal=True, key="language_choice")
     language = Language.hi if language_label == "हिंदी" else Language.en
     ui = UI[language]
-    st.title("Rajasthan Assistant Nerd")
-    st.subheader(ui["title"])
+    brand.markdown(
+        f'<div class="brand"><div class="brand-mark">N</div><div><h1 class="brand-name">Rajasthan Assistant Nerd</h1>'
+        f'<div class="brand-sub">{ui["title"]}</div></div></div>', unsafe_allow_html=True)
+
 try:
     schemes = load_schemes()
 except Exception:  # missing/invalid data files: say so plainly instead of a stack trace
@@ -649,230 +616,227 @@ if shared:
     st.stop()
 AREA_LABELS = lambda c: {"All": "सभी", "Health": "स्वास्थ्य", "Agriculture": "कृषि", "Social": "सामाजिक"}[c] if language == Language.hi else c  # noqa: E731
 
-PAGES = {"ask": f"💬 {ui['ask_tab']}", "check": f"📝 {ui['guided']}", "schemes": f"📚 {ui['catalog']}", "about": f"ℹ️ {ui['about_tab']}"}
-# answers typed on another page are kept although its boxes are not drawn now
-for key in KEPT_ANSWERS:
-    if key in st.session_state:
-        st.session_state[key] = st.session_state[key]
-current = st.session_state.get("page", "ask")
-page = st.radio("page", list(PAGES), index=list(PAGES).index(current), format_func=PAGES.get, horizontal=True, key=f"nav_{language.value}")
-st.session_state.page = page
-if page == "check":
-    category = st.radio(ui["area"], ["All", "Health", "Agriculture", "Social"], horizontal=True, format_func=AREA_LABELS, key="area_screening")
-    category_value = None if category == "All" else category.lower()
-    visible_schemes = [scheme for scheme in schemes if category_value is None or scheme.category == category_value]
-    st.write(ui["guided_help"])
-    with st.form("screening"):
-        profile_error = None
-        try:
-            profile = build_profile(category, ui)
-        except ValidationError as exc:
-            profile = None
-            profile_error = "; ".join(f"{'.'.join(str(p) for p in err['loc'])}: {err['msg']}" for err in exc.errors())
-        submitted = st.form_submit_button(ui["submit"], type="primary")
-    if submitted:
-        if profile is None:
-            st.error(ui["invalid"] + str(profile_error))
-        else:
-            with st.spinner(ui["checking"]):
-                st.session_state.screen_results = [evaluate_scheme(scheme, profile, language) for scheme in screenable(visible_schemes)]
-                st.session_state.screen_profile_fields = list(profile.model_dump(exclude_none=True))
-    # keep the last screening on screen even when the chat below reruns the page
-    results = st.session_state.get("screen_results")
-    if results:
-        grouped = {
-            relevance: [result for result in results if result.relevance == relevance]
-            for relevance in Relevance
-        }
-        st.divider()
-        c1, c2, c3 = st.columns(3)
-        c1.metric(ui["sum_match"], len(grouped[Relevance.relevant_unverified]))
-        c2.metric(ui["sum_more"], len(grouped[Relevance.more_information_required]))
-        c3.metric(ui["sum_no"], len(grouped[Relevance.probably_not_relevant]))
-        if not any(k != "resident_state" for k in st.session_state.get("screen_profile_fields", [])):
-            st.info(ui["empty_hint"])
-        st.caption(ui["results_hint"])
-        for relevance in [
-            Relevance.relevant_unverified,
-            Relevance.more_information_required,
-            Relevance.probably_not_relevant,
-        ]:
-            heading = f"{RELEVANCE_ICONS[relevance]} {t(RELEVANCE_LABELS[relevance])} ({len(grouped[relevance])})"
-            if relevance == Relevance.probably_not_relevant:
-                # the least useful group stays folded away so the useful matches are not buried
-                with st.expander(heading, expanded=False):
+with st.container(key="layout"):
+    main_col, chat_col = st.columns([1.55, 1], gap="large")
+    with main_col:
+        PAGES = {"home": ui["home"], "check": ui["guided"], "schemes": ui["catalog"], "about": ui["about_tab"]}
+        # answers typed on another page are kept although its boxes are not drawn now
+        for key in KEPT_ANSWERS:
+            if key in st.session_state:
+                st.session_state[key] = st.session_state[key]
+        current = st.session_state.get("page", "home")
+        page = st.radio("page", list(PAGES), index=list(PAGES).index(current), format_func=PAGES.get, horizontal=True, key=f"nav_{language.value}")
+        st.session_state.page = page
+        if page == "home":
+            st.markdown(f"### {ui['tap_picture']}")
+            with st.container(key="pictures"):
+                for start in range(0, len(ui["examples"]), 2):  # row by row, so the order is the same on a phone
+                    for column, index in zip(st.columns(2), (start, start + 1)):
+                        label, example = ui["examples"][index]
+                        if column.button(label, key=f"example_{index}", icon=f":material/{TOPIC_ICONS[index]}:", use_container_width=True):
+                            st.session_state.queued_question = example
+                            st.rerun()
+        if page == "check":
+            category = st.radio(ui["area"], ["All", "Health", "Agriculture", "Social"], horizontal=True, format_func=AREA_LABELS, key="area_screening")
+            category_value = None if category == "All" else category.lower()
+            visible_schemes = [scheme for scheme in schemes if category_value is None or scheme.category == category_value]
+            st.write(ui["guided_help"])
+            with st.form("screening"):
+                profile_error = None
+                try:
+                    profile = build_profile(category, ui)
+                except ValidationError as exc:
+                    profile = None
+                    profile_error = "; ".join(f"{'.'.join(str(p) for p in err['loc'])}: {err['msg']}" for err in exc.errors())
+                submitted = st.form_submit_button(ui["submit"], type="primary")
+            if submitted:
+                if profile is None:
+                    st.error(ui["invalid"] + str(profile_error))
+                else:
+                    with st.spinner(ui["checking"]):
+                        st.session_state.screen_results = [evaluate_scheme(scheme, profile, language) for scheme in screenable(visible_schemes)]
+                        st.session_state.screen_profile_fields = list(profile.model_dump(exclude_none=True))
+            # keep the last screening on screen even when the chat below reruns the page
+            results = st.session_state.get("screen_results")
+            if results:
+                grouped = {
+                    relevance: [result for result in results if result.relevance == relevance]
+                    for relevance in Relevance
+                }
+                st.divider()
+                c1, c2, c3 = st.columns(3)
+                c1.metric(ui["sum_match"], len(grouped[Relevance.relevant_unverified]))
+                c2.metric(ui["sum_more"], len(grouped[Relevance.more_information_required]))
+                c3.metric(ui["sum_no"], len(grouped[Relevance.probably_not_relevant]))
+                if not any(k != "resident_state" for k in st.session_state.get("screen_profile_fields", [])):
+                    st.info(ui["empty_hint"])
+                st.caption(ui["results_hint"])
+                for relevance in [
+                    Relevance.relevant_unverified,
+                    Relevance.more_information_required,
+                    Relevance.probably_not_relevant,
+                ]:
+                    heading = f"{RELEVANCE_ICONS[relevance]} {t(RELEVANCE_LABELS[relevance])} ({len(grouped[relevance])})"
+                    if relevance == Relevance.probably_not_relevant:
+                        # the least useful group stays folded away so the useful matches are not buried
+                        with st.expander(heading, expanded=False):
+                            if not grouped[relevance]:
+                                st.caption(ui["none_group"])
+                            for result in grouped[relevance]:
+                                show_result(result)
+                        continue
+                    st.subheader(heading)
                     if not grouped[relevance]:
                         st.caption(ui["none_group"])
                     for result in grouped[relevance]:
                         show_result(result)
-                continue
-            st.subheader(heading)
-            if not grouped[relevance]:
-                st.caption(ui["none_group"])
-            for result in grouped[relevance]:
-                show_result(result)
 
-if page == "schemes":
-    area = st.radio(ui["area"], ["All", "Health", "Agriculture", "Social"], horizontal=True, format_func=AREA_LABELS, key="area_catalog")
-    needle = st.text_input(ui["search_schemes"], key="catalog_search").strip().lower()
-    listed = [
-        scheme for scheme in schemes
-        if (area == "All" or scheme.category == area.lower())
-        and (not needle or needle in f"{scheme.name.en} {scheme.name.hi or ''} {scheme.summary.en} {scheme.summary.hi or ''} {scheme.category}".lower())
-    ]
-    st.caption(f"{len(listed)} {ui['shown']}")
-    for scheme in listed:
-        show_scheme_row(scheme)
-    if not listed:
-        st.info(ui["no_results"])
+        if page == "schemes":
+            area = st.radio(ui["area"], ["All", "Health", "Agriculture", "Social"], horizontal=True, format_func=AREA_LABELS, key="area_catalog")
+            needle = st.text_input(ui["search_schemes"], key="catalog_search").strip().lower()
+            listed = [
+                scheme for scheme in schemes
+                if (area == "All" or scheme.category == area.lower())
+                and (not needle or needle in f"{scheme.name.en} {scheme.name.hi or ''} {scheme.summary.en} {scheme.summary.hi or ''} {scheme.category}".lower())
+            ]
+            st.caption(f"{len(listed)} {ui['shown']}")
+            for scheme in listed:
+                show_scheme_row(scheme)
+            if not listed:
+                st.info(ui["no_results"])
 
-if page == "about":
-    st.markdown(ui["about_text"])
-    if report_link():
-        st.link_button(ui["report"], report_link())
-    else:
-        st.caption(ui["report_missing"])
+        if page == "about":
+            st.markdown(ui["about_text"])
+            if report_link():
+                st.link_button(ui["report"], report_link())
+            else:
+                st.caption(ui["report_missing"])
 
-if page == "ask":
-    ai_on = llm_configured()
-    for key, default in (("chat_messages", []), ("chat_profile", {}), ("chat_results", [])):
-        if key not in st.session_state:
-            st.session_state[key] = default
+        st.markdown(f'<div class="notice" role="note">{ui["notice"]}</div>', unsafe_allow_html=True)
+        st.caption(ui["footer"])
+        st.caption(ui["stored"])
 
-    # ---- 1. asking comes first: type, or press the microphone ----
-    with st.container(key="askbox"):
-        st.markdown(f"#### {ui['ask_here']}")
-        typed = st.chat_input(ui["placeholder"], max_chars=1000)  # inside a container it stays here, not at the page bottom
-        last_answer = next((clean_answer(m["content"]) for m in reversed(st.session_state.chat_messages) if m["role"] == "assistant"), "")
-        render_voice_bar(language.value, last_answer)
-        st.caption(ui["safe_line"])
-    if st.session_state.pop("masked_notice", False):
-        st.warning(ui["redacted"])
-
-    # ---- 2. answer a new question ----
-    question = typed or st.session_state.pop("queued_question", None)
-    if question:
-        question, was_masked = redact(question.strip()[:1000])
-        if was_masked:
-            st.session_state.masked_notice = True
-    if question and len(question) >= 2:
-        history = [ChatMessage(role=item["role"], content=item["content"][:2000]) for item in st.session_state.chat_messages[-6:]]
-        first = not st.session_state.chat_messages and not st.session_state.chat_profile
-        st.session_state.chat_messages.append({"role": "user", "content": question})
-        with st.spinner(ui["thinking"]):
-            notice = ""
-            response = None
-            cached = answer_cache.get(question, language) if ai_on and first else None
-            if cached is not None:
-                response = cached
-            elif ai_on and not (session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()):
-                notice = ui["limit"]
-            elif ai_on:
-                st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
-                try:
-                    response = answer_catalog_question(
-                        question,
-                        history,
-                        profile=ApplicantProfile(**st.session_state.chat_profile),
-                        language=language,
-                    )
-                    st.session_state.chat_profile = response.profile.model_dump(exclude_none=True)
-                    st.session_state.chat_results = [result.model_dump(mode="json") for result in response.screening_results]
-                    if first:
-                        answer_cache.put(question, language, response)
-                except ChatUnavailableError:
-                    notice = ui["ai_failed"]
-                except Exception:  # unexpected provider/network problem: never show a stack trace to a citizen
-                    logging.getLogger(__name__).exception("chat failed")
-                    notice = ui["ai_failed"]
-            if response is None:
-                response = answer_offline(question, language)
-        citations = [citation.model_dump() for citation in response.citations]
-        st.session_state.chat_messages.append(
-            {"role": "assistant", "content": response.answer, "citations": citations, "notice": notice,
-             "no_match": not response.scheme_ids and not response.citations and not response.changed_fields}
-        )
-        st.rerun()  # redraw from saved history so the voice bar can read the newest answer
-
-    # ---- 3. unreviewed search of official websites: by itself when the catalog had no match, otherwise on request ----
-    messages = st.session_state.chat_messages
-    last = messages[-1] if messages else None
-    can_search = bool(
-        last and last["role"] == "assistant" and not last.get("web_label") and not last.get("searched")
-        and (load_index()[0] or (last.get("no_match") and os.getenv("GEMINI_API_KEY")))
-    )
-    if can_search and (last.get("no_match") or st.session_state.pop("search_now", False)):
-        search_official(last)
-
-    # ---- 4. newest question and answer directly under the box; older ones stay out of the way ----
-    turns = []
-    for message in messages:
-        if message["role"] == "user" or not turns:
-            turns.append([])
-        turns[-1].append(message)
-
-    if not turns:
-        st.markdown(f"#### {ui['tap_picture']}")
-        with st.container(key="pictures"):
-            for start in range(0, len(ui["examples"]), 2):  # row by row, so the order is the same on a phone
-                for column, index in zip(st.columns(2), (start, start + 1)):
-                    label, example = ui["examples"][index]
-                    if column.button(label, key=f"example_{index}", use_container_width=True):
-                        st.session_state.queued_question = example
-                        st.rerun()
-    else:
-        show_turn(turns[-1])
-        if can_search and not last.get("no_match"):
-            st.button(ui["web_button"], key=f"web_{len(messages)}", on_click=lambda: st.session_state.update(search_now=True),
-                      use_container_width=True)
-        if st.button(f"🔄 {ui['new_question']}", key="new_question", type="primary", use_container_width=True):
+    with chat_col, st.container(key="chatpane"):
+        ai_on = llm_configured()
+        for key, default in (("chat_messages", []), ("chat_profile", {}), ("chat_results", [])):
+            if key not in st.session_state:
+                st.session_state[key] = default
+        title, restart = st.columns([3, 2], vertical_alignment="center")
+        title.markdown(f'<div class="chat-title">{ui["chat_title"]}</div><div class="chat-sub">{ui["chat_sub"]}</div>', unsafe_allow_html=True)
+        if st.session_state.chat_messages and restart.button(ui["new_question"], icon=":material/restart_alt:", key="new_question", use_container_width=True):
             st.session_state.chat_messages = []
             st.session_state.chat_profile = {}
             st.session_state.chat_results = []
             st.rerun()
+        # a box that scrolls: oldest at the top, newest just above where you type, like any chat
+        history_box = st.container(height=360, key="chatlog")
+        typed = st.chat_input(ui["placeholder"], max_chars=1000)
+        last_answer = next((clean_answer(m["content"]) for m in reversed(st.session_state.chat_messages) if m["role"] == "assistant"), "")
+        render_voice_bar(language.value, last_answer)
+        st.caption(ui["safe_line"])
 
-    st.link_button(ui["call_help"], "tel:181", use_container_width=True)
+        with history_box:
+            with st.chat_message("assistant", avatar=BOT):
+                st.markdown(ui["welcome"])
+            messages = st.session_state.chat_messages
+            for index, message in enumerate(messages):
+                # a "not in our catalog" reply is dropped once the search has added something after it
+                if not (message.get("no_match") and index + 1 < len(messages) and messages[index + 1]["role"] == "assistant"):
+                    show_message(message)
+            if st.session_state.pop("masked_notice", False):
+                st.warning(ui["redacted"])
 
-    if st.session_state.chat_profile or st.session_state.chat_results:
-        with st.expander(t("What I understood")):
-            for field, value in list(st.session_state.chat_profile.items()):
-                left, right = st.columns([5, 1])
-                left.write(f"{field.replace('_', ' ')}: {value}")
-                if right.button(t("Remove"), key=f"remove_chat_{field}", help=f"Forget {field.replace('_', ' ')}"):
-                    st.session_state.chat_profile.pop(field)
-                    st.rerun()
-            for result in st.session_state.chat_results[:4]:
-                st.markdown(f"**{result['scheme_name']}** — {result['decision'].replace('_', ' ')}")
-                if result["missing_fields"]:
-                    st.caption(t("Still needed: ") + ", ".join(field.replace("_", " ") for field in result["missing_fields"]))
-    if len(turns) > 1 and st.toggle(ui["earlier"], key="show_earlier"):
-        for turn in reversed(turns[:-1]):
-            show_turn(turn)
-    if turns and report_link():
-        st.caption(f"[{ui['report']}]({report_link()})")
+            # ---- answer a new question ----
+            question = typed or st.session_state.pop("queued_question", None)
+            if question:
+                question, was_masked = redact(question.strip()[:1000])
+                if was_masked:
+                    st.session_state.masked_notice = True
+            if question and len(question) >= 2:
+                history = [ChatMessage(role=item["role"], content=item["content"][:2000]) for item in messages[-6:]]
+                first = not messages and not st.session_state.chat_profile
+                messages.append({"role": "user", "content": question})
+                show_message(messages[-1])
+                with st.spinner(ui["thinking"]):
+                    notice = ""
+                    response = None
+                    cached = answer_cache.get(question, language) if ai_on and first else None
+                    if cached is not None:
+                        response = cached
+                    elif ai_on and not (session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()):
+                        notice = ui["limit"]
+                    elif ai_on:
+                        st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
+                        try:
+                            response = answer_catalog_question(
+                                question,
+                                history,
+                                profile=ApplicantProfile(**st.session_state.chat_profile),
+                                language=language,
+                            )
+                            st.session_state.chat_profile = response.profile.model_dump(exclude_none=True)
+                            st.session_state.chat_results = [result.model_dump(mode="json") for result in response.screening_results]
+                            if first:
+                                answer_cache.put(question, language, response)
+                        except ChatUnavailableError:
+                            notice = ui["ai_failed"]
+                        except Exception:  # unexpected provider/network problem: never show a stack trace to a citizen
+                            logging.getLogger(__name__).exception("chat failed")
+                            notice = ui["ai_failed"]
+                    if response is None:
+                        response = answer_offline(question, language)
+                citations = [citation.model_dump() for citation in response.citations]
+                messages.append(
+                    {"role": "assistant", "content": response.answer, "citations": citations, "notice": notice,
+                     "no_match": not response.scheme_ids and not response.citations and not response.changed_fields}
+                )
+                st.rerun()  # redraw from saved history so the voice bar can read the newest answer
 
-    # ---- optional Gemini speech, for browsers without built-in voice ----
-    if os.getenv("GEMINI_API_KEY"):
-        if st.toggle(ui["voice_more"], key="voice_more"):
-            audio_value = st.audio_input(ui["audio"])
-            if audio_value is not None and st.button(ui["get_transcript"]):
-                try:
-                    with st.spinner(ui["thinking"]):
-                        st.session_state.voice_transcript = transcribe_audio(audio_value.getvalue(), audio_value.type, language)
-                except (SpeechUnavailableError, ValueError):
-                    st.error("Speech service is temporarily unavailable." if language == Language.en else "वाक् सेवा अस्थायी रूप से उपलब्ध नहीं है।")
-            if st.session_state.get("voice_transcript"):
-                st.session_state.voice_transcript = st.text_area(ui["transcript"], st.session_state.voice_transcript)
-                if st.button(ui["send"]):
-                    st.session_state.queued_question = st.session_state.pop("voice_transcript")
-                    st.rerun()
-            if last_answer and st.button("Listen with Gemini voice" if language == Language.en else "Gemini आवाज़ में सुनें"):
-                try:
-                    with st.spinner(ui["thinking"]):
-                        st.audio(synthesize_text(last_answer[:3000], language), format="audio/wav", autoplay=True)
-                except (SpeechUnavailableError, ValueError):
-                    st.error("Speech service is temporarily unavailable." if language == Language.en else "वाक् सेवा अस्थायी रूप से उपलब्ध नहीं है।")
+            # ---- unreviewed search of official websites: by itself when the catalog had no match, otherwise on request ----
+            last = messages[-1] if messages else None
+            can_search = bool(
+                last and last["role"] == "assistant" and not last.get("web_label") and not last.get("searched")
+                and (load_index()[0] or (last.get("no_match") and os.getenv("GEMINI_API_KEY")))
+            )
+            if can_search and (last.get("no_match") or st.session_state.pop("search_now", False)):
+                search_official(last)
+            elif can_search:
+                st.button(ui["web_button"], key=f"web_{len(messages)}", on_click=lambda: st.session_state.update(search_now=True),
+                          use_container_width=True)
 
-st.markdown(f'<div class="notice" role="note">{ui["notice"]}</div>', unsafe_allow_html=True)
-st.caption(ui["footer"])
-st.caption(ui["stored"])
+        st.link_button(ui["call_help"], "tel:181", icon=":material/call:", use_container_width=True)
+        if st.session_state.chat_profile or st.session_state.chat_results:
+            with st.expander(t("What I understood")):
+                for field, value in list(st.session_state.chat_profile.items()):
+                    left, right = st.columns([3, 2])
+                    left.write(f"{field.replace('_', ' ')}: {value}")
+                    if right.button(t("Remove"), key=f"remove_chat_{field}", help=f"Forget {field.replace('_', ' ')}"):
+                        st.session_state.chat_profile.pop(field)
+                        st.rerun()
+                for result in st.session_state.chat_results[:4]:
+                    st.markdown(f"**{result['scheme_name']}** — {result['decision'].replace('_', ' ')}")
+                    if result["missing_fields"]:
+                        st.caption(t("Still needed: ") + ", ".join(field.replace("_", " ") for field in result["missing_fields"]))
+        if st.session_state.chat_messages and report_link():
+            st.caption(f"[{ui['report']}]({report_link()})")
+        # ---- optional Gemini speech, for browsers without built-in voice ----
+        if os.getenv("GEMINI_API_KEY"):
+            if st.toggle(ui["voice_more"], key="voice_more"):
+                audio_value = st.audio_input(ui["audio"])
+                if audio_value is not None and st.button(ui["get_transcript"]):
+                    try:
+                        with st.spinner(ui["thinking"]):
+                            st.session_state.voice_transcript = transcribe_audio(audio_value.getvalue(), audio_value.type, language)
+                    except (SpeechUnavailableError, ValueError):
+                        st.error("Speech service is temporarily unavailable." if language == Language.en else "वाक् सेवा अस्थायी रूप से उपलब्ध नहीं है।")
+                if st.session_state.get("voice_transcript"):
+                    st.session_state.voice_transcript = st.text_area(ui["transcript"], st.session_state.voice_transcript)
+                    if st.button(ui["send"]):
+                        st.session_state.queued_question = st.session_state.pop("voice_transcript")
+                        st.rerun()
+                if last_answer and st.button("Listen with Gemini voice" if language == Language.en else "Gemini आवाज़ में सुनें"):
+                    try:
+                        with st.spinner(ui["thinking"]):
+                            st.audio(synthesize_text(last_answer[:3000], language), format="audio/wav", autoplay=True)
+                    except (SpeechUnavailableError, ValueError):
+                        st.error("Speech service is temporarily unavailable." if language == Language.en else "वाक् सेवा अस्थायी रूप से उपलब्ध नहीं है।")

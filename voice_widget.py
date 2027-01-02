@@ -20,24 +20,25 @@ _TEMPLATE = r"""
 <style>
   body { margin:0; font-family: "Source Sans", system-ui, sans-serif; color:#18221c; }
   .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:stretch; }
-  #mic { flex:1 1 100%; min-height:62px; font-size:1.25rem; }
-  #say, #stop { flex:1 1 40%; font-size:1.05rem; }
-  button { font:inherit; font-weight:600; min-height:46px; padding:8px 18px; border-radius:999px; border:1.5px solid #0e6b5c;
+  #mic { flex:2 1 150px; min-height:52px; font-size:1rem; padding:6px 10px; border-radius:12px; display:flex; align-items:center; justify-content:center; gap:10px; }
+  #say, #stop { flex:1 1 70px; font-size:.9rem; border-radius:10px; min-height:52px; padding:6px 10px; }
+  #mic svg { width:22px; height:22px; fill:currentColor; }
+  button { font:inherit; font-weight:600; min-height:46px; padding:8px 18px; border-radius:999px; border:1.5px solid #153f36;
            background:#fff; color:#18221c; cursor:pointer; }
-  button.primary { background:#0e6b5c; color:#fff; }
+  button.primary { background:#153f36; color:#fff; }
   button[aria-pressed="true"] { background:#b3261e; border-color:#b3261e; color:#fff; }
   button:disabled { opacity:.5; cursor:not-allowed; }
   button:focus-visible { outline:3px solid #0b3d91; outline-offset:2px; }
   #status { margin-top:8px; min-height:1.4em; font-size:.95rem; }
-  #status.err { color:#9c1c14; } #status.ok { color:#0e6b5c; }
-  #heard { margin-top:6px; font-size:.95rem; background:#fff; border:1px dashed #0e6b5c; padding:6px 10px;
+  #status.err { color:#9c1c14; } #status.ok { color:#153f36; }
+  #heard { margin-top:6px; font-size:.95rem; background:#fff; border:1px dashed #153f36; padding:6px 10px;
            border-radius:8px; display:none; }
   @media (prefers-reduced-motion: no-preference) { button { transition: background .15s; } }
 </style>
 <div class="bar" role="group" aria-label="__GROUP__">
-  <button id="mic" class="primary" type="button" aria-pressed="false">&#127908; __SPEAK__</button>
-  <button id="say" type="button">&#128266; __READ__</button>
-  <button id="stop" type="button">&#9209; __STOP__</button>
+  <button id="mic" class="primary" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg><span>__SPEAK__</span></button>
+  <button id="say" type="button">__READ__</button>
+  <button id="stop" type="button">__STOP__</button>
 </div>
 <div id="status" role="status" aria-live="polite"></div>
 <div id="heard" aria-live="polite"></div>
@@ -84,7 +85,7 @@ _TEMPLATE = r"""
       rec = new SR();
       rec.lang = LANG; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
       let finalText = "";
-      rec.onstart = () => { listening = true; mic.setAttribute("aria-pressed", "true"); mic.innerHTML = "&#9209; " + MSG.listening; show(MSG.speakNow, "ok"); heard.style.display = "none"; };
+      rec.onstart = () => { listening = true; mic.setAttribute("aria-pressed", "true"); mic.querySelector("span").textContent = MSG.listening; show(MSG.speakNow, "ok"); heard.style.display = "none"; };
       rec.onresult = (ev) => {
         let interim = "";
         for (let i = ev.resultIndex; i < ev.results.length; i++) {
@@ -99,7 +100,7 @@ _TEMPLATE = r"""
         show(map[ev.error] || (MSG.genericErr + " (" + ev.error + ")"), "err");
       };
       rec.onend = () => {
-        listening = false; mic.setAttribute("aria-pressed", "false"); mic.innerHTML = "&#127908; " + MSG.speak;
+        listening = false; mic.setAttribute("aria-pressed", "false"); mic.querySelector("span").textContent = MSG.speak;
         const text = finalText.trim();
         if (text) {
           if (fillChat(text)) show(MSG.filled, "ok");
@@ -151,8 +152,8 @@ _TEMPLATE = r"""
 _MESSAGES = {
     "en": {
         "group": "Voice controls",
-        "speak": "Speak your question",
-        "read": "Read last answer aloud",
+        "speak": "Speak",
+        "read": "Listen",
         "stop": "Stop",
         "listening": "Stop listening",
         "speakNow": "Listening... speak now.",
@@ -172,8 +173,8 @@ _MESSAGES = {
     },
     "hi": {
         "group": "आवाज़ नियंत्रण",
-        "speak": "अपना प्रश्न बोलें",
-        "read": "पिछला उत्तर सुनें",
+        "speak": "बोलें",
+        "read": "सुनें",
         "stop": "रोकें",
         "listening": "सुनना रोकें",
         "speakNow": "सुन रहा हूँ... अब बोलें।",
@@ -215,4 +216,4 @@ def render_voice_bar(language: str, last_answer: str = "") -> None:
         .replace("__MESSAGES__", json.dumps(messages, ensure_ascii=False).replace("</", "<\\/"))
         .replace("__ANSWER__", json.dumps(_plain(last_answer)).replace("</", "<\\/"))  # user text last
     )
-    components.html(html, height=185)
+    components.html(html, height=96)

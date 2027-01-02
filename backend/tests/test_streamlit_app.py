@@ -20,7 +20,7 @@ def test_opens_in_hindi_by_default_without_errors():
     at = run()
     assert not at.exception
     assert at.radio(key="language_choice").value == "हिंदी"
-    assert any("स्वास्थ्य" in (s.value or "") for s in at.subheader) or at.title
+    assert any("स्वास्थ्य" in (m.value or "") for m in at.markdown)  # the header line is in Hindi
 
 
 def test_english_link_opens_in_english():
@@ -65,26 +65,30 @@ def test_unknown_scheme_link_is_a_clean_message():
     assert at.error
 
 
-def test_home_opens_on_ask_with_picture_buttons_and_the_helpline():
+def test_home_shows_topics_beside_the_chat():
     at = run({"lang": "en"})
     assert not at.exception
     nav = at.radio(key="nav_en")
-    assert nav.value == "ask" and len(nav.options) == 4
+    assert nav.value == "home" and len(nav.options) == 4
     assert len([b for b in at.button if b.key and b.key.startswith("example_")]) == 8
     assert not [b for b in at.button if b.key and b.key.startswith("details_")]  # other pages are not drawn
+    assert len(at.chat_input) == 1  # the assistant is there whatever page is open
+    nav.set_value("schemes").run()
+    assert len(at.chat_input) == 1
 
 
-def test_the_newest_answer_comes_first_and_a_new_question_starts_over(monkeypatch):
+def test_chat_reads_oldest_to_newest_and_a_new_chat_starts_over(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     monkeypatch.setenv("NERD_SKIP_DOTENV", "1")
     at = run({"lang": "en"})
     at.chat_input[0].set_value("What documents do I need for PM-KISAN?").run()
     at.chat_input[0].set_value("Tell me about Ujjwala").run()
     assert not at.exception
-    assert [m.avatar for m in at.chat_message].count("user") <= 1  # older questions are folded away
-    assert at.toggle(key="show_earlier")
+    asked = [m.markdown[0].value for m in at.chat_message if m.markdown and m.markdown[0].value in
+             ("What documents do I need for PM-KISAN?", "Tell me about Ujjwala")]
+    assert asked == ["What documents do I need for PM-KISAN?", "Tell me about Ujjwala"]
     at.button(key="new_question").click().run()
-    assert not at.chat_message
+    assert len(at.chat_message) == 1  # only the greeting
 
 
 def test_clicking_an_example_question_gets_an_answer(monkeypatch):
