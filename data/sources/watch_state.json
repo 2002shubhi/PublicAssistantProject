@@ -1,0 +1,724 @@
+{
+ "documents": {
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202406271148090737.pdf": {
+   "title": "Citizen Charter",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153162134.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191524209649.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061159256361.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191521248425.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402211659500454.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191205395916.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402211703381004.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402141706579922.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402151532385405.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402141705438796.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612311553143111.pdf": {
+   "title": "Ambedkar DBT Voucher Yojna Date Extension",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612301140152004.pdf": {
+   "title": "HS 1 final seniority 01-04-2026",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612291236175696.pdf": {
+   "title": "Scholarship date extension order for Online application",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612291119395426.pdf": {
+   "title": "Extension order_4 Class ivth",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612241132122796.pdf": {
+   "title": "Document verification officers duty order update",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612241130415933.pdf": {
+   "title": "Order regarding document verfication Steno PA II",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161516122991.pdf": {
+   "title": "मुख्यमंत्री एकल नारी सम्मान पेंशन राशि वृद्धि",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612161547042176.pdf": {
+   "title": "Change Process In Ambedkar DBT Voucher Yojana",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612041258132520.pdf": {
+   "title": "Joining extend order Sonu Kanwar bhilwara",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202612041259237321.pdf": {
+   "title": "Corrigendum Iron bed -Kota",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202608311421005307.pdf": {
+   "title": "Devnarayan Yojana eBook",
+   "page": "Social Justice department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/201908091014576496.pdf": {
+   "title": "Order regarding change of Pension scheme from Small and Marginal Farmer to Widow pension scheme dated 10.7.19",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2250": {
+   "title": "पेंशन योजनाओं के लाभार्थियों का सत्यापन के अभाव में रूके हुए परिलाभों के एरियर के भुगतान संबंधी आदेश दिनांक 22.5.2019",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2248": {
+   "title": "वृद्धावस्था, विधवा, परित्यक्ता एवं तलाकशुदा पेंशन नियमों में आय घोषणा पत्र अपलोड नहीं किए जाने संबंधी आदेश दिनांक 22.5.2",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2306": {
+   "title": "Order No. 15173 dated 28.02.2019 Regarding - विधवा पेंशन राशि वृद्वि संबंधी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2305": {
+   "title": "Order No. 13476 dated 02.01.2019 Regarding - वृद्धावस्था पेंशन राशि वृद्वि संबंधी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2304": {
+   "title": "Order No. 8947 dated 29.09.2017 Regarding - ऑनलाइन आवेदन प्रस्तुत करने एवं पेंशन स्वीकृत करने की प्रक्रिया (स्वयं की SSO",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2303": {
+   "title": "Office order no. 33201 dated 7.06.2017 Regarding - वृद्धावस्था, विधवा एवं परित्यक्ता - ऑनलाइन आवेदन प्रस्तुत करने एवं पे",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2310": {
+   "title": "Order No. 5213 dated 11.05.2017 for revised pension from 1st July, 2017 Regarding - विधवा पेंशन राशि वृद्वि संबंधी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=314": {
+   "title": "Office order No. 7083 dated 27.07.2016 Regarding - पेंशन आवेदन की निरस्तीकरण आदेश में पुनरीक्षण (Review)संबंधी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=302": {
+   "title": "Notification no. 17551 dated 17.02.2016 Regarding - नियम 6 में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=301": {
+   "title": "Office order no. 8591 dated 29.09.2014 Regarding - नियम 3 एवं 4 में संशोधन (प्रार्थी के स्वयं एवं पति/पत्नी/पुत्र के राज",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=300": {
+   "title": "Office order no. 9578 dated 14.06.2013 Regarding - नियम 5 एवं 16 में संशोधन (पेंशन स्वीकृति एवं भुगतान की अवधि संबंधी)",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=299": {
+   "title": "Office order no. 103 dated 4.06.2013 Regarding - राज्य योजनाओं के नाम में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=298": {
+   "title": "Office order no. 460146 dated 24.5.2013 Regarding - नियम 4 में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=297": {
+   "title": "Office order no. 45092 dated 23.5.2013 Regarding - भौतिक सत्यापन संबंधी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=295": {
+   "title": "Office order no. 7726 dated 12.5.2013 Regarding - नियम 8 एवं 16(iii) में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=313": {
+   "title": "Office order no. 1142 dated 6.5.2013 Regarding - नियम 2(iii) में संशोधन (आय घोषणा पत्र एवं प्रमाणीकरण प्रारूप संबंधी)",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=294": {
+   "title": "Office order no. 6219 dated 19.4.2013 Regarding - नियम 2(iii) एवं 3(i) में संशोधन (प्रार्थी एवं पति/पत्नी की कुल वार्षिक",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=293": {
+   "title": "Office order no. 6122 dated 17.4.2013 Regarding - नियम 4 में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=292": {
+   "title": "Office order no. 3711 dated 15.4.2013 Regarding - पेंशन महाअभियान में पेंशन प्रकरणो के निपटारे हेतु उपखण्ड अधिकारी (शहरी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=291": {
+   "title": "Office order no. 3340 dated 15.4.2013 Regarding - नियम 2(iii) एवं 3(i) में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=290": {
+   "title": "Office order no. 5605 dated 4.4.2013 Regarding - आवेदनो की स्वीकृति हेतु उपखण्ड अधिकारी (शहरी क्षेत्र) एवं विकास अधिकारी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Schemes/Central Pension2.pdf": {
+   "title": "Office memorandum for BPL families under IGNWPS dated 30.6.2011",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Schemes/Central Pension3.pdf": {
+   "title": "Office memorandum for BPL families under IGNDPS dated 30.09.2009",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/201908101732466854.pdf": {
+   "title": "Widow Marriage Uphar Scheme Rules, 2007",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Schemes/Central Pension1.pdf": {
+   "title": "Office memorandum for BPL families under IGNOAPS dated 30.06.2011",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2249": {
+   "title": "विशेष योग्यजन पेंशन नियमों में आय घोषणा पत्र अपलोड नहीं किए जाने संबंधी आदेश दिनांक 22.5.2019",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2208": {
+   "title": "Order for revision of Pension amount for Leprosy Cured Beneficiaries of Specially Abled Pension Category",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2309": {
+   "title": "Office order no. 9401 dated 29.09.2017 Regarding - वऑनलाइन आवेदन प्रस्तुत करने एवं पेंशन स्वीकृत करने की प्रक्रिया (स्वय",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=2307": {
+   "title": "Order No. 4571 dated 11.05.2017 for revised pension from 1st July, 2017 Regarding - विशेष योग्यजन पेंशन राशि वृद्वि संबं",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=311": {
+   "title": "Notification no. 17568 dated 17.2.2016 Regarding - नियम 6 में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=312": {
+   "title": "Office order no. 8603 dated 29.9.2013 Regarding - नियम 4 में संशोधन (प्रार्थी के स्वयं एवं पति/पत्नी/पुत्र के राजकीय सेव",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=310": {
+   "title": "Office order no. 9579 dated 14.6.2013 Regarding - नियम 5 एवं 16 में संशोधन (पेंशन स्वीकृति एवं भुगतान की अवधि संबंधी)",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=307": {
+   "title": "Office order no. 8344 dated 17.5.2013 Regarding - नियम 4 में संशोधन (पात्रता में संशोधन)",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=309": {
+   "title": "Office order no. 7727 dated 12.5.2013 Regarding - नियम 8 एवं 16(iii) में संशोधन",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=308": {
+   "title": "Office order no. 7351 dated 6.5.2013 Regarding - नियम 3(iii) में संशोधन (आय घोषणा पत्र एवं प्रमाणीकरण प्रारूप संबंधी)",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=306": {
+   "title": "Office order no. 2969 dated 15.4.2013 Regarding - नियम 3 एवं 4 में संशोधन (पात्रता एवं आय संबंधी संशोधन)",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=305": {
+   "title": "Office order no. 3711 dated 15.4.2013 Regarding - पेंशन महाअभियान में पेंशन प्रकरणो के निपटारे हेतु उपखण्ड अधिकारी (शहरी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=304": {
+   "title": "Office order no. 5604 dated 4.4.2013 Regarding - आवेदनो की स्वीकृति हेतु उपखण्ड अधिकारी (शहरी क्षेत्र) एवं विकास अधिकारी",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/201908271737316483farmer pension order1.pdf": {
+   "title": "Rajasthan Social Security Small and Marginal Older Farmers Honor Pension Rules Regarding The Explanation of 2019",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/201908271723067572Farmer Pension order and rules.pdf": {
+   "title": "Rajasthan Social Security Small and Marginal Older Farmers Honor Pension Rules,2019",
+   "page": "Social Justice department: pension rules and orders",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202207071652526070.pdf": {
+   "title": "Palanhar Guideline-2022",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081642021240.pdf": {
+   "title": "Palanhar Scheme Online Application Order - 2023",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf": {
+   "title": "FAQ Palanhar Scheme",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202308212133187217.pdf": {
+   "title": "Standard Operating Procedure (SOP) for Centralized Payment of Palanhar Scheme",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202308212157014288.pdf": {
+   "title": "Face recognition circular",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202308212206399809.pdf": {
+   "title": "User Manual Palanhar Face App",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202308212216541015.pdf": {
+   "title": "DOB & Category Change order",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202308212258132944.pdf": {
+   "title": "Palanhar Amount Increase Order -2023",
+   "page": "Social Justice department: Palanhar",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402061153483977.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191522541342.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402211701305969.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402141706355388.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191514560241.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191520050796.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402211702416098.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402141707287261.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402191517246413.pdf": {
+   "title": "List of Document",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402151518206193.pdf": {
+   "title": "User Manual",
+   "page": "Social Justice department: document lists",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/NFSA_ACT_2013.pdf": {
+   "title": "राष्ट्रीय खाद्य सुरक्षा अधिनियम 2013",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/THE RIGHT TO INFORMATION ACT.pdf": {
+   "title": "आरटीआई अधिनियम, 2005",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/Department_SPRO.pdf": {
+   "title": "विभागीय राज्य सूचना अधिकारी",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/RTIMannual.pdf": {
+   "title": "विभागीय मैन्‍युअल",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/Consumer_Protection_act2019.pdf": {
+   "title": "उपभोक्ता संरक्षण अधिनियम, 2019",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Orders.aspx": {
+   "title": "आदेश / परिपत्र",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Adhisuchna.aspx": {
+   "title": "अधिसूचना",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/e90eebfc-9606-46d6-bda1-bacf8361b143.pdf": {
+   "title": "जिले में किसी भी उचित मूल्य दुकान से राशन लेने की सुविधा",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/DGRO.pdf": {
+   "title": "सतर्कता समितियों के गठन के आदेश",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/rsfcsc.pdf": {
+   "title": "RSFCSC संपर्क सूची",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/Docs/OIL.pdf": {
+   "title": "तेल कंपनी संपर्क सूची",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/1da0fd7f-b57e-4249-995f-62f2af8b6102.pdf": {
+   "title": "जिला- सवाई माधोपुर,विज्ञप्ति रिक्त एवं नवसृजित उचित मूल्य दुकानों के आवंटन के संबंध में (31/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/db1a919a-86e5-4f38-a3e3-5bff2516d92b.pdf": {
+   "title": "संशोधित विज्ञप्ति-जिला कलेक्टर (रसद) कोटा (30/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/3983ac43-6fd4-455f-9b57-23c1e32b8d00.pdf": {
+   "title": "गेहूँ आवंटन आदेश माह फरवरी 2027 (29/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/e655e44b-0442-49f0-92e9-8fffef61ce2d.pdf": {
+   "title": "आदेश (29/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/4b308477-6679-476c-9143-b68ede49c371.pdf": {
+   "title": "प्रेस नोट-जिला जैसलमेर (29/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/79679854-1d5c-47c6-8d04-166c630cb603.pdf": {
+   "title": "जिला-चूरु, विज्ञप्ति रिक्त एवं नवसृजित उचित मूल्य दुकानों के आवंटन के संबंध में (23/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/d5a19a3c-c338-4f3c-80c5-7c11e9b8f646.pdf": {
+   "title": "संशोधित कार्यालय आदेश (21/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/6bc3af72-3c04-443f-837b-7f345b7509b2.pdf": {
+   "title": "कार्यालय आदेश (21/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/1d09e24a-bfdc-4064-963b-c7afb8c48db5.pdf": {
+   "title": "जिला-झुंझुनूं , कार्यालय आदेश (21/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/47016191-f920-4235-9cfe-ba85157dc03c.pdf": {
+   "title": "संशोधित पदस्थापन आदेश (18/12/2026)",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/191328ff-71cf-4e03-b4ee-3d8b2e4f7c0b.pdf": {
+   "title": "प्रेस विज्ञप्ति जिला-डीग सार्वजनिक वितरण प्रणाली के अन्तर्गत जिले में रिक्त उचित मूल्य दुकानों हेतु 12/02/2026",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/22ebabda-ce55-4962-a45e-cc7ff91cdb9f.pdf": {
+   "title": "विज्ञप्ति शुद्धि पत्र जिला-भरतपुर 18/08/2025",
+   "page": "Food department: home page",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/10f7bd71-6896-4a16-9410-0edece7a7660.pdf": {
+   "title": "जिला-पाली, विज्ञप्ति",
+   "page": "Food department: orders and circulars",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/a9820aa9-a72f-457d-82c4-5f90dc837b93.pdf": {
+   "title": "चीनी के भंडारण के संबंध में जारी अधिसूचना",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/bd7064a2-1cb4-49a1-90bf-a0f642792273.pdf": {
+   "title": "एमएसपी गेहूं खरीद पर बोनस के वितरण के लिए आधार / जन-आधार सेवाओं के उपयोग के संबंध में अधिसूचना",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/c728e8c5-a878-45a3-9cb9-c87e75ff8747.pdf": {
+   "title": "Rasoi Gas Cylinder Yojna DBT Scheme Notification",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/f73e38f5-d849-4242-ab3f-e0ee534c3f49.pdf": {
+   "title": "राजस्थान खाद्य सुरक्षा (संशोधन) नियम, 2025",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/7b574ae4-dcde-42e3-9beb-6d25c2051969.pdf": {
+   "title": "Rajasthan State Food Commission Rules, 2023",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/354d6b27-dd0b-4849-a964-4eeb43eae7d6.pdf": {
+   "title": "Rajasthan Food Security Rules, 2023",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/e6a9eb4c-3b08-47d5-b8d8-4ee808ba126c.pdf": {
+   "title": "खाद्वय सुरक्षा प्रदान करने के संबंध में निर्धारित मापदण्‍ड की अधिसूचना दिनांक 27 सितम्‍बर, 2018",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/e897ed46-86bc-46ee-bc8a-978549991a75.pdf": {
+   "title": "खाद्य तेलों, तिलहनों के संबंध में अधिसूचना",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/ca9d22ea-a032-4613-ba0e-70eef9c34b23.pdf": {
+   "title": "खाद्य तेलों, तिलहनों के संबंध में अधिसूचना",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  },
+  "https://food.rajasthan.gov.in/uploadedfiles/bfb6ba42-529f-49cf-9469-7a21a015a78d.pdf": {
+   "title": "खाद्य तेलों, तिलहनों के संबंध में अधिसूचना",
+   "page": "Food department: notifications",
+   "first_seen": "2027-01-02",
+   "status": "known"
+  }
+ },
+ "pages": {
+  "https://sje.rajasthan.gov.in/": {
+   "checked_at": "2027-01-02",
+   "count": 22
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=288": {
+   "checked_at": "2027-01-02",
+   "count": 42
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=349": {
+   "checked_at": "2027-01-02",
+   "count": 9
+  },
+  "https://sje.rajasthan.gov.in/Default.aspx?PageID=3453": {
+   "checked_at": "2027-01-02",
+   "count": 21
+  },
+  "https://food.rajasthan.gov.in/": {
+   "checked_at": "2027-01-02",
+   "count": 23
+  },
+  "https://food.rajasthan.gov.in/Orders.aspx": {
+   "checked_at": "2027-01-02",
+   "count": 20
+  },
+  "https://food.rajasthan.gov.in/Adhisuchna.aspx": {
+   "checked_at": "2027-01-02",
+   "count": 20
+  }
+ }
+}

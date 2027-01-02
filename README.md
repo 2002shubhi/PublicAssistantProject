@@ -110,6 +110,14 @@ $env:PYTHONPATH="backend"; .\.venv\Scripts\python.exe -m crawler.collect
 
 Reads the official pages listed in `data/sources/detail_sources.json` and saves documents, steps, places, contacts and amounts to `data/collected/`. Each item must quote a line on the page, may not add numbers, and passes a second AI check. Hindi PDFs in the old Kruti Dev font are converted first. No person reviews the result, so the site labels it **From the official page** (or **Incomplete**), links each item to its source and never screens eligibility from it. `INCLUDE_COLLECTED=0` hides these records. Read the differences (`git diff data/collected`) after each run: the AI does not give identical results every time.
 
+## Watch for new orders
+
+```powershell
+$env:PYTHONPATH="backend"; .\.venv\Scripts\python.exe -m crawler.watch_orders
+```
+
+Looks at the department pages in `data/sources/watch_pages.json` and lists documents that were not there last time, marking ones whose title suggests they affect a scheme we cover. Read each one, update the scheme if needed, then run it with `--done URL`. Run it weekly with `crawler.check_sources`; neither runs by itself. It only sees documents linked on those pages.
+
 ## Compare AI models
 
 ```powershell
