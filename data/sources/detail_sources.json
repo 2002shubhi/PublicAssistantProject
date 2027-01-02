@@ -206,5 +206,106 @@
       "https://sampark.rajasthan.gov.in/"
     ],
     "status_url": "https://sampark.rajasthan.gov.in/"
+  },
+  {
+    "id": "marriage-certificate",
+    "kind": "service",
+    "name": {
+      "en": "Marriage registration certificate",
+      "hi": "विवाह पंजीकरण प्रमाण पत्र"
+    },
+    "focus": "registering a marriage and getting the marriage certificate in Rajasthan (not birth or death registration)",
+    "category": "social",
+    "department": "Directorate of Economics and Statistics, Rajasthan (Pehchan)",
+    "application_url": "https://pehchan.rajasthan.gov.in/",
+    "summary": {
+      "en": "Marriage registration and the marriage certificate in Rajasthan.",
+      "hi": "राजस्थान में विवाह का पंजीकरण कराना और प्रमाण पत्र लेना।"
+    },
+    "urls": [
+      "https://pehchan.rajasthan.gov.in/",
+      "https://pehchan.raj.nic.in/pehchan3/MainPage.aspx",
+      "https://pehchan.raj.nic.in/pehchan1/P_MarriageRegistration.aspx"
+    ]
+  },
+  {
+    "id": "birth-certificate",
+    "kind": "service",
+    "name": {
+      "en": "Birth certificate",
+      "hi": "जन्म प्रमाण पत्र"
+    },
+    "focus": "registering a birth and getting the birth certificate in Rajasthan (not death or marriage registration)",
+    "category": "social",
+    "department": "Directorate of Economics and Statistics, Rajasthan (Pehchan)",
+    "application_url": "https://pehchan.rajasthan.gov.in/",
+    "summary": {
+      "en": "Birth registration and the birth certificate in Rajasthan.",
+      "hi": "राजस्थान में जन्म का पंजीकरण कराना और प्रमाण पत्र लेना।"
+    },
+    "urls": [
+      "https://pehchan.rajasthan.gov.in/",
+      "https://pehchan.raj.nic.in/pehchan3/MainPage.aspx",
+      "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf"
+    ]
+  },
+  {
+    "id": "free-electricity-150",
+    "kind": "scheme",
+    "name": {
+      "en": "150 units free electricity with rooftop solar (2025-26 budget announcement)",
+      "hi": "150 यूनिट निःशुल्क बिजली, रूफटॉप सोलर के साथ (बजट 2025-26 घोषणा)"
+    },
+    "focus": "the announcement of free solar plants and 150 free electricity units per month for households (not farm or industry measures)",
+    "category": "social",
+    "department": "Energy Department, Rajasthan",
+    "application_url": "https://energy.rajasthan.gov.in/",
+    "summary": {
+      "en": "Announced in the 2025-26 state budget: solar plants and 150 free units a month. Check with your electricity company whether it applies to you yet.",
+      "hi": "राज्य बजट 2025-26 में घोषित: सोलर प्लांट और हर महीने 150 यूनिट निःशुल्क बिजली। यह अभी लागू है या नहीं, अपनी बिजली कंपनी से पूछें।"
+    },
+    "urls": [
+      "https://finance.rajasthan.gov.in/docs/budget/statebudget/2025-2026/pressnoteng2025-26.pdf"
+    ]
+  },
+  {
+    "id": "learner-licence",
+    "kind": "service",
+    "name": {
+      "en": "Learner driving licence",
+      "hi": "लर्नर ड्राइविंग लाइसेंस"
+    },
+    "focus": "getting a new learner's driving licence in Rajasthan (not permanent licences or renewals)",
+    "category": "social",
+    "department": "Transport Department, Rajasthan",
+    "application_url": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/howtoget/driving_licence/learner'sLIcence.html",
+    "summary": {
+      "en": "Applying for a learner's driving licence in Rajasthan.",
+      "hi": "राजस्थान में लर्नर ड्राइविंग लाइसेंस के लिए आवेदन।"
+    },
+    "urls": [
+      "https://transport.rajasthan.gov.in/content/transportportal/en/transport/howtoget/driving_licence/learner'sLIcence.html",
+      "https://transport.rajasthan.gov.in/content/transportportal/en/transport/howtoget/driving_licence/Applyonline/learningLicenceOnlineApplication.html",
+      "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html"
+    ]
+  },
+  {
+    "id": "construction-worker-registration",
+    "kind": "service",
+    "name": {
+      "en": "Construction worker registration (labour card)",
+      "hi": "निर्माण श्रमिक पंजीयन (श्रमिक कार्ड)"
+    },
+    "focus": "registration of an individual construction WORKER as a beneficiary of the building workers welfare board (not registration of employers or establishments)",
+    "category": "social",
+    "department": "Labour Department, Rajasthan",
+    "application_url": "https://labour.rajasthan.gov.in/",
+    "summary": {
+      "en": "Registering as a construction worker to use the welfare board's benefits.",
+      "hi": "कल्याण बोर्ड के लाभ लेने के लिए निर्माण श्रमिक के रूप में पंजीयन।"
+    },
+    "urls": [
+      "https://labour.rajasthan.gov.in/Documents/BCOW_Form_2009.pdf"
+    ]
   }
 ]

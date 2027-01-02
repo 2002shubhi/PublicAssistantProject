@@ -9,6 +9,8 @@ from .repository import load_schemes
 
 ALIASES = {
     "ujjwala": "pmuy",
+    "ration card": "nfsa-ration-card",
+    "राशन कार्ड": "nfsa-ration-card",
     "suraksha bima": "pmsby",
     "jeevan jyoti": "pmjjby",
     "svanidhi": "pm-svanidhi",
