@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 import streamlit as st
+import streamlit.components.v1 as components
 from pydantic import ValidationError
 
 ROOT = Path(__file__).resolve().parent
@@ -623,6 +624,9 @@ with ask:
     for message in st.session_state.chat_messages:
         with st.chat_message(message["role"]):
             st.markdown(clean_answer(message["content"]))
+            if message.get("web_suggestions"):
+                # directly under the answer, as Google's terms ask; links open in a new tab because Google refuses frames
+                components.html(f'<base target="_blank">{message["web_suggestions"]}', height=70, scrolling=True)
             if message.get("web_label"):
                 box = st.warning if message["web_label"] != "unconfirmed" else st.info
                 box(ui[f"web_label_{message['web_label']}"])
@@ -692,6 +696,7 @@ with ask:
                         "web_label": found.label, "web_backed": found.backed, "web_total": found.total,
                         "web_en": found.answer_en, "web_translated": found.translated,
                         "web_collected": found.collected_on,
+                        "web_suggestions": found.search_suggestions,
                         "web_sources": [{"domain": s.domain, "url": s.url} for s in found.sources],
                     })
                     st.rerun()

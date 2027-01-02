@@ -133,3 +133,12 @@ def test_web_limits(monkeypatch):
     monkeypatch.setenv("WEB_SEARCH_LIMIT_PER_DAY", "1")
     budget = DailyBudget("WEB_SEARCH_LIMIT_PER_DAY", 100)
     assert budget.try_use() and not budget.try_use()
+
+
+def test_search_suggestions_are_carried_unchanged_with_a_shown_answer():
+    r = response("It pays Rs 10.\nAGREEMENT: single", [chunk("rajasthan.gov.in")], [support("It pays Rs 10.", [0])])
+    html = '<style>.c{}</style><div class="c"><a href="https://www.google.com/search?q=x">x</a></div>'
+    r.candidates[0].grounding_metadata.search_entry_point = NS(rendered_content=html)
+    assert build_web_answer(r).search_suggestions == html
+    del r.candidates[0].grounding_metadata.search_entry_point
+    assert build_web_answer(r).search_suggestions == ""

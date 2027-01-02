@@ -88,6 +88,7 @@ class WebAnswer:
     total: int = 0                  # statements in the answer
     searches: list[str] = field(default_factory=list)
     collected_on: str = ""          # set for answers from pages collected earlier (page_search.py)
+    search_suggestions: str = ""    # Google's own HTML; its terms require showing it, unchanged, with a grounded answer
 
 
 def is_official_domain(host: str) -> bool:
@@ -136,6 +137,12 @@ def _grounding(response: Any) -> tuple[list[WebSource], list[tuple[str, set[int]
     return sources, supports, queries
 
 
+def _search_suggestions(response: Any) -> str:
+    candidates = getattr(response, "candidates", None) or []
+    meta = getattr(candidates[0], "grounding_metadata", None) if candidates else None
+    return getattr(getattr(meta, "search_entry_point", None), "rendered_content", None) or ""
+
+
 def _sentences(text: str) -> list[str]:
     return [s for s in re.split(r"(?<=[.!?।])\s+|\n+", text) if len(s.strip()) > 3]
 
@@ -162,6 +169,7 @@ def build_web_answer(response: Any) -> WebAnswer:
     return WebAnswer(
         label=label, answer=text, answer_en=text, sources=official_sources,
         backed=backed_sentences, total=len(sentences), searches=queries,
+        search_suggestions=_search_suggestions(response),
     )
 
 
