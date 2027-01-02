@@ -20,7 +20,7 @@ LABELS = {
         "hi": {"icon": "⚠️", "short": "अधूरी जानकारी: पहले पुष्टि करें",
                "meaning": "जानकारी का केवल एक हिस्सा मिला है। पहले सरकारी कार्यालय या वेबसाइट पर पुष्टि करें।"},
     },
-    "report": {"en": "Spotted a mistake? Write to", "hi": "कोई गलती दिखी? लिखें"},
+    "report": {"en": "Spotted a mistake? Report it", "hi": "कोई गलती दिखी? हमें बताएँ"},
 }
 DETAIL_SECTIONS = (
     ("stated_conditions", {"en": "Conditions stated on the official pages", "hi": "सरकारी पेज पर लिखी शर्तें"}),
