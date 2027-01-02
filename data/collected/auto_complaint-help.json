@@ -1,0 +1,127 @@
+{
+  "id": "complaint-help",
+  "version": "auto-2027-01-02",
+  "status": "needs_review",
+  "name": {
+    "en": "Complain about a government service (Rajasthan Sampark)",
+    "hi": "सरकारी सेवा की शिकायत (राजस्थान सम्पर्क)"
+  },
+  "summary": {
+    "en": "Where to complain when a pension stops, ration is not given or an application is stuck.",
+    "hi": "पेंशन रुकने, राशन न मिलने या आवेदन अटकने पर शिकायत कहाँ करें।"
+  },
+  "category": "social",
+  "department": "Information Technology and Communication Department, Rajasthan",
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
+  },
+  "benefits": [
+    {
+      "en": "Multiple avenues to the residents for registering and tracking the status of their grievances",
+      "hi": "निवासियों के लिए अपनी शिकायतों को दर्ज करने और उनकी स्थिति को ट्रैक करने के कई रास्ते",
+      "quote": "multiple avenues to the residents for registering and tracking the status of their grievances",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    },
+    {
+      "en": "Up-to-date status delivered through SMS to residents",
+      "hi": "निवासियों को एसएमएस के माध्यम से अद्यतन स्थिति पहुंचाई जाती है",
+      "quote": "Up-to-date status delivered through SMS to residents",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    }
+  ],
+  "required_documents": [],
+  "application_url": "https://sampark.rajasthan.gov.in/",
+  "required_profile_fields": [],
+  "unresolved_conditions": [],
+  "sources": [
+    {
+      "source_id": "complaint-help-1",
+      "title": "Complain about a government service (Rajasthan Sampark): official page 1",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf",
+      "authority": "Information Technology and Communication Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "multiple avenues to the residents for registering and tracking the status of their grievances … Up-to-date status delivered through SMS to residents … Rajasthan Sampark Mobile App",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "complaint-help-2",
+      "title": "Complain about a government service (Rajasthan Sampark): official page 2",
+      "url": "https://sampark.rajasthan.gov.in/",
+      "authority": "Information Technology and Communication Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "टोल फ्री : 181 … ई-मेल: rajsampark@rajasthan.gov.in",
+      "verification_status": "needs_review"
+    }
+  ],
+  "disclaimer": {
+    "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+    "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+  },
+  "confidence": "official_page",
+  "stated_conditions": [],
+  "how_to_apply": [],
+  "where_to_apply": [
+    {
+      "en": "Rajasthan Sampark Mobile App",
+      "hi": "राजस्थान संपर्क मोबाइल ऐप",
+      "quote": "Rajasthan Sampark Mobile App",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    },
+    {
+      "en": "eMitra Kiosks",
+      "hi": "ई-मित्र कियोस्क",
+      "quote": "eMitra Kiosks",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    },
+    {
+      "en": "IT centres at various offices",
+      "hi": "विभिन्न कार्यालयों में आईटी केंद्र",
+      "quote": "IT centres at various offices",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    },
+    {
+      "en": "Call Centre (with SMS and toll-free number facility)",
+      "hi": "कॉल सेंटर (एसएमएस और टोल-फ्री नंबर सुविधा के साथ)",
+      "quote": "Call Centre (with SMS and toll-free number facility)",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    }
+  ],
+  "contacts": [
+    {
+      "en": "B Block, 1st Floor, Yojna Bhawan Tilak Marg, C Scheme, Jaipur 302005",
+      "quote": "B Block, 1st Floor, Yojna Bhawan Tilak Marg, C Scheme, Jaipur 302005",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    },
+    {
+      "en": "Call toll-free number 181 for suggestions and grievances.",
+      "hi": "सुझावों और परिवादों के लिए टोल फ्री नंबर 181 पर कॉल करें।",
+      "quote": "टोल फ्री : 181",
+      "url": "https://sampark.rajasthan.gov.in/"
+    },
+    {
+      "en": "Official email address is rajsampark@rajasthan.gov.in.",
+      "hi": "आधिकारिक ई-मेल पता rajsampark@rajasthan.gov.in है।",
+      "quote": "ई-मेल: rajsampark@rajasthan.gov.in",
+      "url": "https://sampark.rajasthan.gov.in/"
+    }
+  ],
+  "fee": [],
+  "time_taken": [],
+  "problem_help": [
+    {
+      "en": "Option of providing feedback and escalation & re-opening of cases in case of unsatisfactory resolution",
+      "hi": "असंतोषजनक समाधान के मामले में प्रतिक्रिया देने और मामलों को आगे बढ़ाने और फिर से खोलने का विकल्प",
+      "quote": "Option of providing feedback and escalation & re-opening of cases in case of unsatisfactory resolution",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    },
+    {
+      "en": "In case the resident is not satisfied with the relief received one can request for re-opening of their complaint through various interfaces",
+      "hi": "यदि निवासी प्राप्त राहत से संतुष्ट नहीं है तो कोई भी विभिन्न इंटरफेस के माध्यम से अपनी शिकायत को फिर से खोलने का अनुरोध कर सकता है",
+      "quote": "In case the resident is not satised with the relief received one can request for re-opening of their complaint through various interfaces",
+      "url": "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf"
+    }
+  ],
+  "status_url": "https://sampark.rajasthan.gov.in/",
+  "kind": "service"
+}

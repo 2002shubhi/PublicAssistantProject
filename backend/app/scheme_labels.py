@@ -20,13 +20,19 @@ LABELS = {
         "hi": {"icon": "⚠️", "short": "अधूरी जानकारी: पहले पुष्टि करें",
                "meaning": "जानकारी का केवल एक हिस्सा मिला है। पहले सरकारी कार्यालय या वेबसाइट पर पुष्टि करें।"},
     },
+    "status": {"en": "Check your application status", "hi": "अपने आवेदन की स्थिति देखें"},
+    "complain": {"en": "Stopped, rejected or stuck? See how to complain (helpline 181)",
+                 "hi": "बंद, अस्वीकार या अटका हुआ? शिकायत करने का तरीका देखें (हेल्पलाइन 181)"},
     "report": {"en": "Spotted a mistake? Report it", "hi": "कोई गलती दिखी? हमें बताएँ"},
 }
 DETAIL_SECTIONS = (
     ("stated_conditions", {"en": "Conditions stated on the official pages", "hi": "सरकारी पेज पर लिखी शर्तें"}),
     ("how_to_apply", {"en": "How to apply", "hi": "आवेदन कैसे करें"}),
     ("where_to_apply", {"en": "Where to go", "hi": "कहाँ जाएँ"}),
+    ("fee", {"en": "Fee", "hi": "शुल्क"}),
+    ("time_taken", {"en": "How long it takes", "hi": "कितना समय लगता है"}),
     ("contacts", {"en": "Helplines and contacts", "hi": "हेल्पलाइन और संपर्क"}),
+    ("problem_help", {"en": "If something goes wrong", "hi": "कोई समस्या हो तो"}),
 )
 
 

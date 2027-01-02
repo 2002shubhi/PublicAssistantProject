@@ -37,6 +37,9 @@ SECTIONS = {
     "how_to_apply": "application steps, in order",
     "where_to_apply": "places or websites where one applies or gets help",
     "contacts": "official helpline numbers, office phone numbers and office email addresses",
+    "fee": "money the applicant pays to apply or get the service (not money they receive)",
+    "time_taken": "how long the applicant waits for the result, as the page states it",
+    "problem_help": "what to do if it is delayed, rejected, stopped or wrong: where to complain, appeal or correct it",
 }
 _ITEM = {"type": "object", "required": ["en", "hi", "quote"],
          "properties": {"en": {"type": "string"}, "hi": {"type": "string"}, "quote": {"type": "string"}}}
@@ -115,6 +118,8 @@ def accept(item: dict, section: str, page: Page) -> LocalizedText | None:
         return None
     if not readable(quote) or re.search(r"[\u0900-\u0DFF]", en):  # debris, or "English" in another script
         return None
+    if re.search(r"\b(not|no \w+( \w+)?) (mentioned|stated|specified)\b|fixed time ?frame", en, re.I):  # says nothing
+        return None
     if section == "contacts" and (PERSONAL_MOBILE.search(en) or not re.search(r"\d{3}|@", en)):
         return None
     if not (re.search(r"[\u0900-\u097F]", hi) and numbers_preserved(en, hi)):
@@ -175,6 +180,7 @@ def collect(spec: dict, fetcher: Fetcher, client: Any, ask=ask_model, check=seco
         id=spec["id"], version=f"auto-{today}", status=SchemeStatus.needs_review, confidence="official_page",
         name=LocalizedText(**spec["name"]),
         summary=LocalizedText(**spec.get("summary", spec["name"])),  # written by hand in detail_sources.json
+        kind=spec.get("kind", "scheme"), status_url=spec.get("status_url"),
         category=spec["category"], department=spec["department"], geography={"country": "India", "state": "Rajasthan"},
         application_url=spec["application_url"], required_profile_fields=[],
         sources=[SourceReference(
@@ -185,9 +191,21 @@ def collect(spec: dict, fetcher: Fetcher, client: Any, ask=ask_model, check=seco
     )
 
 
+def add_missing(old: Scheme, new: Scheme) -> Scheme:
+    """Fill only the sections that are empty in the old record, so facts someone has read do not change."""
+    filled = {key: getattr(new, key) for key in SECTIONS if not getattr(old, key) and getattr(new, key)}
+    urls = {source.url for source in old.sources}
+    added = {item.url for items in filled.values() for item in items} - urls
+    extra = [s.model_copy(update={"source_id": f"{old.id}-{len(old.sources) + n}",
+                                  "title": f"{old.name.en}: official page {len(old.sources) + n}"})
+             for n, s in enumerate((s for s in new.sources if s.url in added), 1)]
+    return old.model_copy(update={**filled, "sources": old.sources + extra, "status_url": old.status_url or new.status_url})
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--only", nargs="+")
+    parser.add_argument("--add", action="store_true", help="keep what a record has; only fill its empty sections")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="replace")
     specs = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))
@@ -202,6 +220,8 @@ def main(argv: list[str] | None = None) -> int:
             continue
         OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
         target = OUTPUT_DIR / f"auto_{scheme.id}.json"
+        if args.add and target.is_file():
+            scheme = add_missing(Scheme.model_validate_json(target.read_text(encoding="utf-8")), scheme)
         target.write_text(scheme.model_dump_json(indent=2, exclude_none=True, by_alias=True) + "\n", encoding="utf-8")
         print(f"  saved {target.relative_to(ROOT)} [{scheme.label}]: " + ", ".join(
             f"{len(getattr(scheme, k))} {k}" for k in SECTIONS))

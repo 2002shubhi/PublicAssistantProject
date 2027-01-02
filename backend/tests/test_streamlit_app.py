@@ -38,7 +38,7 @@ def test_shared_scheme_link_shows_one_scheme_with_documents_and_date():
     assert any("PM-KISAN" in s.value for s in at.subheader)
 
 
-def test_web_search_button_appears_after_no_match_and_shows_unreviewed_label(monkeypatch):
+def test_official_search_runs_by_itself_after_no_match_and_is_labelled_unreviewed(monkeypatch):
     import app.chat_service as chat_service
     import app.web_tier as web_tier
     from app.models import ChatResponse
@@ -53,9 +53,7 @@ def test_web_search_button_appears_after_no_match_and_shows_unreviewed_label(mon
     at = run({"lang": "en"})
     at.chat_input[0].set_value("tell me about the imaginary scheme").run()
     assert not at.exception
-    button = next(b for b in at.button if "official government websites" in b.label)
-    button.click().run()
-    assert not at.exception
+    assert not [b for b in at.button if "official government websites" in b.label]  # no click needed
     text = " ".join(w.value for w in at.warning)
     assert "Unreviewed" in text
     assert any("rajasthan.gov.in" in m.value for m in at.markdown)

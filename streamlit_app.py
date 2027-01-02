@@ -35,7 +35,7 @@ UI = {
         "language": "Language", "title": "Find health, agriculture, and social schemes worth checking",
         "hero": "Ask in Hindi or English, by voice or typing. Or answer a few questions to see which schemes may apply to you.",
         "ask_tab": "Ask", "welcome": "Namaste! Ask me about Rajasthan and central schemes: who can get them, what you receive, and what to carry. Tap a question below, speak, or type your own.",
-        "try_asking": "Try asking:", "examples": ["What documents do I need for PM-KISAN?", "What help is there for a farm pond?", "Who can get an Ujjwala gas connection?", "What help is there for a TB patient?"],
+        "try_asking": "Try asking:", "examples": ["My pension has stopped. Where do I complain?", "How do I get a Jan Aadhaar card?", "What documents do I need for Palanhar?", "What documents do I need for PM-KISAN?"],
         "voice_more": "More voice options (Gemini)", "mic_tip": "Tap the microphone, speak, check the words in the box below, then press Enter.",
         "sum_match": "May apply", "sum_more": "Need more answers", "sum_no": "Likely not",
         "results_hint": "Results are below. Open a card to see what to carry and the official link.",
@@ -93,7 +93,7 @@ UI = {
         "language": "भाषा", "title": "स्वास्थ्य, कृषि और सामाजिक योजनाएँ खोजें",
         "hero": "हिंदी या अंग्रेज़ी में, बोलकर या लिखकर पूछें। या कुछ सवालों के जवाब दें और देखें कि कौन-सी योजनाएँ आपके लिए लागू हो सकती हैं।",
         "ask_tab": "पूछें", "welcome": "नमस्ते! राजस्थान और केंद्र की योजनाओं के बारे में पूछें: किसे मिलती हैं, क्या मिलता है और साथ क्या ले जाना है। नीचे कोई सवाल दबाएँ, बोलें या अपना सवाल लिखें।",
-        "try_asking": "ये पूछकर देखें:", "examples": ["पीएम किसान के लिए कौन से दस्तावेज चाहिए?", "खेत तलाई के लिए क्या सहायता मिलती है?", "उज्ज्वला योजना में गैस कनेक्शन किसे मिलता है?", "टीबी मरीज़ को क्या सहायता मिलती है?"],
+        "try_asking": "ये पूछकर देखें:", "examples": ["मेरी पेंशन बंद हो गई है। शिकायत कहाँ करें?", "जन आधार कार्ड कैसे बनवाएँ?", "पालनहार के लिए कौन से दस्तावेज़ चाहिए?", "पीएम किसान के लिए कौन से दस्तावेज चाहिए?"],
         "voice_more": "और आवाज़ विकल्प (Gemini)", "mic_tip": "माइक्रोफ़ोन दबाएँ, बोलें, नीचे बॉक्स में शब्द जाँचें, फिर Enter दबाएँ।",
         "sum_match": "लागू हो सकती हैं", "sum_more": "और जानकारी चाहिए", "sum_no": "संभवतः नहीं",
         "results_hint": "नतीजे नीचे हैं। साथ क्या ले जाना है और आधिकारिक लिंक देखने के लिए कार्ड खोलें।",
@@ -403,6 +403,10 @@ def show_scheme(scheme, standalone: bool = False) -> None:
                 for condition in scheme.unresolved_conditions:
                     st.markdown(f"- {condition.resolve(language)}")
         st.link_button(t("Check official application information"), scheme.application_url)
+        if scheme.id != "complaint-help" and any(s.id == "complaint-help" for s in load_schemes()):
+            st.markdown(f"[{LABELS['complain'][language.value]}](?scheme=complaint-help&lang={language.value})")
+        if scheme.status_url:
+            st.link_button(LABELS["status"][language.value], scheme.status_url)
         if report_link():
             st.caption(f"[{LABELS['report'][language.value]}]({report_link()}) · {scheme.id}")
         for source in scheme.sources:
@@ -646,13 +650,14 @@ with ask:
     if st.session_state.chat_messages and report_link():
         st.caption(f"[{ui['report']}]({report_link()})")
 
-    # ---- tier 2: unreviewed live search of official websites, only when the user asks and the catalog had no answer ----
+    # ---- tier 2: unreviewed live search of official websites, automatic when the catalog had no match, otherwise on request ----
     messages = st.session_state.chat_messages
     last = messages[-1] if messages else None
     have_pages = bool(load_index()[0])
     if (last and last["role"] == "assistant" and not last.get("web_label") and not last.get("searched")
             and (have_pages or (last.get("no_match") and os.getenv("GEMINI_API_KEY")))):
-        if st.button(ui["web_button"], key=f"web_{len(messages)}"):
+        if last.get("no_match") or st.button(ui["web_button"], key=f"web_{len(messages)}"):
+            last["searched"] = True  # set first, so a failed search is not repeated on every rerun
             original = next((m["content"] for m in reversed(messages[:-1]) if m["role"] == "user"), "")
             found, limited = None, False
             try:

@@ -99,13 +99,22 @@ class Scheme(BaseModel):
     how_to_apply: list[LocalizedText] = Field(default_factory=list)
     where_to_apply: list[LocalizedText] = Field(default_factory=list)
     contacts: list[LocalizedText] = Field(default_factory=list)
+    fee: list[LocalizedText] = Field(default_factory=list)
+    time_taken: list[LocalizedText] = Field(default_factory=list)
+    problem_help: list[LocalizedText] = Field(default_factory=list)
+    status_url: str | None = None  # where to check an application; written by hand from an official page
+    kind: Literal["scheme", "service"] = "scheme"  # a service is a certificate, ID or complaint route
 
     @property
     def label(self) -> str:
         """checked | official_page | incomplete: says where the information came from."""
         if self.status == SchemeStatus.verified:
             return "checked"
-        if self.confidence == "official_page" and self.benefits and self.required_documents:
+        if self.kind == "service":
+            complete = bool(self.how_to_apply and self.required_documents)
+        else:
+            complete = bool(self.benefits and self.required_documents)
+        if self.confidence == "official_page" and complete:
             return "official_page"
         return "incomplete"
 

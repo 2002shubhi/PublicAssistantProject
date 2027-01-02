@@ -130,5 +130,9 @@
     }
   ],
   "where_to_apply": [],
-  "contacts": []
+  "contacts": [],
+  "fee": [],
+  "time_taken": [],
+  "problem_help": [],
+  "kind": "scheme"
 }

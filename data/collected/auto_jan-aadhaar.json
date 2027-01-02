@@ -1,0 +1,143 @@
+{
+  "id": "jan-aadhaar",
+  "version": "auto-2027-01-02",
+  "status": "needs_review",
+  "name": {
+    "en": "Jan Aadhaar card (family ID)",
+    "hi": "जन आधार कार्ड (परिवार पहचान)"
+  },
+  "summary": {
+    "en": "The family ID that most Rajasthan schemes and pensions ask for.",
+    "hi": "राजस्थान की अधिकतर योजनाओं और पेंशन के लिए माँगी जाने वाली परिवार पहचान।"
+  },
+  "category": "social",
+  "department": "Planning Department, Rajasthan",
+  "geography": {
+    "country": "India",
+    "state": "Rajasthan"
+  },
+  "benefits": [
+    {
+      "en": "The Jan Aadhaar scheme provides a socioeconomic database for state resident families and serves as proof of identity and address for family members.",
+      "hi": "जन आधार योजना राज्य के निवासी परिवारों के लिए एक सामाजिक-आर्थिक डेटाबेस प्रदान करती है और परिवार के सदस्यों के लिए पहचान और पते के प्रमाण के रूप में कार्य करती है।",
+      "quote": "इस योजना के तहत राज्य के निवासी परिवारों की जन-सांख्यिकीय एवं सामाजिक-आर्थिक सूचनाओं का डेटाबेस तैयार किया गया है एवं जन आधार के माध्यम से परिवार एवं उसके सदस्यों की पहचान तथा पते के दस्तावेज के रूप में मान्यता प्रदान की गई है।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    },
+    {
+      "en": "Cash benefits of various departmental schemes are transferred directly into the beneficiary's bank account.",
+      "hi": "विभिन्न विभागीय योजनाओं का नकद लाभ सीधे लाभार्थी के बैंक खाते में स्थानांतरित किया जाता है।",
+      "quote": "Through this scheme, the cash benefits of various departmental schemes of the state are transferred directly into the beneficiary's bank account in a transparent manner.",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/Downloads/FAQ_Jan_Aadhaar_eng_FINAL.pdf"
+    }
+  ],
+  "required_documents": [
+    {
+      "en": "Aadhaar number for head of family and all members over 5 years old.",
+      "hi": "परिवार के मुखिया और 5 वर्ष से अधिक आयु के सभी परिवार के सदस्यों का आधार नंबर।",
+      "quote": "1. परिवार के मुखिया और 5 वर्ष से अधिक आयु के सभी परिवार के सदस्यों का आधार नंबर।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    },
+    {
+      "en": "Bank passbook/cheque book of the head of the family.",
+      "hi": "परिवार के मुखिया की बैंक खाता पासबुक/चेक बुक।",
+      "quote": "2. परिवार के मुखिया की बैंक खाता पासबुक/चेक बुक (अन्य परिवार के सदस्यों की बैंक खाता पासबुक/चेक बुक, यदि सदस्य अपना बैंक खाता लिंक करना चाहते हैं)।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    },
+    {
+      "en": "Proof of address such as electricity bill, water bill, Aadhaar card, PAN card, or passport.",
+      "hi": "पते का प्रमाण जैसे बिजली का बिल, पानी का बिल, आधार कार्ड, पैन कार्ड, या पासपोर्ट।",
+      "quote": "6. पते का प्रमाण - बिजली बिल, पानी का बिल, आधार कार्ड, पैन कार्ड, पासपोर्ट।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    },
+    {
+      "en": "For children under 5, photograph and birth certificate or Aadhaar.",
+      "hi": "5 वर्ष तक की आयु के बच्चों के लिए फोटो और जन्म प्रमाण पत्र या आधार।",
+      "quote": "3. 5 वर्ष तक की आयु के सदस्यों का फोटो और जन्म प्रमाण पत्र या आधार।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    }
+  ],
+  "application_url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html",
+  "required_profile_fields": [],
+  "unresolved_conditions": [],
+  "sources": [
+    {
+      "source_id": "jan-aadhaar-1",
+      "title": "Jan Aadhaar card (family ID): official page 1",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html",
+      "authority": "Planning Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "इस योजना के तहत राज्य के निवासी परिवारों की जन-सांख्यिकीय एवं सामाजिक-आर्थिक सूचनाओं का डेटाबेस तैयार किया गया है एवं जन आधार के माध्यम से परिवार एवं उसके सदस्यों की पहचान तथा पते के दस्तावेज के रूप में मान्यता प्रदान की गई है। … 1. परिवार के मुखिया और 5 वर्ष से अधिक आयु के सभी परिवार के सदस्यों का आधार नंबर। … 2. परिवार के मुखिया की बैंक खाता पासबुक/चेक बुक (अन्य परिवार के सदस्यों की बैंक खाता पासबुक/चेक बुक, यदि सदस्य अपना बैंक खाता लिंक करना चाहते हैं)।",
+      "verification_status": "needs_review"
+    },
+    {
+      "source_id": "jan-aadhaar-2",
+      "title": "Jan Aadhaar card (family ID): official page 2",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/Downloads/FAQ_Jan_Aadhaar_eng_FINAL.pdf",
+      "authority": "Planning Department, Rajasthan",
+      "retrieved_at": "2027-01-02",
+      "evidence": "Through this scheme, the cash benefits of various departmental schemes of the state are transferred directly into the beneficiary's bank account in a transparent manner. … Aadhaar cards of the head of family and all the family members above 5 years of age … Bank passbook of the head of family",
+      "verification_status": "needs_review"
+    }
+  ],
+  "disclaimer": {
+    "en": "This is preliminary screening only. The responsible government authority makes the final decision.",
+    "hi": "यह केवल प्रारंभिक जांच है। अंतिम निर्णय संबंधित सरकारी प्राधिकरण करता है।"
+  },
+  "confidence": "official_page",
+  "stated_conditions": [
+    {
+      "en": "Residents of Rajasthan, including state employees living or working outside the state, who have resided in the state for at least 6 months.",
+      "hi": "राजस्थान के निवासी, जिसमें राज्य के बाहर रहने वाले या काम करने वाले राज्य कर्मचारी शामिल हैं, जो राज्य में कम से कम 6 महीने से रह रहे हैं।",
+      "quote": "राजस्थान के निवासी परिवार एवं राज्य कर्मी (सरकारी पेंशनर भी) जो राज्य के बाहर के निवासी हैं अथवा वर्तमान में राज्य के बाहर कार्यरत हैं, जन आधार नामांकन करा सकते है। निवासी से तात्पर्य जो राज्य में कम से कम 6 माह से निवास कर रहा हैं।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    }
+  ],
+  "how_to_apply": [
+    {
+      "en": "Login via your own SSOID on the Jan Aadhaar portal or visit an e-Mitra kiosk with required documents.",
+      "hi": "अपने एसएसओआईडी के माध्यम से जन आधार पोर्टल पर लॉगिन करें या आवश्यक दस्तावेजों के साथ ई-मित्र कियोस्क पर जाएं।",
+      "quote": "परिवार का कोई भी वयस्क सदस्य अपने स्वयं के एसएसओआईडी से लॉगिन करके जन आधार आइकन पर क्लिक करके अथवा किसी भी ई-मित्र कियोस्क पर जाकर आवश्यक दस्तावेजों के साथ आवेदन कर सकता है।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    },
+    {
+      "en": "Enter the head of family's Aadhaar number and complete authentication.",
+      "hi": "परिवार के मुखिया का आधार नंबर दर्ज करें और प्रमाणीकरण पूरा करें।",
+      "quote": "नामांकन के लिए प्रस्तावित परिवार के मुखिया का आधार नंबर दर्ज करने के पश्चात आधार प्रमाणीकरण पूर्ण होने के पश्चात नामांकन प्रक्रिया प्रारंभ होती है।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    }
+  ],
+  "where_to_apply": [
+    {
+      "en": "Jan Aadhaar portal (via SSOID) or e-Mitra kiosk.",
+      "hi": "जन आधार पोर्टल (एसएसओआईडी के माध्यम से) या ई-मित्र कियोस्क।",
+      "quote": "परिवार का कोई भी वयस्क सदस्य अपने स्वयं के एसएसओआईडी से लॉगिन करके जन आधार आइकन पर क्लिक करके अथवा किसी भी ई-मित्र कियोस्क पर जाकर आवश्यक दस्तावेजों के साथ आवेदन कर सकता है।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    }
+  ],
+  "contacts": [],
+  "fee": [
+    {
+      "en": "Enrolment and adding a member is free. Updates via SSOID are free, while updates via e-Mitra incur a government-prescribed fee.",
+      "hi": "नामांकन और सदस्य को जोड़ना निःशुल्क है। एसएसओआईडी के माध्यम से अपडेट करना निःशुल्क है, जबकि ई-मित्र के माध्यम से अपडेट करने पर सरकार द्वारा निर्धारित शुल्क लगेगा।",
+      "quote": "जन आधार नामांकन व नामांकित जन आधार में सदस्य को जोडा जाना निःशुल्क है। अद्यतन यदि स्वयं के द्वारा एसएसओ आई.डी. के माध्यम से किया जाता है तो निःशुल्क है एवं ई-मित्र के द्वारा आवेदन किये जाने पर सरकार द्वारा निर्धारित शुल्क देय होगा।",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    }
+  ],
+  "time_taken": [],
+  "problem_help": [
+    {
+      "en": "For status pending at citizen, use the enrolment module in the Jan Aadhaar app to complete E-sign with Aadhaar OTP.",
+      "hi": "सिटीजन स्तर पर लंबित स्थिति के लिए, आधार ओटीपी के साथ ई-साइन पूरा करने के लिए जन आधार ऐप में नामांकन मॉड्यूल का उपयोग करें।",
+      "quote": "नागरिक अपनी SSO id से लॉगिन करे या E-mitra kiosk के माधयम से लॉगिन करे, इसके बाद जन आधार ऍप में Enrolment module में सिटीजन अपनेआधार नंबर डाल कर आधार ऑथेंटिकेशन बटन पर क्लिक करे ,आधार OTP डालने के बाद \"Continue and cancel \" विंडो खुलेगा उस पर Continue बटन पर क्लिक करे",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html"
+    },
+    {
+      "en": "For status checks, use the official Jan Aadhaar website links or e-Mitra.",
+      "hi": "स्थिति की जांच के लिए, आधिकारिक जन आधार वेबसाइट लिंक या ई-मित्र का उपयोग करें।",
+      "quote": "The residents can check the status of Jan Aadhaar enrollment and Aadhaar through e-Mitra/own SSO ID or through the link available on https://janapp.rajasthan.gov.in/janaadhaar/findJanAadharId",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/Downloads/FAQ_Jan_Aadhaar_eng_FINAL.pdf"
+    }
+  ],
+  "status_url": "https://janaadhaarapp.rajasthan.gov.in/publicJanAadhaar/viewJanAadhaarStatus",
+  "kind": "service"
+}

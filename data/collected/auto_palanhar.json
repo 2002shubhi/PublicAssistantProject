@@ -191,5 +191,22 @@
       "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
     }
   ],
-  "contacts": []
+  "contacts": [],
+  "fee": [],
+  "time_taken": [],
+  "problem_help": [
+    {
+      "en": "Check application status/objections via block Social Security office, Palanhar portal, or app.",
+      "hi": "पालनहार योजना में आवेदन पत्र में लगे आक्षेपों की जानकारी हेतु संबंधित ब्लॉक सामाजिक सुरक्षा कार्यालय, सामाजिक न्याय एवं अधिकारिता विभाग अथवा पालनहार पोर्टल...",
+      "quote": "पालनहार योजना में आवेदन पत्र में लगे आक्षेपों की जानकारी हेतु संबंधित ब्लॉक सामाजिक सुरक्षा कार्यालय, सामाजिक न्याय एवं अधिकारिता विभाग अथवा पालनहार पोर्टल https://sjmsnew.rajasthan.gov.in/palanhaar/Appstatus.aspx अथवा पालनहार स्कीम एप्प से प्राप्त की जा सकती है।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    },
+    {
+      "en": "Must rectify objections within 90 days, or application will be automatically rejected.",
+      "hi": "पालनहार योजना में आवेदन पत्र में लगाये गये आक्षेपों की 90 दिवस में आवेदक द्वारा कमी-पूर्ति नहीं करने की स्थिति में आवेदन को स्वतः निरस्त कर दिया जावेगा।",
+      "quote": "पालनहार योजना में आवेदन पत्र में लगाये गये आक्षेपों की 90 दिवस में आवेदक द्वारा कमी-पूर्ति नहीं करने की स्थिति में आवेदन को स्वतः निरस्त कर दिया जावेगा।",
+      "url": "https://sje.rajasthan.gov.in/siteadmin/Uploads/202402081648349801.pdf"
+    }
+  ],
+  "kind": "scheme"
 }

@@ -100,5 +100,111 @@
       "en": "Scholarships for college students from the Social Justice and Empowerment Department.",
       "hi": "सामाजिक न्याय और अधिकारिता विभाग की कॉलेज विद्यार्थियों के लिए छात्रवृत्ति।"
     }
+  },
+  {
+    "id": "jan-aadhaar",
+    "kind": "service",
+    "name": {
+      "en": "Jan Aadhaar card (family ID)",
+      "hi": "जन आधार कार्ड (परिवार पहचान)"
+    },
+    "focus": "getting or correcting a Rajasthan Jan Aadhaar card (family enrolment)",
+    "category": "social",
+    "department": "Planning Department, Rajasthan",
+    "application_url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html",
+    "summary": {
+      "en": "The family ID that most Rajasthan schemes and pensions ask for.",
+      "hi": "राजस्थान की अधिकतर योजनाओं और पेंशन के लिए माँगी जाने वाली परिवार पहचान।"
+    },
+    "urls": [
+      "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/faqs.html",
+      "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html",
+      "https://janaadhaar.rajasthan.gov.in/content/dam/doitassets/janaadhaar/PDF/Downloads/FAQ_Jan_Aadhaar_eng_FINAL.pdf"
+    ],
+    "status_url": "https://janaadhaarapp.rajasthan.gov.in/publicJanAadhaar/viewJanAadhaarStatus"
+  },
+  {
+    "id": "caste-certificate",
+    "kind": "service",
+    "name": {
+      "en": "Caste certificate",
+      "hi": "जाति प्रमाण पत्र"
+    },
+    "focus": "getting a caste certificate (SC, ST, OBC) in Rajasthan",
+    "category": "social",
+    "department": "Revenue Department, Rajasthan",
+    "application_url": "https://emitra.rajasthan.gov.in/emitra/report/guideline",
+    "summary": {
+      "en": "The certificate that shows SC, ST or OBC status, needed for many schemes and scholarships.",
+      "hi": "अनुसूचित जाति, जनजाति या ओबीसी होने का प्रमाण पत्र, जो कई योजनाओं और छात्रवृत्तियों में चाहिए।"
+    },
+    "urls": [
+      "https://emitraathome.rajasthan.gov.in/faq.html",
+      "https://emitra.rajasthan.gov.in/emitra/rate"
+    ],
+    "status_url": "https://emitra.rajasthan.gov.in/emitra/online-verification"
+  },
+  {
+    "id": "bonafide-certificate",
+    "kind": "service",
+    "name": {
+      "en": "Domicile (bonafide / mool niwas) certificate",
+      "hi": "मूल निवास प्रमाण पत्र"
+    },
+    "focus": "getting a bonafide (domicile, mool niwas) certificate in Rajasthan",
+    "category": "social",
+    "department": "Revenue Department, Rajasthan",
+    "application_url": "https://emitra.rajasthan.gov.in/emitra/report/guideline",
+    "summary": {
+      "en": "The certificate that shows you are a resident of Rajasthan.",
+      "hi": "राजस्थान का निवासी होने का प्रमाण पत्र।"
+    },
+    "urls": [
+      "https://emitraathome.rajasthan.gov.in/faq.html",
+      "https://emitra.rajasthan.gov.in/emitra/rate"
+    ],
+    "status_url": "https://emitra.rajasthan.gov.in/emitra/online-verification"
+  },
+  {
+    "id": "income-certificate",
+    "kind": "service",
+    "name": {
+      "en": "Income certificate",
+      "hi": "आय प्रमाण पत्र"
+    },
+    "focus": "getting an income certificate in Rajasthan",
+    "category": "social",
+    "department": "Revenue Department, Rajasthan",
+    "application_url": "https://emitra.rajasthan.gov.in/emitra/report/guideline",
+    "summary": {
+      "en": "The certificate that states your family income, asked for by many schemes.",
+      "hi": "परिवार की आय का प्रमाण पत्र, जो कई योजनाओं में माँगा जाता है।"
+    },
+    "urls": [
+      "https://emitraathome.rajasthan.gov.in/faq.html",
+      "https://emitra.rajasthan.gov.in/emitra/rate"
+    ],
+    "status_url": "https://emitra.rajasthan.gov.in/emitra/online-verification"
+  },
+  {
+    "id": "complaint-help",
+    "kind": "service",
+    "name": {
+      "en": "Complain about a government service (Rajasthan Sampark)",
+      "hi": "सरकारी सेवा की शिकायत (राजस्थान सम्पर्क)"
+    },
+    "focus": "registering and following up a grievance with Rajasthan Sampark, for example a stopped pension, missing ration or rejected application",
+    "category": "social",
+    "department": "Information Technology and Communication Department, Rajasthan",
+    "application_url": "https://sampark.rajasthan.gov.in/",
+    "summary": {
+      "en": "Where to complain when a pension stops, ration is not given or an application is stuck.",
+      "hi": "पेंशन रुकने, राशन न मिलने या आवेदन अटकने पर शिकायत कहाँ करें।"
+    },
+    "urls": [
+      "https://doitc.rajasthan.gov.in/Files/DOITCWEB/WriteReadData/AnnualProgressReportsPublicationOrders/202111260512160003971RajasthanSamparkBrochure_19May.pdf",
+      "https://sampark.rajasthan.gov.in/"
+    ],
+    "status_url": "https://sampark.rajasthan.gov.in/"
   }
 ]

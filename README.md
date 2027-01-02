@@ -118,6 +118,12 @@ $env:PYTHONPATH="backend"; .\.venv\Scripts\python.exe -m crawler.watch_orders
 
 Looks at the department pages in `data/sources/watch_pages.json` and lists documents that were not there last time, marking ones whose title suggests they affect a scheme we cover. Read each one, update the scheme if needed, then run it with `--done URL`. Run it weekly with `crawler.check_sources`; neither runs by itself. It only sees documents linked on those pages.
 
+## Certificates, complaints, Hindi review, WhatsApp
+
+- `data/sources/detail_sources.json` also covers Jan Aadhaar, caste, domicile and income certificates and Rajasthan Sampark complaints. `python -m crawler.collect --add --only ID` fills only a record's empty sections.
+- `python -m crawler.hindi_review` writes `docs/hindi_review.csv` for a Hindi reader to correct.
+- WhatsApp: see `docs/WHATSAPP.md`.
+
 ## Compare AI models
 
 ```powershell

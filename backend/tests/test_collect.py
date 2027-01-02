@@ -68,7 +68,8 @@ def test_rejected_items_are_removed_and_no_check_means_no_record():
 
 
 def test_a_shared_document_name_is_not_a_match(with_collected):
-    assert retrieve_schemes("How do I get a caste certificate?") == []
+    # "caste certificate" is on the scholarship's document list; only the certificate's own page may answer
+    assert [m.scheme.id for m in retrieve_schemes("How do I get a caste certificate?")] == ["caste-certificate"]
     assert retrieve_schemes("Palanhar yojana kya hai")[0].scheme.id == "palanhar"
     assert retrieve_schemes("scholarship for college students")[0].scheme.id == "sje-scholarship"
 
