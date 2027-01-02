@@ -18,9 +18,13 @@ from app.chat_service import ChatUnavailableError, answer_catalog_question  # no
 from app.models import ApplicantProfile, ChatMessage, Language, Relevance  # noqa: E402
 from app.repository import load_schemes  # noqa: E402
 from app.services import evaluate_scheme
+from app import answer_cache  # noqa: E402
+from app.freshness import freshness_warning, load_health  # noqa: E402
 from app.offline_answer import answer_offline, llm_configured  # noqa: E402
+from app.page_search import answer_from_pages, load_index  # noqa: E402
+from app.privacy import redact  # noqa: E402
 from app.usage_limits import DAILY, WEB_DAILY, session_allows, web_session_allows  # noqa: E402
-from app.web_tier import search_official_web  # noqa: E402
+from app.web_tier import WebAnswer, search_official_web  # noqa: E402
 from ui_hindi import HI  # noqa: E402
 from app.speech_service import SpeechUnavailableError, synthesize_text, transcribe_audio  # noqa: E402
 from voice_widget import render_voice_bar  # noqa: E402
@@ -50,7 +54,11 @@ UI = {
         "about": "About you", "farm": "Farming and water", "health": "Health", "social": "Social welfare and livelihoods",
         "none_group": "No schemes in this group.", "footer": "Do not share Aadhaar, account numbers, or other sensitive identifiers. The responsible authority makes every final eligibility decision.",
         "stored": "No profile data is stored. The responsible government department makes every final eligibility decision.",
-        "web_button": "Not in our list? Search official government websites (unreviewed)",
+        "web_button": "Search official government websites for more (unreviewed)",
+        "redacted": "For your safety, an ID, phone or account number was removed from your message.",
+        "collected": "Taken from official pages collected on {d}",
+        "changed": "The official page has changed since we last checked this. Confirm the details at the official link.",
+        "stale": "This has not been re-checked recently. Confirm the details at the official link.",
         "web_searching": "Searching official government websites...",
         "web_label_official_found": "Unreviewed: found on an official government website. Not checked by our team. Confirm at the link before acting.",
         "web_label_sources_disagree": "Unreviewed: official pages disagree with each other. Confirm in person at the office or e-Mitra counter.",
@@ -103,7 +111,11 @@ UI = {
         "about": "आपके बारे में", "farm": "खेती और पानी", "health": "स्वास्थ्य", "social": "सामाजिक कल्याण और आजीविका",
         "none_group": "इस समूह में कोई योजना नहीं।", "footer": "आधार, खाता संख्या या अन्य संवेदनशील पहचान जानकारी साझा न करें। अंतिम पात्रता निर्णय संबंधित प्राधिकरण करता है।",
         "stored": "कोई प्रोफ़ाइल डेटा सहेजा नहीं जाता। अंतिम पात्रता निर्णय संबंधित सरकारी विभाग करता है।",
-        "web_button": "हमारी सूची में नहीं है? सरकारी वेबसाइटों पर खोजें (असमीक्षित)",
+        "web_button": "सरकारी वेबसाइटों पर और खोजें (असमीक्षित)",
+        "redacted": "आपकी सुरक्षा के लिए संदेश से पहचान, फ़ोन या खाता संख्या हटा दी गई है।",
+        "collected": "{d} को इकट्ठे किए गए सरकारी पेजों से",
+        "changed": "हमारी पिछली जाँच के बाद सरकारी पेज बदल गया है। आधिकारिक लिंक पर जानकारी की पुष्टि करें।",
+        "stale": "इसे हाल में दोबारा नहीं जाँचा गया है। आधिकारिक लिंक पर जानकारी की पुष्टि करें।",
         "web_searching": "सरकारी वेबसाइटों पर खोज रहे हैं...",
         "web_label_official_found": "असमीक्षित: यह जानकारी सरकारी वेबसाइट पर मिली। हमारी टीम ने इसे जाँचा नहीं है। कार्रवाई से पहले लिंक पर पुष्टि करें।",
         "web_label_sources_disagree": "असमीक्षित: सरकारी पेज आपस में अलग बातें कहते हैं। कार्यालय या ई-मित्र काउंटर पर जाकर पुष्टि करें।",
@@ -360,6 +372,9 @@ def show_scheme(scheme, standalone: bool = False) -> None:
         else:
             st.warning(t("Rules not yet verified: treat this as a pointer, not an answer"))
         st.caption(f"{t('Last checked against official sources')}: {last_checked(scheme)}")
+        warning = freshness_warning(scheme, load_health())
+        if warning:
+            st.warning(ui[warning])
         if scheme.benefits:
             st.markdown(f"**{t('What you may get')}**")
             for benefit in scheme.benefits:
@@ -603,6 +618,8 @@ with ask:
                         st.markdown(message["web_en"])
             if message.get("web_total"):
                 st.caption(ui["web_backed"].format(b=message["web_backed"], t=message["web_total"]))
+            if message.get("web_collected"):
+                st.caption(ui["collected"].format(d=message["web_collected"]))
             if message.get("web_sources"):
                 st.markdown(f"**{ui['web_pages']}**")
                 for source in message["web_sources"]:
@@ -613,27 +630,47 @@ with ask:
     # ---- tier 2: unreviewed live search of official websites, only when the user asks and the catalog had no answer ----
     messages = st.session_state.chat_messages
     last = messages[-1] if messages else None
-    if last and last["role"] == "assistant" and last.get("no_match") and not last.get("web_label") and os.getenv("GEMINI_API_KEY"):
+    have_pages = bool(load_index()[0])
+    if (last and last["role"] == "assistant" and not last.get("web_label") and not last.get("searched")
+            and (have_pages or (last.get("no_match") and os.getenv("GEMINI_API_KEY")))):
         if st.button(ui["web_button"], key=f"web_{len(messages)}"):
             original = next((m["content"] for m in reversed(messages[:-1]) if m["role"] == "user"), "")
-            if not (web_session_allows(st.session_state.get("web_used", 0)) and WEB_DAILY.try_use()):
-                st.warning(ui["web_limit"])
+            found, limited = None, False
+            try:
+                with st.spinner(ui["web_searching"]):
+                    # pages we already collected: instant, and the AI part is optional and counted like chat
+                    use_ai = llm_configured() and session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()
+                    if use_ai:
+                        st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
+                    found = answer_from_pages(original, language, use_ai=use_ai)
+                    if (found is None or found.label == "unconfirmed") and os.getenv("GEMINI_API_KEY"):
+                        if not (web_session_allows(st.session_state.get("web_used", 0)) and WEB_DAILY.try_use()):
+                            limited = True
+                            st.warning(ui["web_limit"])
+                        else:
+                            st.session_state.web_used = st.session_state.get("web_used", 0) + 1
+                            try:
+                                found = search_official_web(original, language)
+                            except Exception:
+                                if found is None:
+                                    raise
+                                logging.getLogger(__name__).warning("live search unavailable; showing related pages")
+            except Exception:  # provider/network problem: never show a stack trace to a citizen
+                logging.getLogger(__name__).exception("web tier failed")
+                st.error(ui["web_failed"])
             else:
-                st.session_state.web_used = st.session_state.get("web_used", 0) + 1
-                try:
-                    with st.spinner(ui["web_searching"]):
-                        found = search_official_web(original, language)
+                if found is None and not limited:
+                    found = WebAnswer(label="unconfirmed", answer="")
+                if found is not None:
                     last["searched"] = True
                     st.session_state.chat_messages.append({
                         "role": "assistant", "content": found.answer, "citations": [], "notice": "",
                         "web_label": found.label, "web_backed": found.backed, "web_total": found.total,
                         "web_en": found.answer_en, "web_translated": found.translated,
+                        "web_collected": found.collected_on,
                         "web_sources": [{"domain": s.domain, "url": s.url} for s in found.sources],
                     })
                     st.rerun()
-                except Exception:  # provider/network problem: never show a stack trace to a citizen
-                    logging.getLogger(__name__).exception("web tier failed")
-                    st.error(ui["web_failed"])
 
     # ---- voice: free browser speech by default, optional Gemini speech when a key is set ----
     last_answer = next((clean_answer(m["content"]) for m in reversed(st.session_state.chat_messages) if m["role"] == "assistant"), "")
@@ -661,9 +698,14 @@ with ask:
                 except (SpeechUnavailableError, ValueError):
                     st.error("Speech service is temporarily unavailable." if language == Language.en else "वाक् सेवा अस्थायी रूप से उपलब्ध नहीं है।")
 
+    if st.session_state.pop("masked_notice", False):
+        st.warning(ui["redacted"])
+
     question = st.chat_input(ui["placeholder"], max_chars=1000) or st.session_state.pop("queued_question", None)
     if question:
-        question = question.strip()[:1000]
+        question, was_masked = redact(question.strip()[:1000])
+        if was_masked:
+            st.session_state.masked_notice = True
     if question and len(question) >= 2:
         history = [ChatMessage(role=item["role"], content=item["content"][:2000]) for item in st.session_state.chat_messages[-6:]]
         st.session_state.chat_messages.append({"role": "user", "content": question})
@@ -673,7 +715,11 @@ with ask:
             with st.spinner(ui["thinking"]):
                 notice = ""
                 response = None
-                if ai_on and not (session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()):
+                first = len(st.session_state.chat_messages) == 1 and not st.session_state.chat_profile
+                cached = answer_cache.get(question, language) if ai_on and first else None
+                if cached is not None:
+                    response = cached
+                elif ai_on and not (session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()):
                     notice = ui["limit"]
                 elif ai_on:
                     st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
@@ -686,6 +732,8 @@ with ask:
                         )
                         st.session_state.chat_profile = response.profile.model_dump(exclude_none=True)
                         st.session_state.chat_results = [result.model_dump(mode="json") for result in response.screening_results]
+                        if first:
+                            answer_cache.put(question, language, response)
                     except ChatUnavailableError:
                         notice = ui["ai_failed"]
                     except Exception:  # unexpected provider/network problem: never show a stack trace to a citizen

@@ -13,6 +13,7 @@ from google.genai import types as genai_types
 
 from app.chat_service import ChatUnavailableError, _gemini_client, _gemini_generate
 from app.models import LocalizedText, Scheme, SchemeStatus, SourceReference
+from app.web_tier import numbers_preserved
 
 from .sources import Page, is_allowed
 
@@ -91,6 +92,39 @@ def find_duplicate(scheme: Scheme, existing: list[Scheme]) -> str | None:
 
 def _authority(url: str) -> str:
     return (urlparse(url).hostname or "official website").removeprefix("www.")
+
+
+HINDI_PROMPT = (
+    "Translate each string in the JSON array into simple, clear Hindi (Devanagari). Keep every number, amount, date and unit "
+    "exactly as written and keep scheme names recognisable. Return a JSON array of the same length, in the same order."
+)
+
+
+def add_hindi(scheme: Scheme, client: Any | None = None) -> int:
+    """Fill missing Hindi text as a machine draft. A translation that changes any number is not used.
+    Returns how many strings were translated."""
+    fields = [scheme.name, scheme.summary, *scheme.benefits, *scheme.required_documents]
+    api_client = client or _gemini_client()
+    try:
+        response = _gemini_generate(
+            api_client,
+            contents=json.dumps([f.en for f in fields], ensure_ascii=False),
+            config=genai_types.GenerateContentConfig(
+                system_instruction=HINDI_PROMPT, response_mime_type="application/json",
+                response_json_schema={"type": "array", "items": {"type": "string"}}, max_output_tokens=4000,
+            ),
+        )
+        translated = json.loads(response.text or "[]")
+    except Exception:  # translation is optional; the English draft is still useful
+        return 0
+    if not isinstance(translated, list) or len(translated) != len(fields):
+        return 0
+    used = 0
+    for target, hindi in zip(fields, translated):
+        if isinstance(hindi, str) and re.search(r"[\u0900-\u097F]", hindi) and numbers_preserved(target.en, hindi):
+            target.hi = hindi.strip()
+            used += 1
+    return used
 
 
 def draft_from_page(page: Page, client: Any | None = None, today: str | None = None) -> DraftResult:

@@ -84,6 +84,24 @@ $env:PYTHONPATH="backend"
 
 Safeguards: only `gov.in` and `nic.in` sites (change with `CRAWL_ALLOWED_DOMAINS`), `robots.txt` is obeyed, at most one request every 2 seconds per site, results are cached for 24 hours in `.crawl_cache/`, and a fact is kept only if the AI's quoted evidence appears word for word on the page. Drafts are always `needs_review`, carry no eligibility rules, and are marked as a possible duplicate when a similar scheme already exists. Pages that need JavaScript, and PDFs, are skipped with a message (PDF reading is not built yet).
 
+## Keeping the site dependable
+
+Run these from the project folder (first time: `.\.venv\Scripts\python.exe -m pip install -r requirements-crawler.txt`, then `$env:PYTHONPATH="backend"`).
+
+| Task | Command | How often |
+| --- | --- | --- |
+| Collect official pages for the "Search official government websites" button | `.\.venv\Scripts\python.exe -m crawler.index --render` (takes about 15 minutes) | weekly |
+| Check whether the pages behind each scheme changed or stopped loading | `.\.venv\Scripts\python.exe -m crawler.check_sources --render` | weekly |
+| After re-reading a changed page and fixing the scheme | `.\.venv\Scripts\python.exe -m crawler.check_sources --accept <url>` | when flagged |
+| Check and publish new scheme drafts (your computer only) | `.\.venv\Scripts\python.exe -m streamlit run review_app.py --server.port 8502 --server.address localhost` | as needed |
+
+- The starting pages are listed in `data/sources/crawl_seeds.txt`. The collected text goes to `data/index/pages.jsonl`, which is not in git: run the indexer on whichever computer or server runs the site. Without it the button falls back to Google search through Gemini, which needs a key with search quota.
+- Merit, selection and beneficiary lists are skipped because they name private people.
+- Scanned PDFs are skipped by default. `--ocr` tries to read them with Gemini, but Gemini often refuses to copy government documents word for word.
+- Scheme cards warn visitors when a source page has changed or has not been re-checked for 90 days (`STALE_AFTER_DAYS`).
+- Common first questions are answered from memory for 6 hours (`AI_CACHE_HOURS`). Aadhaar, PAN, phone and account numbers and email addresses typed into the chat are masked before anything is stored or sent.
+- Eligibility rules are only ever written and approved by a person.
+
 ## Run the Streamlit app
 
 ```bash

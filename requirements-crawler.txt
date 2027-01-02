@@ -1,0 +1,5 @@
+# Extra packages for the crawler (not needed to run the website)
+-r requirements.txt
+httpx>=0.28
+pypdf>=5.0
+truststore>=0.10

@@ -24,6 +24,7 @@ from .models import (
     Scheme,
     SourceReference,
 )
+from .privacy import redact
 from .repository import load_schemes
 from .services import evaluate_scheme
 
@@ -348,6 +349,9 @@ def answer_catalog_question(
     profile: ApplicantProfile | None = None,
     language: Language = Language.en,
 ) -> ChatResponse:
+    # never send ID or phone numbers to the AI provider
+    question = redact(question)[0]
+    history = [item.model_copy(update={"content": redact(item.content)[0]}) for item in history or []]
     catalog = schemes if schemes is not None else load_schemes()
     selected_provider = (provider or os.getenv("LLM_PROVIDER", "gemini")).lower()
     if selected_provider == "gemini":

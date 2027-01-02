@@ -22,6 +22,7 @@ from google.genai import types as genai_types
 
 from .chat_service import ChatUnavailableError, _gemini_client, _gemini_generate
 from .models import Language
+from .privacy import redact
 
 # A page counts as official only if its host is, or ends with, one of these.
 OFFICIAL_SUFFIXES = (".gov.in", ".nic.in", ".india.gov.in")
@@ -86,6 +87,7 @@ class WebAnswer:
     backed: int = 0                 # statements backed by an official page
     total: int = 0                  # statements in the answer
     searches: list[str] = field(default_factory=list)
+    collected_on: str = ""          # set for answers from pages collected earlier (page_search.py)
 
 
 def is_official_domain(host: str) -> bool:
@@ -186,6 +188,7 @@ def search_official_web(question: str, language: Language = Language.en, client:
     if client is None and not os.getenv("GEMINI_API_KEY"):
         raise ChatUnavailableError("Gemini is not configured")
     api_client = client or _gemini_client()
+    question = redact(question)[0]
     try:
         response = _gemini_generate(
             api_client,

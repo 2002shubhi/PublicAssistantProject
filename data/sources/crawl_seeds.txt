@@ -1,0 +1,27 @@
+# Official starting pages the indexer crawls (one per line). Only gov.in / nic.in addresses are fetched.
+# Rajasthan portals and departments
+https://jankalyan.rajasthan.gov.in/
+https://jansoochna.rajasthan.gov.in/
+https://sje.rajasthan.gov.in/
+https://rajkisan.rajasthan.gov.in/
+https://ssp.rajasthan.gov.in/
+https://sampark.rajasthan.gov.in/
+https://food.rajasthan.gov.in/
+https://wcd.rajasthan.gov.in/
+https://labour.rajasthan.gov.in/
+https://hte.rajasthan.gov.in/
+https://rajasthan.gov.in/
+https://emitra.rajasthan.gov.in/
+https://agriculture.rajasthan.gov.in/
+https://rajshaladarpan.nic.in/
+# Central schemes used by people in Rajasthan
+https://pmuy.gov.in/
+https://pmkisan.gov.in/
+https://nsap.nic.in/
+https://nfsa.gov.in/
+https://pmayg.nic.in/
+https://www.jansuraksha.gov.in/
+https://scholarships.gov.in/
+https://beneficiary.nha.gov.in/
+https://nhm.gov.in/
+https://tbcindia.mohfw.gov.in/

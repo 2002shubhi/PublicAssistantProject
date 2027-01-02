@@ -1,0 +1,123 @@
+{
+  "https://chiranjeevi.rajasthan.gov.in/": {
+    "status": "unreachable",
+    "error": "Could not read robots.txt for chiranjeevi.rajasthan.gov.in (ConnectError); not crawling.",
+    "checked_at": "2027-01-02"
+  },
+  "https://financialservices.gov.in/pmjjby": {
+    "status": "ok",
+    "baseline_hash": "874fe9edd1b750079527d29dfd65e2fda1bc53396685eb83c8a986e795ef4c4d",
+    "latest_hash": "874fe9edd1b750079527d29dfd65e2fda1bc53396685eb83c8a986e795ef4c4d",
+    "checked_at": "2027-01-02"
+  },
+  "https://financialservices.gov.in/pmsby": {
+    "status": "ok",
+    "baseline_hash": "6145519a7080caa65b0241ff94a6657c62fab7c63b41f570f4b96e9cd3569dc9",
+    "latest_hash": "6145519a7080caa65b0241ff94a6657c62fab7c63b41f570f4b96e9cd3569dc9",
+    "checked_at": "2027-01-02"
+  },
+  "https://industries.rajasthan.gov.in/press-release/945/5/247799": {
+    "status": "ok",
+    "baseline_hash": "48c1ce22ab11634e199e70149362f0b1fb51dab8088d402a634a11b59ece443d",
+    "latest_hash": "48c1ce22ab11634e199e70149362f0b1fb51dab8088d402a634a11b59ece443d",
+    "checked_at": "2027-01-02"
+  },
+  "https://jansoochna.rajasthan.gov.in/": {
+    "status": "ok",
+    "baseline_hash": "941440ef36f8d8e9f6231ffa90644ca8cbfe31b60c4584a8acf157ce3a211a89",
+    "latest_hash": "941440ef36f8d8e9f6231ffa90644ca8cbfe31b60c4584a8acf157ce3a211a89",
+    "checked_at": "2027-01-02"
+  },
+  "https://nhm.gov.in/": {
+    "status": "ok",
+    "baseline_hash": "ab2067721397871f48f9cef387c6ce9aa5ac633ad6fec3b47def52170ac23a2e",
+    "latest_hash": "ab2067721397871f48f9cef387c6ce9aa5ac633ad6fec3b47def52170ac23a2e",
+    "checked_at": "2027-01-02"
+  },
+  "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf": {
+    "status": "ok",
+    "baseline_hash": "c1005a8a37c8eb8e70e73df5f4eb491ecc9ebee911750b65c7c957cc4f4a7430",
+    "latest_hash": "c1005a8a37c8eb8e70e73df5f4eb491ecc9ebee911750b65c7c957cc4f4a7430",
+    "checked_at": "2027-01-02"
+  },
+  "https://pmuy.gov.in/": {
+    "status": "ok",
+    "baseline_hash": "b4c85ff4d86989980f06f3bed48b6e3c870a70d901dbbd7c35266991e036f969",
+    "latest_hash": "b4c85ff4d86989980f06f3bed48b6e3c870a70d901dbbd7c35266991e036f969",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/Implement.html": {
+    "status": "ok",
+    "baseline_hash": "faf2fc3636b8b0b3f934c1f22e321576f8a1ea6804a4c7a49067aa4d6ec68e86",
+    "latest_hash": "faf2fc3636b8b0b3f934c1f22e321576f8a1ea6804a4c7a49067aa4d6ec68e86",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/digi.html": {
+    "status": "unreachable",
+    "error": "Could not fetch https://rajkisan.rajasthan.gov.in/WebsiteNew/digi.html (RemoteProtocolError).",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/dripirrigation.html": {
+    "status": "ok",
+    "baseline_hash": "19b6f3a55bbf3e0c3824a1cddca121a2b418b230813a7e0793f4a2c86045ccf6",
+    "latest_hash": "19b6f3a55bbf3e0c3824a1cddca121a2b418b230813a7e0793f4a2c86045ccf6",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/farmpound.html": {
+    "status": "ok",
+    "baseline_hash": "dcaafc05fe80995546d26afc7c6cf7b18bc4c74ff90ff04ca5432f864bfd102f",
+    "latest_hash": "dcaafc05fe80995546d26afc7c6cf7b18bc4c74ff90ff04ca5432f864bfd102f",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/fieldfencing.html": {
+    "status": "ok",
+    "baseline_hash": "cf1ec4621f1c69e77ba2e23588c7aa0f5700c9fe83014bb408558cdce4f26839",
+    "latest_hash": "cf1ec4621f1c69e77ba2e23588c7aa0f5700c9fe83014bb408558cdce4f26839",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/pipeline.html": {
+    "status": "ok",
+    "baseline_hash": "93d8df60531f09ddf2305f0764f41caa0b129e3e6dc96a2b3128c8d4576e69db",
+    "latest_hash": "93d8df60531f09ddf2305f0764f41caa0b129e3e6dc96a2b3128c8d4576e69db",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/solarpumpset.html": {
+    "status": "ok",
+    "baseline_hash": "27cba0194d75359cb04a225ee78e507b6dd6b63fc248c158b4549b31a183a2ca",
+    "latest_hash": "27cba0194d75359cb04a225ee78e507b6dd6b63fc248c158b4549b31a183a2ca",
+    "checked_at": "2027-01-02"
+  },
+  "https://rajkisan.rajasthan.gov.in/WebsiteNew/sprinklerandraingun.html": {
+    "status": "ok",
+    "baseline_hash": "ab4f4c678558e2c8ad2efcfe25ff7e192a04b0c81a3730487786d1051b6a22e2",
+    "latest_hash": "ab4f4c678558e2c8ad2efcfe25ff7e192a04b0c81a3730487786d1051b6a22e2",
+    "checked_at": "2027-01-02"
+  },
+  "https://ssp.rajasthan.gov.in/": {
+    "status": "ok",
+    "baseline_hash": "6314e9dc72c1496527559765bc81e37168854fe8949dc481289eb151cbab507d",
+    "latest_hash": "6314e9dc72c1496527559765bc81e37168854fe8949dc481289eb151cbab507d",
+    "checked_at": "2027-01-02"
+  },
+  "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf": {
+    "status": "ok",
+    "baseline_hash": "917a7841e08e2c3e22730038c112a3992bbb828058f96df33b6e4e2ab841ab98",
+    "latest_hash": "917a7841e08e2c3e22730038c112a3992bbb828058f96df33b6e4e2ab841ab98",
+    "checked_at": "2027-01-02"
+  },
+  "https://www.mohua.gov.in/static/uploads/2026/07/12faf90fb59f6a4252ee02dd5f600bb9.pdf": {
+    "status": "unreachable",
+    "error": "https://www.mohua.gov.in/static/uploads/2026/07/12faf90fb59f6a4252ee02dd5f600bb9.pdf returned HTTP 403.",
+    "checked_at": "2027-01-02"
+  },
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200795&lang=1&reg=3": {
+    "status": "unreachable",
+    "error": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200795&lang=1&reg=3 returned HTTP 403.",
+    "checked_at": "2027-01-02"
+  },
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237740&lang=1&reg=3": {
+    "status": "unreachable",
+    "error": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237740&lang=1&reg=3 returned HTTP 403.",
+    "checked_at": "2027-01-02"
+  }
+}
