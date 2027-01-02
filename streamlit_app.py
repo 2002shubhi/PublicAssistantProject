@@ -36,7 +36,16 @@ UI = {
         "language": "Language", "title": "Find health, agriculture, and social schemes worth checking",
         "hero": "Ask in Hindi or English, by voice or typing. Or answer a few questions to see which schemes may apply to you.",
         "ask_tab": "Ask", "welcome": "Namaste! Ask me about Rajasthan and central schemes: who can get them, what you receive, and what to carry. Tap a question below, speak, or type your own.",
-        "try_asking": "Try asking:", "examples": ["My pension has stopped. Where do I complain?", "How do I get a Jan Aadhaar card?", "What documents do I need for Palanhar?", "What documents do I need for PM-KISAN?"],
+        "try_asking": "Try asking:", "examples": [
+            ("👵 Old age pension", "How do I get the old age pension?"),
+            ("🍚 Ration card", "How do I get a ration card?"),
+            ("🌾 Money for farmers", "What documents do I need for PM-KISAN?"),
+            ("🏥 Free treatment", "How do I get the Ayushman health insurance card?"),
+            ("🪪 Jan Aadhaar card", "How do I get a Jan Aadhaar card?"),
+            ("👶 Birth certificate", "How do I get a birth certificate?"),
+            ("🛵 Driving licence", "How do I get a learner driving licence?"),
+            ("📢 Make a complaint", "My pension has stopped. Where do I complain?"),
+        ],
         "voice_more": "More voice options (Gemini)", "mic_tip": "Tap the microphone, speak, check the words in the box below, then press Enter.",
         "sum_match": "May apply", "sum_more": "Need more answers", "sum_no": "Likely not",
         "results_hint": "Results are below. Open a card to see what to carry and the official link.",
@@ -72,7 +81,9 @@ UI = {
         "web_help": "Official places to ask: rajasthan.gov.in, myscheme.gov.in, your nearest e-Mitra counter.",
         "web_english_note": "This is the English text from the official pages. A Hindi translation could not be checked safely.",
         "web_english_original": "English text checked against the official pages",
-        "about_tab": "About", "report": "Report wrong or outdated information",
+        "about_tab": "About", "ask_here": "Ask your question", "tap_picture": "Or tap one",
+        "new_question": "Ask a new question", "earlier": "Show earlier questions", "where_from": "Where this is from",
+        "call_help": "📞 Call 181: government help line", "safe_line": "🔒 Never say or type your Aadhaar or bank number.", "report": "Report wrong or outdated information",
         "report_missing": "To report a problem, contact the person who shared this site with you.",
         "limit": "The AI chat limit for now has been reached, so this answer comes straight from the reviewed catalog.",
         "about_text": (
@@ -94,7 +105,16 @@ UI = {
         "language": "भाषा", "title": "स्वास्थ्य, कृषि और सामाजिक योजनाएँ खोजें",
         "hero": "हिंदी या अंग्रेज़ी में, बोलकर या लिखकर पूछें। या कुछ सवालों के जवाब दें और देखें कि कौन-सी योजनाएँ आपके लिए लागू हो सकती हैं।",
         "ask_tab": "पूछें", "welcome": "नमस्ते! राजस्थान और केंद्र की योजनाओं के बारे में पूछें: किसे मिलती हैं, क्या मिलता है और साथ क्या ले जाना है। नीचे कोई सवाल दबाएँ, बोलें या अपना सवाल लिखें।",
-        "try_asking": "ये पूछकर देखें:", "examples": ["मेरी पेंशन बंद हो गई है। शिकायत कहाँ करें?", "जन आधार कार्ड कैसे बनवाएँ?", "पालनहार के लिए कौन से दस्तावेज़ चाहिए?", "पीएम किसान के लिए कौन से दस्तावेज चाहिए?"],
+        "try_asking": "ये पूछकर देखें:", "examples": [
+            ("👵 बुढ़ापा पेंशन", "वृद्धावस्था पेंशन कैसे मिलेगी?"),
+            ("🍚 राशन कार्ड", "राशन कार्ड कैसे बनवाएँ?"),
+            ("🌾 किसान को पैसा", "पीएम किसान के लिए कौन से दस्तावेज चाहिए?"),
+            ("🏥 मुफ़्त इलाज", "आयुष्मान स्वास्थ्य बीमा कार्ड कैसे बनवाएँ?"),
+            ("🪪 जन आधार कार्ड", "जन आधार कार्ड कैसे बनवाएँ?"),
+            ("👶 जन्म प्रमाण पत्र", "जन्म प्रमाण पत्र कैसे बनवाएँ?"),
+            ("🛵 ड्राइविंग लाइसेंस", "लर्नर ड्राइविंग लाइसेंस कैसे बनवाएँ?"),
+            ("📢 शिकायत करें", "मेरी पेंशन बंद हो गई है। शिकायत कहाँ करें?"),
+        ],
         "voice_more": "और आवाज़ विकल्प (Gemini)", "mic_tip": "माइक्रोफ़ोन दबाएँ, बोलें, नीचे बॉक्स में शब्द जाँचें, फिर Enter दबाएँ।",
         "sum_match": "लागू हो सकती हैं", "sum_more": "और जानकारी चाहिए", "sum_no": "संभवतः नहीं",
         "results_hint": "नतीजे नीचे हैं। साथ क्या ले जाना है और आधिकारिक लिंक देखने के लिए कार्ड खोलें।",
@@ -130,7 +150,9 @@ UI = {
         "web_help": "पूछने की आधिकारिक जगहें: rajasthan.gov.in, myscheme.gov.in, आपका नज़दीकी ई-मित्र काउंटर।",
         "web_english_note": "यह सरकारी पेजों का अंग्रेज़ी पाठ है। हिंदी अनुवाद सुरक्षित रूप से जाँचा नहीं जा सका।",
         "web_english_original": "सरकारी पेजों से जाँचा गया अंग्रेज़ी पाठ",
-        "about_tab": "जानकारी", "report": "गलत या पुरानी जानकारी बताएँ",
+        "about_tab": "जानकारी", "ask_here": "अपना सवाल पूछें", "tap_picture": "या एक दबाएँ",
+        "new_question": "नया सवाल पूछें", "earlier": "पिछले सवाल देखें", "where_from": "यह जानकारी कहाँ से है",
+        "call_help": "📞 181 पर फ़ोन करें: सरकारी हेल्पलाइन", "safe_line": "🔒 अपना आधार या बैंक नंबर कभी न बोलें, न लिखें।", "report": "गलत या पुरानी जानकारी बताएँ",
         "report_missing": "कोई समस्या बताने के लिए उस व्यक्ति से संपर्क करें जिसने आपको यह साइट भेजी है।",
         "limit": "फ़िलहाल AI चैट की सीमा पूरी हो गई है, इसलिए यह उत्तर सीधे समीक्षित सूची से है।",
         "about_text": (
@@ -224,6 +246,29 @@ CUSTOM_CSS = """
   [class*="st-key-example_"] button:hover { background: var(--teal-tint); border-color: var(--teal-dark); }
   .stButton > button[kind="primary"], .stFormSubmitButton > button[kind="primaryFormSubmit"] { background: var(--teal); border-color: var(--teal); }
 
+
+  /* large, plain and touch friendly: for older people and people who read little */
+  html { font-size: 19px; }
+  .stButton > button, .stLinkButton a { min-height: 58px; }
+  [class*="st-key-example_"] button { justify-content: center; border-width: 2px; min-height: 68px; border-radius: 18px; }
+  [class*="st-key-example_"] button p { font-size: 1.2rem; font-weight: 700; }
+  .st-key-askbox { background: #fff; border: 2px solid var(--teal); border-radius: 20px; padding: .9rem 1rem; }
+  .st-key-askbox [data-testid="stChatInput"] { border: 2px solid var(--teal); }
+  [data-testid="stChatMessage"] p, [data-testid="stChatMessage"] li { font-size: 1.1rem; line-height: 1.65; }
+
+  .st-key-pictures [data-testid="stHorizontalBlock"] { flex-wrap: nowrap; gap: .6rem; }
+  .st-key-pictures [data-testid="stColumn"] { min-width: 0; flex: 1 1 0; }
+
+  /* the four pages as big buttons in one bar */
+  [class*="st-key-nav_"], [class*="st-key-nav_"] [data-testid="stRadio"], [class*="st-key-nav_"] [data-testid="stRadio"] > div { width: 100% !important; }
+  [class*="st-key-nav_"] [role="radiogroup"] { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 6px; gap: 6px; width: 100%; }
+  [class*="st-key-nav_"] [role="radiogroup"] label { flex: 1 1 0; justify-content: center; margin: 0; padding: .55rem .3rem; border-radius: 11px; cursor: pointer; }
+  [class*="st-key-nav_"] [role="radiogroup"] label > div:first-child { display: none; }
+  [class*="st-key-nav_"] [role="radiogroup"] label p { font-weight: 700; text-align: center; }
+  [class*="st-key-nav_"] [role="radiogroup"] label:has(input:checked) { background: var(--teal); }
+  [class*="st-key-nav_"] [role="radiogroup"] label:has(input:checked) * { color: #fff !important; }
+  [class*="st-key-nav_"] [data-testid="stWidgetLabel"] { display: none; }
+
   @media (max-width: 640px) {
     .hero { display: none; }
     .block-container { padding: .5rem .6rem 6rem; }
@@ -233,6 +278,12 @@ CUSTOM_CSS = """
     .stTabs [data-baseweb="tab"] { padding: .55rem .15rem; }
     .stTabs [data-baseweb="tab"] p { font-size: .9rem; }
     h2, h3 { font-size: 1.25rem !important; }
+    .st-key-hero h3 { display: none; }
+    .st-key-hero h1 { font-size: 1.35rem !important; }
+    [class*="st-key-nav_"] [role="radiogroup"] { gap: 2px; padding: 4px; }
+    [class*="st-key-nav_"] [role="radiogroup"] label { padding: .4rem .1rem; min-width: 0; }
+    [class*="st-key-nav_"] [role="radiogroup"] label p { font-size: .72rem; line-height: 1.5; overflow-wrap: normal; word-break: keep-all; }
+    .st-key-askbox h4 { font-size: 1.15rem !important; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -276,6 +327,15 @@ def choose(label: str, options: list[str], key: str | None = None) -> str:
 def optional_bool(label: str, key: str) -> bool | None:
     answer = choose(label, ["Unknown / skip", "Yes", "No"], key=key)
     return {"Yes": True, "No": False}.get(answer)
+
+
+KEPT_ANSWERS = (
+    "resident_state age gender is_farmer land cultivable_land pmkisan_exclusion irrigation agricultural_land_hectares "
+    "irrigated_land_hectares farm_pond_capacity_m3 fencing_group_farmers fencing_group_land_hectares diggi_capacity_litres "
+    "canal_area required_micro_irrigation sprinkler_prior tractor_driven tractor_registered machinery_prior agri_electricity "
+    "notified_crop notified_area deadline pregnant lactating disability widowed tb_notified tb_treatment household_lpg "
+    "poor_household participating_account street_vendor vendor_document catalog_search"
+).split()
 
 
 def build_profile(category: str, ui: dict) -> ApplicantProfile:
@@ -474,6 +534,90 @@ def show_result(result) -> None:
                 st.markdown(f"- [{source.title}]({source.url}) — {source.authority}; read {source.retrieved_at}")
 
 
+def search_official(last: dict) -> None:
+    """Look at saved official pages, then official websites, and add what is found under the latest answer."""
+    last["searched"] = True  # set first, so a failed search is not repeated on every rerun
+    messages = st.session_state.chat_messages
+    original = next((m["content"] for m in reversed(messages[:-1]) if m["role"] == "user"), "")
+    found, limited = None, False
+    try:
+        with st.spinner(ui["web_searching"]):
+            # pages we already collected: instant, and the AI part is optional and counted like chat
+            use_ai = llm_configured() and session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()
+            if use_ai:
+                st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
+            found = answer_from_pages(original, language, use_ai=use_ai)
+            if (found is None or found.label == "unconfirmed") and os.getenv("GEMINI_API_KEY"):
+                if not (web_session_allows(st.session_state.get("web_used", 0)) and WEB_DAILY.try_use()):
+                    limited = True
+                    st.warning(ui["web_limit"])
+                else:
+                    st.session_state.web_used = st.session_state.get("web_used", 0) + 1
+                    try:
+                        found = search_official_web(original, language)
+                    except Exception:
+                        if found is None:
+                            raise
+                        logging.getLogger(__name__).warning("live search unavailable; showing related pages")
+    except Exception:  # provider/network problem: never show a stack trace to a citizen
+        logging.getLogger(__name__).exception("web tier failed")
+        st.error(ui["web_failed"])
+        return
+    if found is None and not limited:
+        found = WebAnswer(label="unconfirmed", answer="")
+    if found is not None:
+        messages.append({
+            "role": "assistant", "content": found.answer, "citations": [], "notice": "",
+            "web_label": found.label, "web_backed": found.backed, "web_total": found.total,
+            "web_en": found.answer_en, "web_translated": found.translated,
+            "web_collected": found.collected_on,
+            "web_suggestions": found.search_suggestions,
+            "web_sources": [{"domain": s.domain, "url": s.url} for s in found.sources],
+        })
+        st.rerun()
+
+
+def show_message(message: dict) -> None:
+    with st.chat_message(message["role"]):
+        st.markdown(clean_answer(message["content"]))
+        if message.get("web_suggestions"):
+            # directly under the answer, as Google's terms ask; links open in a new tab because Google refuses frames
+            components.html(f'<base target="_blank">{message["web_suggestions"]}', height=70, scrolling=True)
+        label = message.get("web_label")
+        if label:
+            box = st.warning if label != "unconfirmed" else st.info
+            box(ui[f"web_label_{label}"])
+            if label == "unconfirmed":
+                st.caption(ui["web_help"])
+        if message.get("notice"):
+            st.caption(message["notice"])
+        if label and label != "unconfirmed":
+            if language == Language.hi and not message.get("web_translated"):
+                st.caption(ui["web_english_note"])
+            elif message.get("web_translated"):
+                with st.expander(ui["web_english_original"]):
+                    st.markdown(message["web_en"])
+        links = [f"- [{source['domain']}]({source['url']})" for source in message.get("web_sources") or []]
+        links += [f"- [{c['title']}]({c['url']}) — {c['authority']}; read {c['retrieved_at']}" for c in message.get("citations", [])]
+        if links and label == "unconfirmed":
+            st.markdown(f"**{ui['web_links']}**\n" + "\n".join(links))
+        elif links:
+            with st.expander(f"🔗 {ui['where_from']}"):
+                if message.get("web_total"):
+                    st.caption(ui["web_backed"].format(b=message["web_backed"], t=message["web_total"]))
+                if message.get("web_collected"):
+                    st.caption(ui["collected"].format(d=message["web_collected"]))
+                st.markdown("\n".join(links))
+
+
+def show_turn(turn: list) -> None:
+    """One question with its answers. A "not in our catalog" reply is dropped once the search has added something."""
+    for index, message in enumerate(turn):
+        if message.get("no_match") and index + 1 < len(turn):
+            continue
+        show_message(message)
+
+
 st.set_page_config(page_title="Rajasthan Assistant Nerd", page_icon="🧭", layout="wide", initial_sidebar_state="collapsed")
 st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 # Language choice sits in the main page (the sidebar is hidden on phones)
@@ -486,9 +630,6 @@ with st.container(key="hero"):
     ui = UI[language]
     st.title("Rajasthan Assistant Nerd")
     st.subheader(ui["title"])
-    st.markdown(f'<p class="hero">{ui["hero"]}</p>', unsafe_allow_html=True)
-st.markdown(f'<div class="notice" role="note">{ui["notice"]}</div>', unsafe_allow_html=True)
-
 try:
     schemes = load_schemes()
 except Exception:  # missing/invalid data files: say so plainly instead of a stack trace
@@ -508,8 +649,15 @@ if shared:
     st.stop()
 AREA_LABELS = lambda c: {"All": "सभी", "Health": "स्वास्थ्य", "Agriculture": "कृषि", "Social": "सामाजिक"}[c] if language == Language.hi else c  # noqa: E731
 
-ask, screening, catalog, about = st.tabs([f"💬 {ui['ask_tab']}", f"📝 {ui['guided']}", f"📚 {ui['catalog']}", f"ℹ️ {ui['about_tab']}"])
-with screening:
+PAGES = {"ask": f"💬 {ui['ask_tab']}", "check": f"📝 {ui['guided']}", "schemes": f"📚 {ui['catalog']}", "about": f"ℹ️ {ui['about_tab']}"}
+# answers typed on another page are kept although its boxes are not drawn now
+for key in KEPT_ANSWERS:
+    if key in st.session_state:
+        st.session_state[key] = st.session_state[key]
+current = st.session_state.get("page", "ask")
+page = st.radio("page", list(PAGES), index=list(PAGES).index(current), format_func=PAGES.get, horizontal=True, key=f"nav_{language.value}")
+st.session_state.page = page
+if page == "check":
     category = st.radio(ui["area"], ["All", "Health", "Agriculture", "Social"], horizontal=True, format_func=AREA_LABELS, key="area_screening")
     category_value = None if category == "All" else category.lower()
     visible_schemes = [scheme for scheme in schemes if category_value is None or scheme.category == category_value]
@@ -564,7 +712,7 @@ with screening:
             for result in grouped[relevance]:
                 show_result(result)
 
-with catalog:
+if page == "schemes":
     area = st.radio(ui["area"], ["All", "Health", "Agriculture", "Social"], horizontal=True, format_func=AREA_LABELS, key="area_catalog")
     needle = st.text_input(ui["search_schemes"], key="catalog_search").strip().lower()
     listed = [
@@ -578,134 +726,132 @@ with catalog:
     if not listed:
         st.info(ui["no_results"])
 
-with about:
+if page == "about":
     st.markdown(ui["about_text"])
     if report_link():
         st.link_button(ui["report"], report_link())
     else:
         st.caption(ui["report_missing"])
 
-with ask:
-    st.caption(ui["chat_help"])
+if page == "ask":
     ai_on = llm_configured()
-    if not ai_on:
-        st.info(ui["no_key"])
     for key, default in (("chat_messages", []), ("chat_profile", {}), ("chat_results", [])):
         if key not in st.session_state:
             st.session_state[key] = default
-    if st.session_state.chat_messages or st.session_state.chat_profile:
-        if st.button(f"🗑 {ui['clear']}"):
+
+    # ---- 1. asking comes first: type, or press the microphone ----
+    with st.container(key="askbox"):
+        st.markdown(f"#### {ui['ask_here']}")
+        typed = st.chat_input(ui["placeholder"], max_chars=1000)  # inside a container it stays here, not at the page bottom
+        last_answer = next((clean_answer(m["content"]) for m in reversed(st.session_state.chat_messages) if m["role"] == "assistant"), "")
+        render_voice_bar(language.value, last_answer)
+        st.caption(ui["safe_line"])
+    if st.session_state.pop("masked_notice", False):
+        st.warning(ui["redacted"])
+
+    # ---- 2. answer a new question ----
+    question = typed or st.session_state.pop("queued_question", None)
+    if question:
+        question, was_masked = redact(question.strip()[:1000])
+        if was_masked:
+            st.session_state.masked_notice = True
+    if question and len(question) >= 2:
+        history = [ChatMessage(role=item["role"], content=item["content"][:2000]) for item in st.session_state.chat_messages[-6:]]
+        first = not st.session_state.chat_messages and not st.session_state.chat_profile
+        st.session_state.chat_messages.append({"role": "user", "content": question})
+        with st.spinner(ui["thinking"]):
+            notice = ""
+            response = None
+            cached = answer_cache.get(question, language) if ai_on and first else None
+            if cached is not None:
+                response = cached
+            elif ai_on and not (session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()):
+                notice = ui["limit"]
+            elif ai_on:
+                st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
+                try:
+                    response = answer_catalog_question(
+                        question,
+                        history,
+                        profile=ApplicantProfile(**st.session_state.chat_profile),
+                        language=language,
+                    )
+                    st.session_state.chat_profile = response.profile.model_dump(exclude_none=True)
+                    st.session_state.chat_results = [result.model_dump(mode="json") for result in response.screening_results]
+                    if first:
+                        answer_cache.put(question, language, response)
+                except ChatUnavailableError:
+                    notice = ui["ai_failed"]
+                except Exception:  # unexpected provider/network problem: never show a stack trace to a citizen
+                    logging.getLogger(__name__).exception("chat failed")
+                    notice = ui["ai_failed"]
+            if response is None:
+                response = answer_offline(question, language)
+        citations = [citation.model_dump() for citation in response.citations]
+        st.session_state.chat_messages.append(
+            {"role": "assistant", "content": response.answer, "citations": citations, "notice": notice,
+             "no_match": not response.scheme_ids and not response.citations and not response.changed_fields}
+        )
+        st.rerun()  # redraw from saved history so the voice bar can read the newest answer
+
+    # ---- 3. unreviewed search of official websites: by itself when the catalog had no match, otherwise on request ----
+    messages = st.session_state.chat_messages
+    last = messages[-1] if messages else None
+    can_search = bool(
+        last and last["role"] == "assistant" and not last.get("web_label") and not last.get("searched")
+        and (load_index()[0] or (last.get("no_match") and os.getenv("GEMINI_API_KEY")))
+    )
+    if can_search and (last.get("no_match") or st.session_state.pop("search_now", False)):
+        search_official(last)
+
+    # ---- 4. newest question and answer directly under the box; older ones stay out of the way ----
+    turns = []
+    for message in messages:
+        if message["role"] == "user" or not turns:
+            turns.append([])
+        turns[-1].append(message)
+
+    if not turns:
+        st.markdown(f"#### {ui['tap_picture']}")
+        with st.container(key="pictures"):
+            for start in range(0, len(ui["examples"]), 2):  # row by row, so the order is the same on a phone
+                for column, index in zip(st.columns(2), (start, start + 1)):
+                    label, example = ui["examples"][index]
+                    if column.button(label, key=f"example_{index}", use_container_width=True):
+                        st.session_state.queued_question = example
+                        st.rerun()
+    else:
+        show_turn(turns[-1])
+        if can_search and not last.get("no_match"):
+            st.button(ui["web_button"], key=f"web_{len(messages)}", on_click=lambda: st.session_state.update(search_now=True),
+                      use_container_width=True)
+        if st.button(f"🔄 {ui['new_question']}", key="new_question", type="primary", use_container_width=True):
             st.session_state.chat_messages = []
             st.session_state.chat_profile = {}
             st.session_state.chat_results = []
             st.rerun()
-    if st.session_state.chat_profile:
-        st.write(f"**{t('What I understood')}**")
-        for field, value in list(st.session_state.chat_profile.items()):
-            left, right = st.columns([5, 1])
-            left.write(f"{field.replace('_', ' ')}: {value}")
-            if right.button(t("Remove"), key=f"remove_chat_{field}", help=f"Forget {field.replace('_', ' ')}"):
-                st.session_state.chat_profile.pop(field)
-                st.rerun()
-    if st.session_state.chat_results:
-        with st.expander(t("Current deterministic screening"), expanded=True):
+
+    st.link_button(ui["call_help"], "tel:181", use_container_width=True)
+
+    if st.session_state.chat_profile or st.session_state.chat_results:
+        with st.expander(t("What I understood")):
+            for field, value in list(st.session_state.chat_profile.items()):
+                left, right = st.columns([5, 1])
+                left.write(f"{field.replace('_', ' ')}: {value}")
+                if right.button(t("Remove"), key=f"remove_chat_{field}", help=f"Forget {field.replace('_', ' ')}"):
+                    st.session_state.chat_profile.pop(field)
+                    st.rerun()
             for result in st.session_state.chat_results[:4]:
                 st.markdown(f"**{result['scheme_name']}** — {result['decision'].replace('_', ' ')}")
                 if result["missing_fields"]:
                     st.caption(t("Still needed: ") + ", ".join(field.replace("_", " ") for field in result["missing_fields"]))
-    if not st.session_state.chat_messages:
-        with st.chat_message("assistant"):
-            st.markdown(ui["welcome"])
-        st.caption(ui["try_asking"])
-        for index, example in enumerate(ui["examples"]):
-            if st.button(example, key=f"example_{index}", use_container_width=True):
-                st.session_state.queued_question = example
-                st.rerun()
-    for message in st.session_state.chat_messages:
-        with st.chat_message(message["role"]):
-            st.markdown(clean_answer(message["content"]))
-            if message.get("web_suggestions"):
-                # directly under the answer, as Google's terms ask; links open in a new tab because Google refuses frames
-                components.html(f'<base target="_blank">{message["web_suggestions"]}', height=70, scrolling=True)
-            if message.get("web_label"):
-                box = st.warning if message["web_label"] != "unconfirmed" else st.info
-                box(ui[f"web_label_{message['web_label']}"])
-                if message["web_label"] == "unconfirmed":
-                    st.caption(ui["web_help"])
-            if message.get("notice"):
-                st.caption(message["notice"])
-            if message.get("web_label") and message["web_label"] != "unconfirmed":
-                if language == Language.hi and not message.get("web_translated"):
-                    st.caption(ui["web_english_note"])
-                elif message.get("web_translated"):
-                    with st.expander(ui["web_english_original"]):
-                        st.markdown(message["web_en"])
-            if message.get("web_total") and message.get("web_label") != "unconfirmed":
-                st.caption(ui["web_backed"].format(b=message["web_backed"], t=message["web_total"]))
-            if message.get("web_collected"):
-                st.caption(ui["collected"].format(d=message["web_collected"]))
-            if message.get("web_sources"):
-                st.markdown(f"**{ui['web_links' if message.get('web_label') == 'unconfirmed' else 'web_pages']}**")
-                for source in message["web_sources"]:
-                    st.markdown(f"- [{source['domain']}]({source['url']})")
-            for citation in message.get("citations", []):
-                st.markdown(f"- [{citation['title']}]({citation['url']}) — {citation['authority']}; read {citation['retrieved_at']}")
-
-    if st.session_state.chat_messages and report_link():
+    if len(turns) > 1 and st.toggle(ui["earlier"], key="show_earlier"):
+        for turn in reversed(turns[:-1]):
+            show_turn(turn)
+    if turns and report_link():
         st.caption(f"[{ui['report']}]({report_link()})")
 
-    # ---- tier 2: unreviewed live search of official websites, automatic when the catalog had no match, otherwise on request ----
-    messages = st.session_state.chat_messages
-    last = messages[-1] if messages else None
-    have_pages = bool(load_index()[0])
-    if (last and last["role"] == "assistant" and not last.get("web_label") and not last.get("searched")
-            and (have_pages or (last.get("no_match") and os.getenv("GEMINI_API_KEY")))):
-        if last.get("no_match") or st.button(ui["web_button"], key=f"web_{len(messages)}"):
-            last["searched"] = True  # set first, so a failed search is not repeated on every rerun
-            original = next((m["content"] for m in reversed(messages[:-1]) if m["role"] == "user"), "")
-            found, limited = None, False
-            try:
-                with st.spinner(ui["web_searching"]):
-                    # pages we already collected: instant, and the AI part is optional and counted like chat
-                    use_ai = llm_configured() and session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()
-                    if use_ai:
-                        st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
-                    found = answer_from_pages(original, language, use_ai=use_ai)
-                    if (found is None or found.label == "unconfirmed") and os.getenv("GEMINI_API_KEY"):
-                        if not (web_session_allows(st.session_state.get("web_used", 0)) and WEB_DAILY.try_use()):
-                            limited = True
-                            st.warning(ui["web_limit"])
-                        else:
-                            st.session_state.web_used = st.session_state.get("web_used", 0) + 1
-                            try:
-                                found = search_official_web(original, language)
-                            except Exception:
-                                if found is None:
-                                    raise
-                                logging.getLogger(__name__).warning("live search unavailable; showing related pages")
-            except Exception:  # provider/network problem: never show a stack trace to a citizen
-                logging.getLogger(__name__).exception("web tier failed")
-                st.error(ui["web_failed"])
-            else:
-                if found is None and not limited:
-                    found = WebAnswer(label="unconfirmed", answer="")
-                if found is not None:
-                    last["searched"] = True
-                    st.session_state.chat_messages.append({
-                        "role": "assistant", "content": found.answer, "citations": [], "notice": "",
-                        "web_label": found.label, "web_backed": found.backed, "web_total": found.total,
-                        "web_en": found.answer_en, "web_translated": found.translated,
-                        "web_collected": found.collected_on,
-                        "web_suggestions": found.search_suggestions,
-                        "web_sources": [{"domain": s.domain, "url": s.url} for s in found.sources],
-                    })
-                    st.rerun()
-
-    # ---- voice: free browser speech by default, optional Gemini speech when a key is set ----
-    last_answer = next((clean_answer(m["content"]) for m in reversed(st.session_state.chat_messages) if m["role"] == "assistant"), "")
-    st.markdown(f"**🎤 {ui['voice']}**")
-    st.caption(ui["mic_tip"])
-    render_voice_bar(language.value, last_answer)
+    # ---- optional Gemini speech, for browsers without built-in voice ----
     if os.getenv("GEMINI_API_KEY"):
         if st.toggle(ui["voice_more"], key="voice_more"):
             audio_value = st.audio_input(ui["audio"])
@@ -727,56 +873,6 @@ with ask:
                 except (SpeechUnavailableError, ValueError):
                     st.error("Speech service is temporarily unavailable." if language == Language.en else "वाक् सेवा अस्थायी रूप से उपलब्ध नहीं है।")
 
-    if st.session_state.pop("masked_notice", False):
-        st.warning(ui["redacted"])
-
-    question = st.chat_input(ui["placeholder"], max_chars=1000) or st.session_state.pop("queued_question", None)
-    if question:
-        question, was_masked = redact(question.strip()[:1000])
-        if was_masked:
-            st.session_state.masked_notice = True
-    if question and len(question) >= 2:
-        history = [ChatMessage(role=item["role"], content=item["content"][:2000]) for item in st.session_state.chat_messages[-6:]]
-        st.session_state.chat_messages.append({"role": "user", "content": question})
-        with st.chat_message("user"):
-            st.write(question)
-        with st.chat_message("assistant"):
-            with st.spinner(ui["thinking"]):
-                notice = ""
-                response = None
-                first = len(st.session_state.chat_messages) == 1 and not st.session_state.chat_profile
-                cached = answer_cache.get(question, language) if ai_on and first else None
-                if cached is not None:
-                    response = cached
-                elif ai_on and not (session_allows(st.session_state.get("ai_used", 0)) and DAILY.try_use()):
-                    notice = ui["limit"]
-                elif ai_on:
-                    st.session_state.ai_used = st.session_state.get("ai_used", 0) + 1
-                    try:
-                        response = answer_catalog_question(
-                            question,
-                            history,
-                            profile=ApplicantProfile(**st.session_state.chat_profile),
-                            language=language,
-                        )
-                        st.session_state.chat_profile = response.profile.model_dump(exclude_none=True)
-                        st.session_state.chat_results = [result.model_dump(mode="json") for result in response.screening_results]
-                        if first:
-                            answer_cache.put(question, language, response)
-                    except ChatUnavailableError:
-                        notice = ui["ai_failed"]
-                    except Exception:  # unexpected provider/network problem: never show a stack trace to a citizen
-                        logging.getLogger(__name__).exception("chat failed")
-                        notice = ui["ai_failed"]
-                if response is None:
-                    response = answer_offline(question, language)
-            citations = [citation.model_dump() for citation in response.citations]
-            st.session_state.chat_messages.append(
-                {"role": "assistant", "content": response.answer, "citations": citations, "notice": notice,
-                 "no_match": not response.scheme_ids and not response.citations and not response.changed_fields}
-            )
-        st.rerun()  # redraw from saved history so the voice bar can read the newest answer
-
+st.markdown(f'<div class="notice" role="note">{ui["notice"]}</div>', unsafe_allow_html=True)
 st.caption(ui["footer"])
-st.divider()
 st.caption(ui["stored"])

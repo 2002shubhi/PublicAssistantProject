@@ -6,8 +6,8 @@
   for local voices). A Hindi voice must exist on the device.
 - Works on http://localhost or https:// pages only (browser rule for microphone access).
 
-The recognised text is placed in the chat box so the user can read and correct it before
-pressing Enter. Nothing is sent to this app's server until then.
+The recognised text is placed in the chat box and sent after a moment, so that someone who reads little
+does not have to check it or find a button.
 """
 from __future__ import annotations
 
@@ -19,7 +19,9 @@ import streamlit.components.v1 as components
 _TEMPLATE = r"""
 <style>
   body { margin:0; font-family: "Source Sans", system-ui, sans-serif; color:#18221c; }
-  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:stretch; }
+  #mic { flex:1 1 100%; min-height:62px; font-size:1.25rem; }
+  #say, #stop { flex:1 1 40%; font-size:1.05rem; }
   button { font:inherit; font-weight:600; min-height:46px; padding:8px 18px; border-radius:999px; border:1.5px solid #0e6b5c;
            background:#fff; color:#18221c; cursor:pointer; }
   button.primary { background:#0e6b5c; color:#fff; }
@@ -63,6 +65,11 @@ _TEMPLATE = r"""
       setter.call(box, text);
       box.dispatchEvent(new window.parent.Event("input", { bubbles: true }));
       box.focus();
+      // send by itself: someone who reads little should not have to check text and find a button
+      setTimeout(() => {
+        const send = doc.querySelector('[data-testid="stChatInputSubmitButton"]');
+        if (send) send.click();
+      }, 900);
       return true;
     } catch (e) { return false; }
   }
@@ -149,7 +156,7 @@ _MESSAGES = {
         "stop": "Stop",
         "listening": "Stop listening",
         "speakNow": "Listening... speak now.",
-        "filled": "Done. Check the text in the chat box below, fix it if needed, then press Enter.",
+        "filled": "Got it. Looking for your answer...",
         "copyManually": "Heard you, but could not fill the chat box. Please type your question instead.",
         "noStt": "This browser cannot turn speech into text. Use Chrome or Edge, or type your question.",
         "denied": "Microphone is blocked. Click the lock icon next to the web address, allow the microphone, and reload.",
@@ -170,7 +177,7 @@ _MESSAGES = {
         "stop": "रोकें",
         "listening": "सुनना रोकें",
         "speakNow": "सुन रहा हूँ... अब बोलें।",
-        "filled": "हो गया। नीचे चैट बॉक्स में लिखा प्रश्न जाँचें, ज़रूरत हो तो सुधारें, फिर Enter दबाएँ।",
+        "filled": "सुन लिया। आपका उत्तर ढूँढ रहे हैं...",
         "copyManually": "आपकी आवाज़ सुनी, पर चैट बॉक्स नहीं भर सका। कृपया प्रश्न टाइप करें।",
         "noStt": "यह ब्राउज़र बोली को लिखित रूप में नहीं बदल सकता। Chrome या Edge उपयोग करें, या टाइप करें।",
         "denied": "माइक्रोफ़ोन बंद है। वेब पते के पास ताले के चिह्न पर क्लिक करके माइक्रोफ़ोन की अनुमति दें और पेज दोबारा खोलें।",
@@ -208,4 +215,4 @@ def render_voice_bar(language: str, last_answer: str = "") -> None:
         .replace("__MESSAGES__", json.dumps(messages, ensure_ascii=False).replace("</", "<\\/"))
         .replace("__ANSWER__", json.dumps(_plain(last_answer)).replace("</", "<\\/"))  # user text last
     )
-    components.html(html, height=108)
+    components.html(html, height=185)

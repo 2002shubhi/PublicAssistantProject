@@ -65,26 +65,40 @@ def test_unknown_scheme_link_is_a_clean_message():
     assert at.error
 
 
-def test_home_has_four_tabs_with_chat_first_and_example_questions():
+def test_home_opens_on_ask_with_picture_buttons_and_the_helpline():
     at = run({"lang": "en"})
     assert not at.exception
-    assert len(at.tabs) == 4
-    assert "Ask" in at.tabs[0].label
-    examples = [b for b in at.button if b.key and b.key.startswith("example_")]
-    assert len(examples) == 4
+    nav = at.radio(key="nav_en")
+    assert nav.value == "ask" and len(nav.options) == 4
+    assert len([b for b in at.button if b.key and b.key.startswith("example_")]) == 8
+    assert not [b for b in at.button if b.key and b.key.startswith("details_")]  # other pages are not drawn
+
+
+def test_the_newest_answer_comes_first_and_a_new_question_starts_over(monkeypatch):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setenv("NERD_SKIP_DOTENV", "1")
+    at = run({"lang": "en"})
+    at.chat_input[0].set_value("What documents do I need for PM-KISAN?").run()
+    at.chat_input[0].set_value("Tell me about Ujjwala").run()
+    assert not at.exception
+    assert [m.avatar for m in at.chat_message].count("user") <= 1  # older questions are folded away
+    assert at.toggle(key="show_earlier")
+    at.button(key="new_question").click().run()
+    assert not at.chat_message
 
 
 def test_clicking_an_example_question_gets_an_answer(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     monkeypatch.setenv("NERD_SKIP_DOTENV", "1")
     at = run({"lang": "en"})
-    next(b for b in at.button if b.key == "example_0").click().run()
+    next(b for b in at.button if b.key == "example_2").click().run()
     assert not at.exception
     assert any("PM-KISAN" in (m.value or "") for m in at.markdown)  # the offline answer names the scheme
 
 
 def test_catalog_search_filters_and_details_opens_the_scheme():
     at = run({"lang": "en"})
+    at.radio(key="nav_en").set_value("schemes").run()
     at.text_input(key="catalog_search").set_value("farm pond").run()
     assert not at.exception
     details = [b for b in at.button if b.key and b.key.startswith("details_")]
