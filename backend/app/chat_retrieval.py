@@ -56,6 +56,10 @@ def normalize(value: str) -> str:
 
 
 def searchable_text(scheme: Scheme) -> str:
+    # Automatically collected records list many everyday papers ("caste certificate", "bank passbook"). Matching on
+    # those would answer "how do I get a caste certificate" with a scholarship, so only their topic is searched.
+    documents = [] if scheme.confidence else scheme.required_documents
+    sources = [] if scheme.confidence else scheme.sources
     parts = [
         scheme.id,
         scheme.name.en,
@@ -63,14 +67,14 @@ def searchable_text(scheme: Scheme) -> str:
         scheme.category,
         scheme.department,
         *(item.en for item in scheme.benefits),
-        *(item.en for item in scheme.required_documents),
+        *(item.en for item in documents),
         *(item.en for item in scheme.unresolved_conditions),
         scheme.name.hi or "",
         scheme.summary.hi or "",
         *(item.hi or "" for item in scheme.benefits),
-        *(item.hi or "" for item in scheme.required_documents),
-        *(source.title for source in scheme.sources),
-        *(source.evidence for source in scheme.sources),
+        *(item.hi or "" for item in documents),
+        *(source.title for source in sources),
+        *(source.evidence for source in sources),
     ]
     return normalize(" ".join(parts))
 

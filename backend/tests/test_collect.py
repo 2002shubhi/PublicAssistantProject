@@ -1,5 +1,6 @@
 import pytest
 
+from app.chat_retrieval import retrieve_schemes
 from app.models import Language
 from app.repository import get_scheme, load_schemes
 from app.scheme_labels import screenable
@@ -64,6 +65,12 @@ def test_rejected_items_are_removed_and_no_check_means_no_record():
         raise RuntimeError
 
     assert collect(spec, Fetch(), None, ask=ask, check=broken, log=lambda *_: None) is None
+
+
+def test_a_shared_document_name_is_not_a_match(with_collected):
+    assert retrieve_schemes("How do I get a caste certificate?") == []
+    assert retrieve_schemes("Palanhar yojana kya hai")[0].scheme.id == "palanhar"
+    assert retrieve_schemes("scholarship for college students")[0].scheme.id == "sje-scholarship"
 
 
 def test_collected_records_are_labelled_and_never_screened_as_eligible(with_collected):

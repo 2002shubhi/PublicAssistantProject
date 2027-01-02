@@ -112,9 +112,9 @@ def test_search_works_in_english_and_hindi(tmp_path):
     assert page_search.search_pages("how to get a driving licence", path=path) == []
 
 
-def test_without_ai_the_excerpt_is_shown_with_link_and_date(tmp_path):
+def test_without_ai_only_links_are_offered(tmp_path):
     answer = page_search.answer_from_pages("ration card", path=_index(tmp_path), use_ai=False)
-    assert "e-Mitra" in answer.answer and answer.collected_on == "2027-01-02"
+    assert answer.label == "unconfirmed" and answer.answer == "" and answer.collected_on == "2027-01-02"
     assert answer.sources[0].url == "https://food.rajasthan.gov.in/ration"
 
 

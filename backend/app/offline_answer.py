@@ -15,7 +15,7 @@ from .scheme_labels import DETAIL_SECTIONS, LABELS
 
 TEXT = {
     Language.en: {
-        "intro": "AI chat is not switched on, so here is what the reviewed catalog says about the closest schemes.",
+        "intro": "AI chat is not switched on, so here is what our catalog says about the closest schemes.",
         "benefits": "Possible benefits",
         "documents": "Documents mentioned in the record",
         "review": "Still awaiting official verification",
@@ -27,7 +27,7 @@ TEXT = {
         "footer": "This is not an eligibility decision. Use the Guided screening form above to check a profile.",
     },
     Language.hi: {
-        "intro": "AI चैट चालू नहीं है, इसलिए समीक्षित सूची में सबसे मिलती-जुलती योजनाओं की जानकारी यहाँ है।",
+        "intro": "AI चैट चालू नहीं है, इसलिए हमारी सूची में सबसे मिलती-जुलती योजनाओं की जानकारी यहाँ है।",
         "benefits": "संभावित लाभ",
         "documents": "रिकॉर्ड में उल्लिखित दस्तावेज़",
         "review": "आधिकारिक सत्यापन बाकी है",

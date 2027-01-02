@@ -202,7 +202,7 @@ def answer_from_pages(question: str, language: Language = Language.en, client: A
     found = search_pages(question, limit=6, path=path)
     if not found:
         return None
-    chunks, not_answered = found, False
+    chunks, not_answered, judged = found, False, False  # judged: the AI read the excerpts for relevance
     text, hindi, translated = "", "", False
     if use_ai and (client is not None or os.getenv("GEMINI_API_KEY")):
         try:
@@ -211,6 +211,7 @@ def answer_from_pages(question: str, language: Language = Language.en, client: A
 
                 client = _gemini_client()
             text = _write_answer(question, chunks, client)
+            judged = True
             if "NOT_IN_PAGES" in text:
                 text, not_answered = "", True
             if text and not numbers_supported(text, chunks):
@@ -219,15 +220,17 @@ def answer_from_pages(question: str, language: Language = Language.en, client: A
             if text and language == Language.hi:
                 hindi = _translate_to_hindi(client, text)
                 translated = bool(re.search(r"[\u0900-\u097F]", hindi)) and numbers_preserved(text, hindi)
-        except Exception:  # provider problem: fall back to showing the excerpts themselves
+        except Exception:  # provider problem: offer links, or the excerpts if the AI had already read them
             logging.getLogger(__name__).exception("page answer failed")
             text = ""
-    if not text:
-        chunks = found[:3]  # without an AI answer, show only the best few
-    if not_answered:
+    if not_answered or not judged:
+        # Without the AI reading the excerpts we cannot tell whether these pages are about the question
+        # (shared words such as "certificate" are not enough), so offer them as links and claim nothing.
+        chunks = chunks if not_answered else found[:3]
         sources = [WebSource(title=c.title or c.url, url=c.url, domain=f"{urlparse(c.url).hostname}{urlparse(c.url).path}", official=True) for c in chunks]
         return WebAnswer(label="unconfirmed", answer="", sources=sources, collected_on=min(c.fetched_at for c in chunks))
-    if not text:
+    if not text:  # the AI found the pages relevant but its answer could not be used: show the pages' own words
+        chunks = found[:3]
         text = "\n\n".join(f"**{c.title or c.url}** [{i}]\n\n> " + c.text[:450].replace("\n", " ").strip() + "…"
                            for i, c in enumerate(chunks, 1))
         translated = False
