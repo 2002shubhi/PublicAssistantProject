@@ -22,6 +22,7 @@ from .models import Language
 from .web_tier import WebAnswer, WebSource, _translate_to_hindi, numbers_in, numbers_preserved
 
 INDEX_PATH = Path(__file__).resolve().parents[2] / "data" / "index" / "pages.jsonl"
+SHIPPED_INDEX_PATH = Path(__file__).resolve().parents[2] / "data" / "published_index" / "pages.jsonl"
 CHUNK_CHARS = 900
 STOP_WORDS = set(
     "a an and are at be can do for from get give how i in is it me my of on or the to what when where which who will with "
@@ -118,7 +119,8 @@ def _load(path: str, mtime: float) -> tuple[list[Chunk], Counter]:
 
 
 def load_index(path: Path | None = None) -> tuple[list[Chunk], Counter]:
-    path = Path(path or INDEX_PATH)
+    # this computer's own crawl if there is one, otherwise the copy shipped with the code (crawler/publish_index.py)
+    path = Path(path or (INDEX_PATH if INDEX_PATH.is_file() else SHIPPED_INDEX_PATH))
     if not path.is_file():
         return [], Counter()
     return _load(str(path), path.stat().st_mtime)

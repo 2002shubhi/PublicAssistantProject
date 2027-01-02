@@ -254,6 +254,14 @@ def clean_answer(text: str) -> str:
     return re.sub(r"\s*\[(?:sources?|स्रोत)\s*:[^\]]*\]", "", text)
 
 
+def report_link() -> str:
+    """Where to report a mistake: a form (REPORT_URL) or else an email draft (REPORT_EMAIL); empty if neither is set."""
+    form, email = os.getenv("REPORT_URL", ""), os.getenv("REPORT_EMAIL", "")
+    if form.startswith("https://"):
+        return form
+    return f"mailto:{email}?subject=Rajasthan%20Assistant%20Nerd%20-%20wrong%20or%20outdated%20information" if email else ""
+
+
 def t(text: str) -> str:
     """Hindi version of an English UI string when Hindi is selected (falls back to English)."""
     return HI.get(text, text) if language == Language.hi else text
@@ -390,13 +398,13 @@ def show_scheme(scheme, standalone: bool = False) -> None:
                     for item in items:
                         link = f" [↗]({item.url})" if item.url else ""
                         st.markdown(f"- {item.resolve(language)}{link}")
-        if scheme.confidence and os.getenv("REPORT_EMAIL"):
-            st.caption(f"{LABELS['report'][language.value]} {os.getenv('REPORT_EMAIL')} ({scheme.id})")
         if scheme.unresolved_conditions:
             with st.expander(t("Why this scheme still needs review")):
                 for condition in scheme.unresolved_conditions:
                     st.markdown(f"- {condition.resolve(language)}")
         st.link_button(t("Check official application information"), scheme.application_url)
+        if report_link():
+            st.caption(f"[{LABELS['report'][language.value]}]({report_link()}) · {scheme.id}")
         for source in scheme.sources:
             st.link_button(f"{t('Official source: ')}{source.title}", source.url)
         with st.expander(t("Share this scheme")):
@@ -567,9 +575,8 @@ with catalog:
 
 with about:
     st.markdown(ui["about_text"])
-    report_to = os.getenv("REPORT_EMAIL", "")
-    if report_to:
-        st.link_button(ui["report"], f"mailto:{report_to}?subject=Rajasthan%20Assistant%20Nerd%20-%20wrong%20or%20outdated%20information")
+    if report_link():
+        st.link_button(ui["report"], report_link())
     else:
         st.caption(ui["report_missing"])
 
@@ -635,6 +642,9 @@ with ask:
                     st.markdown(f"- [{source['domain']}]({source['url']})")
             for citation in message.get("citations", []):
                 st.markdown(f"- [{citation['title']}]({citation['url']}) — {citation['authority']}; read {citation['retrieved_at']}")
+
+    if st.session_state.chat_messages and report_link():
+        st.caption(f"[{ui['report']}]({report_link()})")
 
     # ---- tier 2: unreviewed live search of official websites, only when the user asks and the catalog had no answer ----
     messages = st.session_state.chat_messages
