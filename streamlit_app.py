@@ -66,7 +66,7 @@ UI = {
         "web_label_sources_disagree": "Unreviewed: official pages disagree with each other. Confirm in person at the office or e-Mitra counter.",
         "web_label_unconfirmed": "We could not confirm this on an official government website, so we are not giving an answer. Try the official links below or ask at an e-Mitra counter.",
         "web_backed": "{b} of {t} statements are backed by an official page",
-        "web_pages": "Official pages used",
+        "web_pages": "Official pages used", "web_links": "Official pages you can check",
         "web_limit": "The live search limit has been reached for now.",
         "web_failed": "The live search did not work this time.",
         "web_help": "Official places to ask: rajasthan.gov.in, myscheme.gov.in, your nearest e-Mitra counter.",
@@ -124,7 +124,7 @@ UI = {
         "web_label_sources_disagree": "असमीक्षित: सरकारी पेज आपस में अलग बातें कहते हैं। कार्यालय या ई-मित्र काउंटर पर जाकर पुष्टि करें।",
         "web_label_unconfirmed": "यह जानकारी हमें किसी सरकारी वेबसाइट पर पक्की नहीं मिली, इसलिए हम उत्तर नहीं दे रहे। नीचे दिए आधिकारिक लिंक देखें या ई-मित्र काउंटर पर पूछें।",
         "web_backed": "{t} में से {b} कथन सरकारी पेज से समर्थित हैं",
-        "web_pages": "उपयोग किए गए सरकारी पेज",
+        "web_pages": "उपयोग किए गए सरकारी पेज", "web_links": "ये सरकारी पेज देखें",
         "web_limit": "फ़िलहाल लाइव खोज की सीमा पूरी हो गई है।",
         "web_failed": "इस बार लाइव खोज नहीं हो सकी।",
         "web_help": "पूछने की आधिकारिक जगहें: rajasthan.gov.in, myscheme.gov.in, आपका नज़दीकी ई-मित्र काउंटर।",
@@ -640,12 +640,12 @@ with ask:
                 elif message.get("web_translated"):
                     with st.expander(ui["web_english_original"]):
                         st.markdown(message["web_en"])
-            if message.get("web_total"):
+            if message.get("web_total") and message.get("web_label") != "unconfirmed":
                 st.caption(ui["web_backed"].format(b=message["web_backed"], t=message["web_total"]))
             if message.get("web_collected"):
                 st.caption(ui["collected"].format(d=message["web_collected"]))
             if message.get("web_sources"):
-                st.markdown(f"**{ui['web_pages']}**")
+                st.markdown(f"**{ui['web_links' if message.get('web_label') == 'unconfirmed' else 'web_pages']}**")
                 for source in message["web_sources"]:
                     st.markdown(f"- [{source['domain']}]({source['url']})")
             for citation in message.get("citations", []):

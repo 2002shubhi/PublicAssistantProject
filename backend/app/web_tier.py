@@ -5,9 +5,11 @@ answer an official page backs, and never with an eligibility verdict. The label 
 grounding data (which sentences are backed by which pages), not from the model's own opinion of itself.
 
 Labels
-  official_found       at least one statement is backed by a page on an official domain
+  official_found       at least half of the statements are backed by a page on an official domain
   sources_disagree     the model reported that the official pages contradict each other
-  unconfirmed          no official page backs the answer, so no answer is shown
+  unconfirmed          too little is backed, so no answer is shown; official pages found, if any, are offered as links
+
+The answer is shown whole or not at all: Google's terms do not allow editing a grounded result.
 """
 from __future__ import annotations
 
@@ -49,6 +51,13 @@ PROMPTS = {
         "(disagree केवल तब जब आधिकारिक पेज आपस में विरोधी तथ्य दें)।"
     ),
 }
+
+SEARCH_REQUESTS = (
+    "Question about Indian government schemes (it may be in Hindi or Hinglish; search with English and Hindi terms): {question}\n"
+    "Search official sites such as rajasthan.gov.in, myscheme.gov.in, india.gov.in.",
+    "{question} (Rajasthan government official website)\nSearch in Hindi as well as English, using the official Hindi "
+    "name of the service, and prefer department websites ending in rajasthan.gov.in.",
+)
 
 
 @dataclass
@@ -144,7 +153,10 @@ def _search_suggestions(response: Any) -> str:
 
 
 def _sentences(text: str) -> list[str]:
-    return [s for s in re.split(r"(?<=[.!?।])\s+|\n+", text) if len(s.strip()) > 3]
+    """The statements in an answer. Headings ("Documents required:", "### Benefits") claim nothing and are skipped."""
+    parts = re.split(r"(?<=[.!?।])\s+|\n+", text)
+    return [p for p in parts
+            if len(p.strip(" *#-:•")) > 3 and not p.strip().startswith("#") and not p.strip().rstrip("*").endswith(":")]
 
 
 def build_web_answer(response: Any) -> WebAnswer:
@@ -156,15 +168,20 @@ def build_web_answer(response: Any) -> WebAnswer:
     backed_sentences = 0
     for sentence in sentences:
         for seg_text, indices in supports:
-            if indices & official_idx and seg_text and (seg_text.strip() in sentence or sentence in seg_text):
+            # a cited stretch can start or end mid-sentence or cover several, so compare it piece by piece
+            if indices & official_idx and any(part.strip() in sentence or sentence in part for part in _sentences(seg_text)):
                 backed_sentences += 1
                 break
     official_sources = [s for s in sources if s.official]
     # de-duplicate by link
     seen: set[str] = set()
     official_sources = [s for s in official_sources if not (s.url in seen or seen.add(s.url))]
-    if not text or not official_sources or backed_sentences == 0:
-        return WebAnswer(label="unconfirmed", answer="", sources=[], searches=queries, total=len(sentences))
+    share = float(os.getenv("WEB_MIN_BACKED_SHARE", "0.5"))
+    if not text or not official_sources or backed_sentences == 0 or backed_sentences < share * len(sentences):
+        return WebAnswer(
+            label="unconfirmed", answer="", sources=official_sources, searches=queries, backed=backed_sentences,
+            total=len(sentences), search_suggestions=_search_suggestions(response) if official_sources else "",
+        )
     label = "sources_disagree" if agreement == "disagree" else "official_found"
     return WebAnswer(
         label=label, answer=text, answer_en=text, sources=official_sources,
@@ -197,22 +214,28 @@ def search_official_web(question: str, language: Language = Language.en, client:
         raise ChatUnavailableError("Gemini is not configured")
     api_client = client or _gemini_client()
     question = redact(question)[0]
-    try:
-        response = _gemini_generate(
-            api_client,
-            contents=(
-                f"Question about Indian government schemes (it may be in Hindi or Hinglish; search with English and Hindi terms): {question}\n"
-                "Search official sites such as rajasthan.gov.in, myscheme.gov.in, india.gov.in."
-            ),
-            config=genai_types.GenerateContentConfig(
-                system_instruction=PROMPTS[Language.en],
-                tools=[genai_types.Tool(google_search=genai_types.GoogleSearch())],
-                max_output_tokens=int(os.getenv("WEB_TIER_MAX_OUTPUT_TOKENS", "1200")),
-            ),
-        )
-    except genai_errors.APIError as exc:
-        raise ChatUnavailableError("Web search request failed") from exc
-    answer = build_web_answer(response)
+    # Which pages Google returns varies a lot between runs and wordings, so a weak result gets one more try.
+    answer = None
+    for request in SEARCH_REQUESTS[: max(1, int(os.getenv("WEB_SEARCH_ATTEMPTS", "2")))]:
+        try:
+            response = _gemini_generate(
+                api_client,
+                contents=request.format(question=question),
+                config=genai_types.GenerateContentConfig(
+                    system_instruction=PROMPTS[Language.en],
+                    tools=[genai_types.Tool(google_search=genai_types.GoogleSearch())],
+                    max_output_tokens=int(os.getenv("WEB_TIER_MAX_OUTPUT_TOKENS", "1200")),
+                ),
+            )
+        except genai_errors.APIError as exc:
+            if answer is None:
+                raise ChatUnavailableError("Web search request failed") from exc
+            break
+        result = build_web_answer(response)
+        if answer is None or result.label != "unconfirmed" or len(result.sources) > len(answer.sources):
+            answer = result
+        if answer.label != "unconfirmed":
+            break
     if language == Language.hi and answer.label != "unconfirmed":
         try:
             hindi = _translate_to_hindi(api_client, answer.answer_en)

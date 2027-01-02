@@ -142,3 +142,31 @@ def test_search_suggestions_are_carried_unchanged_with_a_shown_answer():
     assert build_web_answer(r).search_suggestions == html
     del r.candidates[0].grounding_metadata.search_entry_point
     assert build_web_answer(r).search_suggestions == ""
+
+
+def test_mostly_unbacked_answer_is_withheld_but_official_links_are_offered():
+    text = "## Documents\nIt pays Rs 10. Bring a photo. Bring a form. Visit the office.\nAGREEMENT: single"
+    out = build_web_answer(response(text, [chunk("rajasthan.gov.in")], [support("It pays Rs 10.", [0])]))
+    assert out.label == "unconfirmed" and out.answer == "" and out.total == 4
+    assert [s.domain for s in out.sources] == ["rajasthan.gov.in"]
+
+
+def test_a_weak_first_search_is_tried_once_more():
+    weak = response("It pays Rs 10.\nAGREEMENT: single", [chunk("blog.com")], [support("It pays Rs 10.", [0])])
+    good = response("It pays Rs 10.\nAGREEMENT: single", [chunk("rajasthan.gov.in")], [support("It pays Rs 10.", [0])])
+    replies, asked = [weak, good], []
+
+    class Models:
+        def generate_content(self, **kwargs):
+            asked.append(kwargs["contents"])
+            return replies.pop(0)
+
+    assert search_official_web("q?", client=NS(models=Models())).label == "official_found"
+    assert len(asked) == 2 and asked[0] != asked[1]
+
+
+def test_a_citation_covering_two_sentence_parts_counts_for_both():
+    text = "It pays Rs 10 every month. Apply at the e-Mitra counter today.\nAGREEMENT: single"
+    out = build_web_answer(response(text, [chunk("rajasthan.gov.in")],
+                                    [support("every month. Apply at the e-Mitra counter today.", [0])]))
+    assert out.backed == 2
