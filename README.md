@@ -102,6 +102,14 @@ Run these from the project folder (first time: `.\.venv\Scripts\python.exe -m pi
 - Common first questions are answered from memory for 6 hours (`AI_CACHE_HOURS`). Aadhaar, PAN, phone and account numbers and email addresses typed into the chat are masked before anything is stored or sent.
 - Eligibility rules are only ever written and approved by a person.
 
+## Compare AI models
+
+```powershell
+.\.venv\Scripts\python.exe backend/evaluation/compare_models.py
+```
+
+Sends the same made-up questions, evidence and instructions to the website's Gemini model and to several OpenRouter models (`OPENROUTER_API_KEY` in `.env`). It saves a spreadsheet and a side-by-side page in `data/evaluation/model_runs/`. Use `--models` and `--questions` to change what is compared and `--max-cost` (default 1 US dollar) to limit spending. The automatic columns (citations, numbers not in the evidence, language) do not show whether an answer is correct: fill in the two score columns by hand.
+
 ## Run the Streamlit app
 
 ```bash
