@@ -281,7 +281,7 @@ class Fetcher:
         if not is_allowed(url):
             raise CrawlError(f"{url} is not on the allowed official-domain list ({', '.join(allowed_suffixes())}).")
         cache = self._cache_path(url)
-        if cache.is_file() and time.time() - cache.stat().st_mtime < self.ttl_seconds:
+        if self.ttl_seconds > 0 and cache.is_file() and time.time() - cache.stat().st_mtime < self.ttl_seconds:
             return Page(**{**json.loads(cache.read_text(encoding="utf-8")), "from_cache": True})
 
         current, response = self._download(url)
